@@ -61,7 +61,7 @@ The three Python environments are listed in `requirements-*.txt`.
 ## Quick start (one machine with an NVIDIA GPU)
 
 ```bash
-git clone <this repository> ~/solar_project
+git clone https://github.com/hamzakhanpvt/gpu-dds-solar-monitoring.git ~/solar_project
 cd ~/solar_project
 python -m venv ~/solar_env && source ~/solar_env/bin/activate
 pip install -r requirements-solar.txt
