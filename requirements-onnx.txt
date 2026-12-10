@@ -1,0 +1,3 @@
+# model export to ONNX for NVIDIA's Triton container (export_onnx.py)
+numpy<2
+onnx

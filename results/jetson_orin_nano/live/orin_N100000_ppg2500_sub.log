@@ -1,0 +1,90 @@
+[sub] live view on http://orin-desktop:8765/  (tunnel: ssh -L 8765:orin-desktop:8765 <login node>)
+[sub] warm-up (kernel compile) 1.0 s
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[sub] participant QoS: Batch_Library::Participant
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[sub 0/1] mode=gpu-pinned N=100000 groups=40 topic=solarBatchTopic host=orin-desktop domain=49 waiting for data ...
+[sub] tick 9 e2e 577.3 ms (dds 3.21 | asm 13.3 | h2d 0.237 | comp 18.10) backlog 0
+[sub] tick 19 e2e 33.1 ms (dds 2.85 | asm 13.0 | h2d 0.234 | comp 17.70) backlog 0
+[sub] tick 29 e2e 32.9 ms (dds 2.79 | asm 12.8 | h2d 0.231 | comp 17.71) backlog 0
+[sub] tick 39 e2e 33.2 ms (dds 3.13 | asm 13.2 | h2d 0.234 | comp 17.68) backlog 0
+[sub] tick 49 e2e 32.4 ms (dds 2.35 | asm 12.2 | h2d 0.229 | comp 17.68) backlog 0
+[sub] tick 59 e2e 32.8 ms (dds 2.90 | asm 12.6 | h2d 0.232 | comp 17.70) backlog 0
+[sub] tick 69 e2e 32.7 ms (dds 2.79 | asm 12.5 | h2d 0.227 | comp 17.71) backlog 0
+[sub] tick 79 e2e 32.9 ms (dds 3.46 | asm 12.7 | h2d 0.235 | comp 17.69) backlog 0
+[sub] tick 89 e2e 33.2 ms (dds 2.97 | asm 13.1 | h2d 0.233 | comp 17.73) backlog 0
+[sub] tick 99 e2e 32.9 ms (dds 2.67 | asm 12.8 | h2d 0.230 | comp 17.71) backlog 0
+[sub] tick 109 e2e 32.3 ms (dds 2.00 | asm 12.2 | h2d 0.264 | comp 17.70) backlog 0
+[sub] tick 119 e2e 33.9 ms (dds 3.92 | asm 13.7 | h2d 0.229 | comp 17.67) backlog 0
+[sub] tick 129 e2e 32.6 ms (dds 2.06 | asm 12.2 | h2d 0.276 | comp 17.93) backlog 0
+[sub] tick 139 e2e 32.9 ms (dds 2.31 | asm 12.6 | h2d 0.227 | comp 17.86) backlog 0
+[sub] tick 149 e2e 32.9 ms (dds 3.00 | asm 12.8 | h2d 0.235 | comp 17.68) backlog 0
+[sub] tick 159 e2e 34.1 ms (dds 4.19 | asm 13.9 | h2d 0.231 | comp 17.70) backlog 0
+[sub] tick 169 e2e 32.6 ms (dds 1.99 | asm 12.2 | h2d 0.255 | comp 17.94) backlog 0
+[sub] tick 179 e2e 32.5 ms (dds 2.40 | asm 12.5 | h2d 0.232 | comp 17.65) backlog 0
+[sub] tick 189 e2e 36.3 ms (dds 2.88 | asm 12.6 | h2d 0.236 | comp 21.39) backlog 0
+[sub] tick 199 e2e 36.4 ms (dds 2.79 | asm 13.0 | h2d 0.234 | comp 21.32) backlog 0
+[sub] tick 209 e2e 36.5 ms (dds 2.01 | asm 13.0 | h2d 0.224 | comp 21.31) backlog 0
+[sub] tick 219 e2e 37.1 ms (dds 2.82 | asm 13.5 | h2d 0.228 | comp 21.33) backlog 0
+[sub] tick 229 e2e 36.8 ms (dds 2.36 | asm 13.2 | h2d 0.232 | comp 21.42) backlog 0
+[sub] tick 239 e2e 36.7 ms (dds 2.84 | asm 13.2 | h2d 0.229 | comp 21.35) backlog 0
+[sub] tick 249 e2e 35.7 ms (dds 1.65 | asm 12.1 | h2d 0.260 | comp 21.41) backlog 0
+[sub] tick 259 e2e 36.0 ms (dds 2.38 | asm 12.5 | h2d 0.232 | comp 21.35) backlog 0
+[sub] tick 269 e2e 35.7 ms (dds 1.40 | asm 12.2 | h2d 0.242 | comp 21.30) backlog 0
+[sub] tick 279 e2e 36.2 ms (dds 2.36 | asm 12.5 | h2d 0.230 | comp 21.51) backlog 0
+[sub] tick 289 e2e 36.0 ms (dds 2.20 | asm 12.5 | h2d 0.226 | comp 21.29) backlog 0
+[sub] tick 299 e2e 36.8 ms (dds 2.71 | asm 13.2 | h2d 0.236 | comp 21.38) backlog 0
+
+========== SUMMARY ==========
+inference=inproc
+mode=gpu-pinned  N=100000  subscriber 1 of 1 (100,000 panels)  groups/tick=40  ticks measured=297
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    33.27  p95    37.18  p99    37.69  max   577.33
+from 1st send   p50    25.73  p95    29.35  p99    30.37   (excludes simulator time)
+complete ticks  100.0 % (all 40 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     2.487   p99     3.920
+  dds_lat_max_ms   median     3.027   p99     4.314
+  assemble_ms      median    12.661   p99    13.950
+  pack_ms          median     1.124   p99     1.366
+  queue_ms         median     0.161   p99     0.259
+  h2d_ms           median     0.234   p99     0.269
+  compute_ms       median    17.903   p99    21.651
+  feat_ms          median    11.898   p99    11.943
+  infer_ms         median     5.534   p99     5.770
+  score_ms         median     0.009   p99     3.772
+  rollup_ms        median     0.233   p99     2.010
+  d2h_ms           median     1.242   p99     1.318
+  deliver_ms       median     0.444   p99     0.520
+  minute close + forecast: median 0.818 ms  max 0.874 ms (4 minutes)
+throughput      100,000 panel-samples/s (arrival target 100,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+
+---- live anomaly detection (120 ticks, daylight panels) ----
+         normal  P 0.997  R 0.999  F1 0.998  support 11,682,370
+        shading  P 0.984  R 0.983  F1 0.983  support 61,661
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 31,149
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 41,990
+        soiling  P 0.758  R 0.629  F1 0.688  support 59,804
+    degradation  P 0.903  R 0.840  F1 0.871  support 60,182
+   stuck_sensor  P 0.992  R 0.999  F1 0.995  support 21,983
+   noisy_sensor  P 0.978  R 0.991  F1 0.984  support 39,562
+        dropout  P 0.972  R 1.000  F1 0.986  support 1,299
+  macro-F1 (faults present) 0.938   (raw model 0.910)
+  fault/no-fault F1: model+persistence 0.926  raw model 0.861  rule 0.658
+  healthy panels falsely flagged: 0.14% (raw model 0.71%)
+---- live forecasting (4 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+
+---- live view (panel sample -> painted in a browser -> ack back) ----
+  no browser acknowledged any tick while visible (was the page open?)
+files: results/orin_N100000_ppg2500_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json

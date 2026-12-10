@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Step 2 QoS for the batched telemetry topic (solarBatchTopic).
+
+  Changes vs. solar_qos.xml and why:
+   * Topic is now KEYED by group_id, so KEEP_LAST depth applies per group.
+     Depth 4 = up to 4 ticks of slack per group before the oldest is replaced.
+   * Durability VOLATILE: a late-joining subscriber needs the current tick,
+     not old ones; TRANSIENT_LOCAL only adds memory and resend work.
+   * Deadline 2 s per group (period is 1 s), so a missed deadline means a
+     real gap, not the constant false alarm of the old 500 ms setting.
+-->
+<dds xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="http://community.rti.com/schema/current/rti_dds_qos_profiles.xsd">
+  <qos_library name="Batch_Library">
+
+    <qos_profile name="Writer">
+      <datawriter_qos>
+        <reliability>
+          <kind>RELIABLE_RELIABILITY_QOS</kind>
+          <max_blocking_time><sec>0</sec><nanosec>200000000</nanosec></max_blocking_time>
+        </reliability>
+        <durability><kind>VOLATILE_DURABILITY_QOS</kind></durability>
+        <history><kind>KEEP_LAST_HISTORY_QOS</kind><depth>4</depth></history>
+        <deadline><period><sec>2</sec><nanosec>0</nanosec></period></deadline>
+      </datawriter_qos>
+    </qos_profile>
+
+    <qos_profile name="Reader">
+      <datareader_qos>
+        <reliability><kind>RELIABLE_RELIABILITY_QOS</kind></reliability>
+        <durability><kind>VOLATILE_DURABILITY_QOS</kind></durability>
+        <history><kind>KEEP_LAST_HISTORY_QOS</kind><depth>4</depth></history>
+        <deadline><period><sec>2</sec><nanosec>0</nanosec></period></deadline>
+      </datareader_qos>
+    </qos_profile>
+
+  </qos_library>
+</dds>

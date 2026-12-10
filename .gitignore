@@ -1,0 +1,16 @@
+# never commit licenses or keys
+*.dat
+rti_license*
+*.key
+.env
+# generated
+__pycache__/
+*.pyc
+data/
+models_*/
+triton_repo/
+containers/
+*.sif
+results_multi/
+step*/results/
+*.out

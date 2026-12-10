@@ -1,0 +1,29 @@
+== device {
+ "host": "orin-desktop",
+ "os": "Linux-5.15.148-tegra-aarch64-with-glibc2.35",
+ "python": "3.10.22",
+ "cpu": "aarch64",
+ "numpy": "2.2.6",
+ "gpu": "Orin",
+ "gpu_mem_gb": 7.44,
+ "compute_capability": "8.7",
+ "cuda_driver": 12060,
+ "cuda_runtime": 12090,
+ "cupy": "14.2.0"
+}
+
+== host -> GPU copy of one tick (5 float32 values per panel)
+     10,000 panels     0.2 MB | pageable    0.060 ms (3.31 GB/s) | pinned    0.037 ms (5.38 GB/s)
+    100,000 panels     2.0 MB | pageable    0.646 ms (3.1 GB/s) | pinned    0.119 ms (16.8 GB/s)
+  1,000,000 panels    20.0 MB | pageable    2.720 ms (7.35 GB/s) | pinned    0.754 ms (26.54 GB/s)
+
+== full per-tick analytics (same code as the live subscriber; no DDS)
+     panels  dev |  copy in   compute  copy out     TOTAL       p99 | minute-close tick
+     10,000  gpu |     0.09      8.50      0.13      8.72      9.28 | 9.646 ms
+     10,000  cpu |     0.00     13.91      0.00     13.92     15.27 | 14.424 ms
+    100,000  gpu |     0.28     21.59      0.16     22.03     22.43 | 22.785 ms
+    100,000  cpu |     0.00    130.57      0.00    130.57    132.72 | 132.087 ms
+  1,000,000  gpu |     0.97    176.73      0.38    178.07    178.61 | 180.42 ms
+  1,000,000  cpu |     0.00   1493.43      0.00   1493.44   1514.98 | 1522.835 ms
+
+saved device_bench_orin.json  (all times in ms; medians over ticks with a full window)

@@ -1,0 +1,5 @@
+# serving experiment with PyTriton (step3c_triton.sbatch, triton_server.py, triton_bench.py)
+numpy<2
+cupy-cuda12x
+nvidia-pytriton
+tritonclient[all]

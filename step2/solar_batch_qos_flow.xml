@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Step 2c: TUNED QoS + RTI FlowController (token bucket) instead of app-level pacing.
+  Same as solar_batch_qos_tuned.xml, plus:
+   - writers publish ASYNCHRONOUSLY through a token-bucket flow controller named
+     "solar_fc": every 2 ms it adds 48 tokens of 1,024 B (= 24 MB/s per publisher
+     process, ~96 MB/s for 4 processes on a 1 Gb/s = 125 MB/s link), bursts of at
+     most 96 KB. DDS itself spreads each process's 3.5 MB tick over ~150 ms,
+     like the spread-ms 150 option did in the application.
+
+  Original header (tuned QoS):
+
+  Diagnosis from the 1M-panel runs: the reader is NOT overloaded (samples that
+  arrive have ~3 ms DDS latency), but most samples never arrive in time.
+  Each publisher writes its whole tick as a burst (100 x 35 KB = 3.5 MB at
+  2500 panels/message). Likely cause: the receiver's transport buffer overflows,
+  samples are dropped, and reliable repair waits for the default heartbeat
+  period (seconds) -> multi-second delays / stale ticks.
+
+  Tuning (all standard Connext QoS, no code change):
+   1. Bigger shared-memory receive buffer (same-node transport).
+   2. Bigger UDP socket buffers (for multi-node runs later).
+   3. Fast reliable repair: heartbeat every 10 ms (2 ms when the reader is
+      behind), NACK answered immediately, unlimited heartbeat retries.
+-->
+<dds xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="http://community.rti.com/schema/current/rti_dds_qos_profiles.xsd">
+  <qos_library name="Batch_Library">
+
+    <qos_profile name="Participant">
+      <domain_participant_qos>
+        <property>
+          <value>
+            <element>
+              <name>dds.transport.shmem.builtin.received_message_count_max</name>
+              <value>4096</value>
+            </element>
+            <element>
+              <name>dds.transport.shmem.builtin.receive_buffer_size</name>
+              <value>33554432</value>
+            </element>
+            <element>
+              <name>dds.transport.UDPv4.builtin.recv_socket_buffer_size</name>
+              <value>4194304</value>
+            </element>
+            <element>
+              <name>dds.transport.UDPv4.builtin.send_socket_buffer_size</name>
+              <value>4194304</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.scheduling_policy</name>
+              <value>DDS_RR_FLOW_CONTROLLER_SCHED_POLICY</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.token_bucket.max_tokens</name>
+              <value>96</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.token_bucket.tokens_added_per_period</name>
+              <value>48</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.token_bucket.tokens_leaked_per_period</name>
+              <value>0</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.token_bucket.period.sec</name>
+              <value>0</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.token_bucket.period.nanosec</name>
+              <value>2000000</value>
+            </element>
+            <element>
+              <name>dds.flow_controller.token_bucket.solar_fc.token_bucket.bytes_per_token</name>
+              <value>1024</value>
+            </element>
+          </value>
+        </property>
+      </domain_participant_qos>
+    </qos_profile>
+
+    <qos_profile name="Writer">
+      <datawriter_qos>
+        <reliability>
+          <kind>RELIABLE_RELIABILITY_QOS</kind>
+          <max_blocking_time><sec>0</sec><nanosec>200000000</nanosec></max_blocking_time>
+        </reliability>
+        <durability><kind>VOLATILE_DURABILITY_QOS</kind></durability>
+        <history><kind>KEEP_LAST_HISTORY_QOS</kind><depth>4</depth></history>
+        <deadline><period><sec>2</sec><nanosec>0</nanosec></period></deadline>
+        <publish_mode>
+          <kind>ASYNCHRONOUS_PUBLISH_MODE_QOS</kind>
+          <flow_controller_name>dds.flow_controller.token_bucket.solar_fc</flow_controller_name>
+        </publish_mode>
+        <protocol>
+          <rtps_reliable_writer>
+            <heartbeat_period><sec>0</sec><nanosec>10000000</nanosec></heartbeat_period>
+            <fast_heartbeat_period><sec>0</sec><nanosec>2000000</nanosec></fast_heartbeat_period>
+            <late_joiner_heartbeat_period><sec>0</sec><nanosec>10000000</nanosec></late_joiner_heartbeat_period>
+            <min_nack_response_delay><sec>0</sec><nanosec>0</nanosec></min_nack_response_delay>
+            <max_nack_response_delay><sec>0</sec><nanosec>0</nanosec></max_nack_response_delay>
+            <max_heartbeat_retries>LENGTH_UNLIMITED</max_heartbeat_retries>
+          </rtps_reliable_writer>
+        </protocol>
+      </datawriter_qos>
+    </qos_profile>
+
+    <qos_profile name="Reader">
+      <datareader_qos>
+        <reliability><kind>RELIABLE_RELIABILITY_QOS</kind></reliability>
+        <durability><kind>VOLATILE_DURABILITY_QOS</kind></durability>
+        <history><kind>KEEP_LAST_HISTORY_QOS</kind><depth>4</depth></history>
+        <deadline><period><sec>2</sec><nanosec>0</nanosec></period></deadline>
+        <protocol>
+          <rtps_reliable_reader>
+            <min_heartbeat_response_delay><sec>0</sec><nanosec>0</nanosec></min_heartbeat_response_delay>
+            <max_heartbeat_response_delay><sec>0</sec><nanosec>0</nanosec></max_heartbeat_response_delay>
+          </rtps_reliable_reader>
+        </protocol>
+      </datareader_qos>
+    </qos_profile>
+
+  </qos_library>
+</dds>

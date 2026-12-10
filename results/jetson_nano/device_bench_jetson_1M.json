@@ -1,0 +1,47 @@
+{
+  "device": {
+    "host": "notm7sen-desktop",
+    "os": "Linux-4.9.337-tegra-aarch64-with-glibc2.17",
+    "python": "3.8.20",
+    "cpu": "aarch64",
+    "numpy": "1.23.5",
+    "gpu": "NVIDIA Tegra X1",
+    "gpu_mem_gb": 3.86,
+    "compute_capability": "5.3",
+    "cuda_driver": 10020,
+    "cuda_runtime": 10020,
+    "cupy": "10.6.0"
+  },
+  "copy": {
+    "1000000": {
+      "pageable": {
+        "median_ms": 8.9495,
+        "GBps": 2.23
+      },
+      "pinned": {
+        "median_ms": 2.0952,
+        "GBps": 9.55
+      },
+      "bytes": 20000000
+    }
+  },
+  "analytics": [
+    {
+      "panels": 1000000,
+      "device": "gpu",
+      "ticks_measured": 30,
+      "warmup_s": 10.63,
+      "copy_in_ms_median": 2.5,
+      "compute_ms_median": 1297.742,
+      "copy_out_ms_median": 1.255,
+      "total_ms_median": 1301.485,
+      "feat_ms_median": 768.368,
+      "infer_ms_median": 484.606,
+      "score_ms_median": 40.364,
+      "rollup_ms_median": 4.036,
+      "total_ms_p99": 1316.768,
+      "minute_close_tick_total_ms": 1314.932,
+      "minute_close_ms": 11.095
+    }
+  ]
+}

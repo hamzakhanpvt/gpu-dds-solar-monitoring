@@ -1,0 +1,43 @@
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[pub 1/4] participant QoS: Batch_Library::Participant
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[pub 1/4] N=1000000 groups=100/400 panels_here=250000 period=1.0s nsubs=1 domain=49
+[pub 1/4] tick 10/300 sim 66.60 ms write 15.96 ms late 0
+[pub 1/4] tick 20/300 sim 65.65 ms write 15.34 ms late 0
+[pub 1/4] tick 30/300 sim 64.20 ms write 14.93 ms late 0
+[pub 1/4] tick 40/300 sim 64.10 ms write 14.80 ms late 0
+[pub 1/4] tick 50/300 sim 65.62 ms write 14.48 ms late 0
+[pub 1/4] tick 60/300 sim 64.98 ms write 14.84 ms late 0
+[pub 1/4] tick 70/300 sim 65.00 ms write 14.80 ms late 0
+[pub 1/4] tick 80/300 sim 65.10 ms write 14.91 ms late 0
+[pub 1/4] tick 90/300 sim 65.49 ms write 14.77 ms late 0
+[pub 1/4] tick 100/300 sim 63.81 ms write 15.03 ms late 0
+[pub 1/4] tick 110/300 sim 65.27 ms write 14.71 ms late 0
+[pub 1/4] tick 120/300 sim 65.43 ms write 15.12 ms late 0
+[pub 1/4] tick 130/300 sim 64.74 ms write 15.13 ms late 0
+[pub 1/4] tick 140/300 sim 64.94 ms write 13.12 ms late 0
+[pub 1/4] tick 150/300 sim 64.08 ms write 13.44 ms late 0
+[pub 1/4] tick 160/300 sim 64.52 ms write 13.42 ms late 0
+[pub 1/4] tick 170/300 sim 66.29 ms write 13.38 ms late 0
+[pub 1/4] tick 180/300 sim 64.50 ms write 13.55 ms late 0
+[pub 1/4] tick 190/300 sim 63.99 ms write 13.36 ms late 0
+[pub 1/4] tick 200/300 sim 65.61 ms write 13.42 ms late 0
+[pub 1/4] tick 210/300 sim 64.89 ms write 13.28 ms late 0
+[pub 1/4] tick 220/300 sim 64.20 ms write 13.72 ms late 0
+[pub 1/4] tick 230/300 sim 64.66 ms write 13.46 ms late 0
+[pub 1/4] tick 240/300 sim 64.54 ms write 13.82 ms late 0
+[pub 1/4] tick 250/300 sim 64.26 ms write 13.45 ms late 0
+[pub 1/4] tick 260/300 sim 65.91 ms write 13.45 ms late 0
+[pub 1/4] tick 270/300 sim 65.49 ms write 13.82 ms late 0
+[pub 1/4] tick 280/300 sim 64.58 ms write 13.64 ms late 0
+[pub 1/4] tick 290/300 sim 65.12 ms write 13.33 ms late 0
+[pub 1/4] tick 300/300 sim 65.30 ms write 13.65 ms late 0
+[pub 1/4] DONE ticks=300 late=0 sim median 64.95 ms | write median 14.09 ms p99 17.23 ms

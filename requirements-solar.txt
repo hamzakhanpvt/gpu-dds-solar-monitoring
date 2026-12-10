@@ -1,0 +1,4 @@
+# main environment: simulator, DDS publishers/subscribers, analytics, training
+numpy<2
+cupy-cuda12x        # pick the CuPy package that matches your CUDA (e.g. cupy-cuda11x)
+rti.connext>=7.3    # RTI Connext DDS Python API; needs RTI_LICENSE_FILE

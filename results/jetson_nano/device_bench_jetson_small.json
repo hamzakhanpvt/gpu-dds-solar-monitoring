@@ -1,0 +1,109 @@
+{
+  "device": {
+    "host": "notm7sen-desktop",
+    "os": "Linux-4.9.337-tegra-aarch64-with-glibc2.17",
+    "python": "3.8.20",
+    "cpu": "aarch64",
+    "numpy": "1.23.5",
+    "gpu": "NVIDIA Tegra X1",
+    "gpu_mem_gb": 3.86,
+    "compute_capability": "5.3",
+    "cuda_driver": 10020,
+    "cuda_runtime": 10020,
+    "cupy": "10.6.0"
+  },
+  "copy": {
+    "10000": {
+      "pageable": {
+        "median_ms": 0.1674,
+        "GBps": 1.19
+      },
+      "pinned": {
+        "median_ms": 0.1211,
+        "GBps": 1.65
+      },
+      "bytes": 200000
+    },
+    "100000": {
+      "pageable": {
+        "median_ms": 1.2021,
+        "GBps": 1.66
+      },
+      "pinned": {
+        "median_ms": 0.3054,
+        "GBps": 6.55
+      },
+      "bytes": 2000000
+    }
+  },
+  "analytics": [
+    {
+      "panels": 10000,
+      "device": "gpu",
+      "ticks_measured": 65,
+      "warmup_s": 53.86,
+      "copy_in_ms_median": 0.465,
+      "compute_ms_median": 24.748,
+      "copy_out_ms_median": 0.328,
+      "total_ms_median": 25.526,
+      "feat_ms_median": 10.864,
+      "infer_ms_median": 5.189,
+      "score_ms_median": 8.053,
+      "rollup_ms_median": 0.697,
+      "total_ms_p99": 28.691,
+      "minute_close_tick_total_ms": 30.119,
+      "minute_close_ms": 2.111
+    },
+    {
+      "panels": 10000,
+      "device": "cpu",
+      "ticks_measured": 65,
+      "warmup_s": 0.37,
+      "copy_in_ms_median": 0.002,
+      "compute_ms_median": 64.418,
+      "copy_out_ms_median": 0.002,
+      "total_ms_median": 64.422,
+      "feat_ms_median": 31.529,
+      "infer_ms_median": 30.716,
+      "score_ms_median": 1.798,
+      "rollup_ms_median": 0.279,
+      "total_ms_p99": 100.056,
+      "minute_close_tick_total_ms": 66.067,
+      "minute_close_ms": 1.748
+    },
+    {
+      "panels": 100000,
+      "device": "gpu",
+      "ticks_measured": 65,
+      "warmup_s": 1.01,
+      "copy_in_ms_median": 0.702,
+      "compute_ms_median": 136.542,
+      "copy_out_ms_median": 0.443,
+      "total_ms_median": 137.691,
+      "feat_ms_median": 76.436,
+      "infer_ms_median": 48.889,
+      "score_ms_median": 10.112,
+      "rollup_ms_median": 0.924,
+      "total_ms_p99": 141.307,
+      "minute_close_tick_total_ms": 140.499,
+      "minute_close_ms": 2.567
+    },
+    {
+      "panels": 100000,
+      "device": "cpu",
+      "ticks_measured": 65,
+      "warmup_s": 3.39,
+      "copy_in_ms_median": 0.003,
+      "compute_ms_median": 542.374,
+      "copy_out_ms_median": 0.003,
+      "total_ms_median": 542.38,
+      "feat_ms_median": 288.469,
+      "infer_ms_median": 240.658,
+      "score_ms_median": 12.755,
+      "rollup_ms_median": 1.9,
+      "total_ms_p99": 622.461,
+      "minute_close_tick_total_ms": 552.996,
+      "minute_close_ms": 5.961
+    }
+  ]
+}

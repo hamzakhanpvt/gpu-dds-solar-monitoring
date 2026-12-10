@@ -1,0 +1,29 @@
+// Step 2 data model: one sample per panel GROUP per tick (struct-of-arrays).
+// Replaces the old one-JSON-string-per-panel SolarData type.
+//
+// Keyed by group_id, so KEEP_LAST history is kept per group, not for the
+// whole farm. Arrays are indexed by panel: panel id = first_panel + index.
+// The Python binding for this file is solar_batch_types.py (hand-written to
+// match what rtiddsgen would generate; regenerate with
+//   rtiddsgen -language python solar_batch.idl   if you prefer).
+
+module Solar {
+
+    const long MAX_PANELS_PER_GROUP = 2500;
+
+    struct PanelBatch {
+        @key long group_id;
+        long long seq;              // tick number
+        long long t_sample_ns;      // scheduled sampling instant (UTC ns)
+        long long t_pub_ns;         // time this group was written (UTC ns)
+        double    sim_time_s;       // simulated time of day (s since midnight)
+        long      first_panel;      // global index of panel 0 in this batch
+
+        sequence<float, MAX_PANELS_PER_GROUP> voltage;   // V
+        sequence<float, MAX_PANELS_PER_GROUP> current;   // A
+        sequence<float, MAX_PANELS_PER_GROUP> power;     // W
+        sequence<octet, MAX_PANELS_PER_GROUP> status;    // 0 OK, 1 WARNING, 2 FAULT
+        sequence<octet, MAX_PANELS_PER_GROUP> label;     // ground-truth anomaly code
+    };
+
+};
