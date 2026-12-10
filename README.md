@@ -3,6 +3,8 @@
 Code, configuration and result files for the paper
 
 > H. R. Khan and H. Kaisar, "GPU-Accelerated Time-Series Analytics and Prediction over a Brokerless DDS-Based Solar Monitoring System," KFUPM, 2026.
+>
+> **Project authors:** [Hamza Raza Khan (@hamzakhanpvt)](https://github.com/hamzakhanpvt) and [Hunain Kaisar (@Altair098)](https://github.com/Altair098).
 
 A simulated solar farm of *N* panels publishes one reading per panel per second over RTI Connext DDS (no broker). A subscriber assembles each second into a *tick*, copies it to the GPU through pinned memory, computes 13 features per panel, classifies every panel into normal or one of eight faults with a small neural network, raises alarms, keeps per-minute and daily rollups, forecasts power 1, 15 and 60 minutes ahead, and pushes the result to a live web page that confirms each tick it draws.
 
