@@ -1,0 +1,381 @@
+== publishers on jrcai06 (10.22.154.16) | sub 0 on jrcai09 (10.22.154.19) | sub 1 on jrcai10 ()
+== discovery peers: shmem://,udpv4://10.22.154.16,udpv4://10.22.154.19,udpv4://
+-- jrcai06: iface=lo speed=Mb/s mtu=65536 rmem_max=212992 wmem_max=212992 ntp=yes
+-- jrcai09: iface=lo speed=Mb/s mtu=65536 rmem_max=212992 wmem_max=212992 ntp=yes
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.5 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+-- ping A->B: rtt min/avg/max/mdev = 0.129/0.137/0.147/0.007 ms
+ping: usage error: Destination address required
+-- ping A->C: 
+
+################ r1_N1000000_ppg2500_subs1_spread0 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.9 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.11 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.15 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.17 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   256.98  p95   283.10  p99   288.00  max   288.35
+from 1st send   p50   205.56  p95   230.38  p99   236.12   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    19.360   p99    20.517
+  dds_lat_max_ms   median    33.251   p99    43.690
+  assemble_ms      median   247.412   p99   278.426
+  pack_ms          median     8.262   p99     8.832
+  queue_ms         median     0.066   p99     0.072
+  h2d_ms           median     1.336   p99     1.351
+  compute_ms       median     2.087   p99     2.104
+  d2h_ms           median     0.290   p99     0.303
+  deliver_ms       median     3.145   p99     3.176
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/r1_N1000000_ppg2500_subs1_spread0_sub0_ticks.csv  results_multi/r1_N1000000_ppg2500_subs1_spread0_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 14   jrcai10 0
+[pub 0/4] DONE ticks=70 late=0 sim median 52.53 ms | write median 166.30 ms p99 204.47 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 53.36 ms | write median 172.23 ms p99 208.39 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 53.50 ms | write median 168.42 ms p99 202.27 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 53.34 ms | write median 165.81 ms p99 208.78 ms
+
+################ r2_N1000000_ppg2500_subs1_spread150 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.19 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.21 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.25 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.27 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   222.87  p95   234.90  p99   235.46  max   235.53
+from 1st send   p50   170.58  p95   184.83  p99   187.57   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     9.295   p99     9.688
+  dds_lat_max_ms   median    10.531   p99    11.439
+  assemble_ms      median   213.218   p99   225.864
+  pack_ms          median     8.239   p99     8.717
+  queue_ms         median     0.061   p99     0.073
+  h2d_ms           median     1.355   p99     1.365
+  compute_ms       median     2.094   p99     2.112
+  d2h_ms           median     0.292   p99     0.316
+  deliver_ms       median     3.146   p99     3.180
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/r2_N1000000_ppg2500_subs1_spread150_sub0_ticks.csv  results_multi/r2_N1000000_ppg2500_subs1_spread150_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 3   jrcai10 0
+[pub 0/4] DONE ticks=70 late=0 sim median 52.62 ms | write median 148.72 ms p99 148.75 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 53.35 ms | write median 148.72 ms p99 148.76 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 53.01 ms | write median 148.72 ms p99 148.76 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 53.13 ms | write median 148.72 ms p99 148.77 ms
+
+################ r3_N1000000_ppg2500_subs1_spread400 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.29 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.31 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.35 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.37 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   469.27  p95   474.67  p99   478.44  max   479.27
+from 1st send   p50   416.89  p95   424.29  p99   426.87   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     9.741   p99    10.139
+  dds_lat_max_ms   median    10.798   p99    11.649
+  assemble_ms      median   459.664   p99   468.826
+  pack_ms          median     8.554   p99    10.394
+  queue_ms         median     0.062   p99     0.080
+  h2d_ms           median     1.353   p99     1.377
+  compute_ms       median     2.092   p99     2.111
+  d2h_ms           median     0.291   p99     0.311
+  deliver_ms       median     3.145   p99     3.167
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/r3_N1000000_ppg2500_subs1_spread400_sub0_ticks.csv  results_multi/r3_N1000000_ppg2500_subs1_spread400_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 1   jrcai10 0
+[pub 0/4] DONE ticks=70 late=0 sim median 52.82 ms | write median 396.23 ms p99 396.26 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 52.80 ms | write median 396.23 ms p99 396.25 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 53.02 ms | write median 396.23 ms p99 396.25 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 53.00 ms | write median 396.22 ms p99 396.25 ms
+
+################ r4_N2000000_ppg2500_subs2_spread200 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.39 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.41 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.46 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.48 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=2000000  subscriber 1 of 2 (1,000,000 panels)  groups/tick=400  ticks measured=63
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   311.24  p95   316.62  p99   337.41  max   362.88
+from 1st send   p50   220.72  p95   230.06  p99   240.25   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     9.889   p99    10.157
+  dds_lat_max_ms   median    10.598   p99    11.790
+  assemble_ms      median   301.802   p99   316.120
+  pack_ms          median     8.374   p99     9.248
+  queue_ms         median     0.065   p99     0.095
+  h2d_ms           median     1.335   p99     9.189
+  compute_ms       median     2.088   p99     4.927
+  d2h_ms           median     0.291   p99     0.321
+  deliver_ms       median     3.142   p99     3.170
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 80471 FP 8 FN 39)
+files: results_multi/r4_N2000000_ppg2500_subs2_spread200_sub0_ticks.csv  results_multi/r4_N2000000_ppg2500_subs2_spread200_sub0_results.jsonl
+---- subscriber 1 ----
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 0   jrcai10 0
+[pub 0/4] DONE ticks=70 late=7 sim median 91.31 ms | write median 199.15 ms p99 199.22 ms
+[pub 1/4] DONE ticks=70 late=7 sim median 90.74 ms | write median 199.09 ms p99 199.15 ms
+[pub 2/4] DONE ticks=70 late=7 sim median 91.37 ms | write median 199.14 ms p99 199.22 ms
+[pub 3/4] DONE ticks=70 late=7 sim median 92.20 ms | write median 199.09 ms p99 199.13 ms
+
+################ r5_N1000000_ppg2500_subs1_spread0 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.50 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.52 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.56 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.58 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   252.21  p95   274.02  p99   285.48  max   291.82
+from 1st send   p50   200.12  p95   221.31  p99   232.39   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    20.782   p99    21.979
+  dds_lat_max_ms   median    35.812   p99    49.514
+  assemble_ms      median   242.779   p99   276.019
+  pack_ms          median     8.402   p99     8.534
+  queue_ms         median     0.070   p99     0.087
+  h2d_ms           median     1.337   p99     1.353
+  compute_ms       median     2.090   p99     2.144
+  d2h_ms           median     0.291   p99     0.312
+  deliver_ms       median     3.146   p99     3.173
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/r5_N1000000_ppg2500_subs1_spread0_sub0_ticks.csv  results_multi/r5_N1000000_ppg2500_subs1_spread0_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 13   jrcai10 0
+[pub 0/4] DONE ticks=70 late=0 sim median 53.37 ms | write median 161.67 ms p99 199.57 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 52.54 ms | write median 157.63 ms p99 204.07 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 52.74 ms | write median 161.10 ms p99 195.88 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 53.13 ms | write median 163.09 ms p99 184.98 ms
+
+################ r6_N1000000_ppg2500_subs1_spread150 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.60 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.62 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.66 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.68 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   223.17  p95   231.51  p99   234.09  max   235.56
+from 1st send   p50   171.74  p95   181.69  p99   184.12   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.529   p99    11.087
+  dds_lat_max_ms   median    11.359   p99    12.370
+  assemble_ms      median   213.574   p99   224.568
+  pack_ms          median     8.424   p99     8.675
+  queue_ms         median     0.069   p99     0.123
+  h2d_ms           median     1.340   p99     1.356
+  compute_ms       median     2.087   p99     2.112
+  d2h_ms           median     0.290   p99     0.317
+  deliver_ms       median     3.145   p99     3.176
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/r6_N1000000_ppg2500_subs1_spread150_sub0_ticks.csv  results_multi/r6_N1000000_ppg2500_subs1_spread150_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 7   jrcai10 0
+[pub 0/4] DONE ticks=70 late=0 sim median 52.11 ms | write median 148.71 ms p99 148.75 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 53.71 ms | write median 148.72 ms p99 148.75 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 52.35 ms | write median 148.72 ms p99 148.78 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 53.14 ms | write median 148.72 ms p99 148.77 ms
+
+################ r7_N1000000_ppg2500_subs1_spread400 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.70 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.72 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.76 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.78 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   470.89  p95   478.98  p99   480.30  max   480.94
+from 1st send   p50   418.40  p95   428.56  p99   430.11   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.782   p99    11.238
+  dds_lat_max_ms   median    11.890   p99    12.947
+  assemble_ms      median   461.304   p99   470.707
+  pack_ms          median     8.440   p99    10.483
+  queue_ms         median     0.062   p99     0.182
+  h2d_ms           median     1.351   p99     1.383
+  compute_ms       median     2.093   p99     2.108
+  d2h_ms           median     0.292   p99     0.322
+  deliver_ms       median     3.146   p99     3.173
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/r7_N1000000_ppg2500_subs1_spread400_sub0_ticks.csv  results_multi/r7_N1000000_ppg2500_subs1_spread400_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 0   jrcai10 0
+[pub 0/4] DONE ticks=70 late=0 sim median 52.95 ms | write median 396.23 ms p99 396.26 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 53.65 ms | write median 396.23 ms p99 396.26 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 52.96 ms | write median 396.23 ms p99 396.27 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 53.13 ms | write median 396.23 ms p99 396.27 ms
+
+################ r8_N2000000_ppg2500_subs2_spread200 ################
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.80 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.82 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.87 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.89 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=2000000  subscriber 1 of 2 (1,000,000 panels)  groups/tick=400  ticks measured=63
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   311.81  p95   316.90  p99   355.29  max   412.21
+from 1st send   p50   221.38  p95   230.37  p99   243.76   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.900   p99    11.155
+  dds_lat_max_ms   median    11.589   p99    12.686
+  assemble_ms      median   302.197   p99   333.559
+  pack_ms          median     8.391   p99     8.899
+  queue_ms         median     0.069   p99     0.180
+  h2d_ms           median     1.357   p99     9.387
+  compute_ms       median     2.089   p99     5.163
+  d2h_ms           median     0.292   p99     0.324
+  deliver_ms       median     3.139   p99     3.176
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 80471 FP 8 FN 39)
+files: results_multi/r8_N2000000_ppg2500_subs2_spread200_sub0_ticks.csv  results_multi/r8_N2000000_ppg2500_subs2_spread200_sub0_results.jsonl
+---- subscriber 1 ----
+kernel UDP receive-buffer drops during run: jrcai09 0   jrcai10 0
+kernel IP reassembly failures during run:   jrcai09 0   jrcai10 0
+[pub 0/4] DONE ticks=70 late=7 sim median 90.98 ms | write median 199.15 ms p99 199.22 ms
+[pub 1/4] DONE ticks=70 late=7 sim median 91.76 ms | write median 199.09 ms p99 199.12 ms
+[pub 2/4] DONE ticks=70 late=7 sim median 91.47 ms | write median 199.15 ms p99 199.21 ms
+[pub 3/4] DONE ticks=70 late=7 sim median 90.76 ms | write median 199.09 ms p99 199.14 ms

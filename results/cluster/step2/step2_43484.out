@@ -1,0 +1,35 @@
+== node jrcai07  NVIDIA GeForce RTX 3090, 580.159.03
+
+################ N1000_cpu ################
+========== SUMMARY ==========
+mode=cpu  N=1000  groups/tick=4  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50     2.04  p95     2.30  p99     2.50  max     2.54
+within 1 s      100.0 % of ticks
+  dds_lat_med_ms   median     0.260   p99     0.408
+  dds_lat_max_ms   median     0.304   p99     0.510
+  assemble_ms      median     0.896   p99     1.364
+  pack_ms          median     0.072   p99     0.101
+  queue_ms         median     0.047   p99     0.068
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median     0.922   p99     1.033
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     0.076   p99     0.092
+throughput      1,000 panel-samples/s (arrival target 1,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 163 FP 0 FN 0)
+files: results/N1000_cpu_ticks.csv  results/N1000_cpu_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000_cpu_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 0.43 ms | write median 0.14 ms p99 0.21 ms
+results/N1000_cpu_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 0.32 ms | write median 0.12 ms p99 0.18 ms
+results/N1000_cpu_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 0.43 ms | write median 0.14 ms p99 0.21 ms
+results/N1000_cpu_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 0.34 ms | write median 0.12 ms p99 0.18 ms

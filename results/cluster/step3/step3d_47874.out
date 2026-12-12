@@ -1,0 +1,56 @@
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  GPU 0  ports http 18522 grpc 18523
+== image containers/tritonserver_24.08.sif (8.3G)
+== 0. ONNX model
+   triton_repo/solar_anomaly/1/model.onnx exists
+name: "solar_anomaly"
+backend: "onnxruntime"
+max_batch_size: 0
+input [ { name: "X" data_type: TYPE_FP32 dims: [ -1, 13 ] } ]
+output [ { name: "CLASS" data_type: TYPE_INT32 dims: [ -1 ] } ]
+instance_group [ { count: 1 kind: KIND_GPU } ]
+== 1. starting the NGC Triton container
+   ready after 8 s
+I1128 16:10:47.827747 2753365 model_lifecycle.cc:472] "loading: solar_anomaly:1"
+I1128 16:10:48.048348 2753365 onnxruntime.cc:2875] "TRITONBACKEND_Initialize: onnxruntime"
+I1128 16:10:48.049405 2753365 onnxruntime.cc:2885] "Triton TRITONBACKEND API version: 1.19"
+I1128 16:10:48.049418 2753365 onnxruntime.cc:2891] "'onnxruntime' TRITONBACKEND API version: 1.19"
+I1128 16:10:48.049437 2753365 onnxruntime.cc:2921] "backend configuration:\n{\"cmdline\":{\"auto-complete-config\":\"true\",\"backend-directory\":\"/opt/tritonserver/backends\",\"min-compute-capability\":\"6.000000\",\"default-max-batch-size\":\"4\"}}"
+I1128 16:10:48.144748 2753365 onnxruntime.cc:2986] "TRITONBACKEND_ModelInitialize: solar_anomaly (version 1)"
+I1128 16:10:48.152724 2753365 onnxruntime.cc:984] "skipping model configuration auto-complete for 'solar_anomaly': inputs and outputs already specified"
+I1128 16:10:48.153782 2753365 onnxruntime.cc:3051] "TRITONBACKEND_ModelInstanceInitialize: solar_anomaly_0_0 (GPU device 0)"
+[1;31m2026-11-28 19:10:50.736562029 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753509, index: 0, mask: {32, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-28 19:10:50.736595812 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753510, index: 1, mask: {1, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-28 19:10:50.739695589 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753511, index: 2, mask: {33, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-28 19:10:50.742705826 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753525, index: 16, mask: {40, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-28 19:10:50.742732918 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753528, index: 19, mask: {10, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-28 19:10:50.742705826 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753524, index: 15, mask: {8, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-28 19:10:50.745684163 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2753526, index: 17, mask: {9, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+
+== 2. benchmark (official NGC Triton, ONNX Runtime GPU backend)
+   panels | method       | median ms   p99 ms | overhead vs GPU in-proc | same classes
+------------------------------------------------------------------------------------
+   10,000 | in-proc GPU  |      0.19     0.20 |                      - | -
+          | in-proc CPU  |      8.99     9.03 |            (reference) | True
+          | triton-grpc  |      4.96    16.36 |        +4.77 ms ( 26.8x) | True
+          | triton-http  |      4.71    21.78 |        +4.53 ms ( 25.5x) | True
+          | grpc-cudashm |      0.78     6.51 |        +0.59 ms (  4.2x) | True
+          | http-cudashm |      0.69     4.31 |        +0.50 ms (  3.7x) | True
+          | request size 0.5 MB of features + 0.0 MB of classes back
+------------------------------------------------------------------------------------
+  100,000 | in-proc GPU  |      0.52     4.56 |                      - | -
+          | in-proc CPU  |     61.38    89.66 |            (reference) | True
+          | triton-grpc  |     15.04    51.36 |       +14.52 ms ( 28.9x) | 99.9990% equal
+          | triton-http  |     26.72    45.24 |       +26.19 ms ( 51.2x) | 99.9990% equal
+          | grpc-cudashm |      4.10    14.16 |        +3.58 ms (  7.9x) | 99.9990% equal
+          | http-cudashm |      4.93    16.58 |        +4.41 ms (  9.5x) | 99.9990% equal
+          | request size 5.2 MB of features + 0.4 MB of classes back
+------------------------------------------------------------------------------------
+1,000,000 | in-proc GPU  |      4.60     4.61 |                      - | -
+          | in-proc CPU  |    460.13   460.58 |            (reference) | True
+          | triton-grpc  |    292.80   384.48 |      +288.19 ms ( 63.6x) | 99.9995% equal
+          | triton-http  |    231.87   287.10 |      +227.27 ms ( 50.4x) | 99.9995% equal
+          | grpc-cudashm |     31.00    50.97 |       +26.40 ms (  6.7x) | 99.9995% equal
+          | http-cudashm |     31.39    45.72 |       +26.78 ms (  6.8x) | 99.9995% equal
+          | request size 52.0 MB of features + 4.0 MB of classes back
+------------------------------------------------------------------------------------
+[2026-11-28T20:55:46.013] error: *** JOB 47874 ON jrcai09 CANCELLED AT 2026-11-28T20:55:46 DUE TO TIME LIMIT ***

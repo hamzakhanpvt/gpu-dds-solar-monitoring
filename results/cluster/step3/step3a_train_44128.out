@@ -1,0 +1,77 @@
+== training on GPU (NVIDIA GeForce RTX 3090)  node jrcai06
+forecast samples: train 1,118,400  val 270,280  test 866,760
+  epoch   1/25  train loss 0.00370  val loss 0.00621
+  epoch   2/25  train loss 0.00232  val loss 0.00644
+  epoch   3/25  train loss 0.00192  val loss 0.00661
+  epoch   4/25  train loss 0.00172  val loss 0.00685
+  epoch   5/25  train loss 0.00159  val loss 0.00691
+  epoch   6/25  train loss 0.00152  val loss 0.00703
+  epoch   7/25  train loss 0.00144  val loss 0.00700
+  epoch   8/25  train loss 0.00140  val loss 0.00689
+  epoch   9/25  train loss 0.00135  val loss 0.00705
+  epoch  10/25  train loss 0.00131  val loss 0.00699
+  epoch  11/25  train loss 0.00128  val loss 0.00712
+  epoch  12/25  train loss 0.00126  val loss 0.00706
+  epoch  13/25  train loss 0.00123  val loss 0.00714
+  epoch  14/25  train loss 0.00122  val loss 0.00718
+  epoch  15/25  train loss 0.00120  val loss 0.00713
+  epoch  16/25  train loss 0.00118  val loss 0.00716
+  epoch  17/25  train loss 0.00117  val loss 0.00714
+  epoch  18/25  train loss 0.00116  val loss 0.00718
+  epoch  19/25  train loss 0.00114  val loss 0.00718
+  epoch  20/25  train loss 0.00113  val loss 0.00721
+  epoch  21/25  train loss 0.00113  val loss 0.00718
+  epoch  22/25  train loss 0.00112  val loss 0.00720
+  epoch  23/25  train loss 0.00111  val loss 0.00721
+  epoch  24/25  train loss 0.00111  val loss 0.00722
+  epoch  25/25  train loss 0.00111  val loss 0.00721
+  epoch   1/25  train loss 0.15036  val loss 0.08884
+  epoch   2/25  train loss 0.07915  val loss 0.08624
+  epoch   3/25  train loss 0.07793  val loss 0.08664
+  epoch   4/25  train loss 0.07679  val loss 0.08678
+  epoch   5/25  train loss 0.07636  val loss 0.08434
+  epoch   6/25  train loss 0.07551  val loss 0.08356
+  epoch   7/25  train loss 0.07506  val loss 0.08285
+  epoch   8/25  train loss 0.07485  val loss 0.08282
+  epoch   9/25  train loss 0.07442  val loss 0.08238
+  epoch  10/25  train loss 0.07405  val loss 0.08194
+  epoch  11/25  train loss 0.07366  val loss 0.08221
+  epoch  12/25  train loss 0.07364  val loss 0.08142
+  epoch  13/25  train loss 0.07317  val loss 0.08171
+  epoch  14/25  train loss 0.07302  val loss 0.08156
+  epoch  15/25  train loss 0.07282  val loss 0.08133
+  epoch  16/25  train loss 0.07267  val loss 0.08178
+  epoch  17/25  train loss 0.07251  val loss 0.08113
+  epoch  18/25  train loss 0.07230  val loss 0.08094
+  epoch  19/25  train loss 0.07223  val loss 0.08085
+  epoch  20/25  train loss 0.07208  val loss 0.08073
+  epoch  21/25  train loss 0.07197  val loss 0.08080
+  epoch  22/25  train loss 0.07189  val loss 0.08075
+  epoch  23/25  train loss 0.07180  val loss 0.08080
+  epoch  24/25  train loss 0.07175  val loss 0.08080
+  epoch  25/25  train loss 0.07173  val loss 0.08075
+
+========== FORECAST (test set, daylight targets) ==========
+ horizon |  MLP MAE    RMSE | persist MAE    RMSE | smart MAE    RMSE   (W per panel)
+    1min |     9.22   16.88 |       10.72   22.50 |     10.57   22.49
+   15min |    14.50   24.67 |       22.63   35.30 |     17.68   33.61
+   60min |    18.14   30.88 |       45.02   54.82 |     19.33   35.14
+
+========== ANOMALY (test set, daylight panels) ==========
+         class |  prec recall    F1 |  support | rule recall
+        normal | 0.993 0.986  0.990 |  281,315 |   -
+       shading | 0.996 0.994  0.995 |   18,960 | 0.999
+  open_circuit | 1.000 1.000  1.000 |    9,406 | 1.000
+  bypass_diode | 1.000 1.000  1.000 |    9,336 | 1.000
+       soiling | 0.751 0.849  0.797 |   14,047 | 0.457
+   degradation | 0.904 0.926  0.915 |   14,186 | 0.509
+  stuck_sensor | 1.000 1.000  1.000 |    9,327 | 0.048
+  noisy_sensor | 0.996 0.999  0.998 |    9,458 | 0.015
+       dropout | 0.998 0.997  0.998 |    7,465 | 0.000
+macro-F1 over fault classes: 0.963
+binary fault/no-fault  MLP: P 0.958 R 0.980 F1 0.969   rule: P 0.988 R 0.563 F1 0.717
+
+training time: forecaster 26.1 s, anomaly 33.9 s on GPU (NVIDIA GeForce RTX 3090)
+inference anomaly_100000_panels: 0.49 ms
+inference anomaly_1000000_panels: 4.49 ms
+saved: models/forecaster.npz anomaly.npz report.json

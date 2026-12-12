@@ -1,0 +1,77 @@
+== training on CPU
+forecast samples: train 1,118,400  val 270,280  test 866,760
+  epoch   1/25  train loss 0.00370  val loss 0.00615
+  epoch   2/25  train loss 0.00232  val loss 0.00642
+  epoch   3/25  train loss 0.00193  val loss 0.00654
+  epoch   4/25  train loss 0.00172  val loss 0.00677
+  epoch   5/25  train loss 0.00160  val loss 0.00680
+  epoch   6/25  train loss 0.00152  val loss 0.00702
+  epoch   7/25  train loss 0.00145  val loss 0.00713
+  epoch   8/25  train loss 0.00140  val loss 0.00699
+  epoch   9/25  train loss 0.00136  val loss 0.00707
+  epoch  10/25  train loss 0.00132  val loss 0.00701
+  epoch  11/25  train loss 0.00129  val loss 0.00703
+  epoch  12/25  train loss 0.00127  val loss 0.00695
+  epoch  13/25  train loss 0.00125  val loss 0.00707
+  epoch  14/25  train loss 0.00123  val loss 0.00709
+  epoch  15/25  train loss 0.00121  val loss 0.00702
+  epoch  16/25  train loss 0.00119  val loss 0.00705
+  epoch  17/25  train loss 0.00118  val loss 0.00701
+  epoch  18/25  train loss 0.00116  val loss 0.00711
+  epoch  19/25  train loss 0.00115  val loss 0.00703
+  epoch  20/25  train loss 0.00114  val loss 0.00704
+  epoch  21/25  train loss 0.00114  val loss 0.00702
+  epoch  22/25  train loss 0.00113  val loss 0.00706
+  epoch  23/25  train loss 0.00112  val loss 0.00705
+  epoch  24/25  train loss 0.00112  val loss 0.00707
+  epoch  25/25  train loss 0.00112  val loss 0.00706
+  epoch   1/25  train loss 0.15025  val loss 0.08883
+  epoch   2/25  train loss 0.07914  val loss 0.08627
+  epoch   3/25  train loss 0.07791  val loss 0.08592
+  epoch   4/25  train loss 0.07683  val loss 0.08607
+  epoch   5/25  train loss 0.07632  val loss 0.08442
+  epoch   6/25  train loss 0.07562  val loss 0.08356
+  epoch   7/25  train loss 0.07503  val loss 0.08280
+  epoch   8/25  train loss 0.07479  val loss 0.08338
+  epoch   9/25  train loss 0.07449  val loss 0.08247
+  epoch  10/25  train loss 0.07406  val loss 0.08203
+  epoch  11/25  train loss 0.07368  val loss 0.08229
+  epoch  12/25  train loss 0.07358  val loss 0.08149
+  epoch  13/25  train loss 0.07318  val loss 0.08164
+  epoch  14/25  train loss 0.07305  val loss 0.08181
+  epoch  15/25  train loss 0.07284  val loss 0.08144
+  epoch  16/25  train loss 0.07268  val loss 0.08169
+  epoch  17/25  train loss 0.07250  val loss 0.08110
+  epoch  18/25  train loss 0.07231  val loss 0.08100
+  epoch  19/25  train loss 0.07223  val loss 0.08084
+  epoch  20/25  train loss 0.07207  val loss 0.08073
+  epoch  21/25  train loss 0.07196  val loss 0.08079
+  epoch  22/25  train loss 0.07188  val loss 0.08074
+  epoch  23/25  train loss 0.07179  val loss 0.08079
+  epoch  24/25  train loss 0.07174  val loss 0.08079
+  epoch  25/25  train loss 0.07173  val loss 0.08074
+
+========== FORECAST (test set, daylight targets) ==========
+ horizon |  MLP MAE    RMSE | persist MAE    RMSE | smart MAE    RMSE   (W per panel)
+    1min |     8.96   16.68 |       10.72   22.50 |     10.57   22.49
+   15min |    14.32   24.74 |       22.63   35.30 |     17.68   33.61
+   60min |    17.91   30.84 |       45.02   54.82 |     19.33   35.14
+
+========== ANOMALY (test set, daylight panels) ==========
+         class |  prec recall    F1 |  support | rule recall
+        normal | 0.994 0.986  0.990 |  281,315 |   -
+       shading | 0.996 0.994  0.995 |   18,960 | 0.999
+  open_circuit | 1.000 1.000  1.000 |    9,406 | 1.000
+  bypass_diode | 1.000 1.000  1.000 |    9,336 | 1.000
+       soiling | 0.750 0.849  0.797 |   14,047 | 0.457
+   degradation | 0.903 0.925  0.914 |   14,186 | 0.509
+  stuck_sensor | 1.000 1.000  1.000 |    9,327 | 0.048
+  noisy_sensor | 0.996 0.999  0.998 |    9,458 | 0.015
+       dropout | 0.997 0.997  0.997 |    7,465 | 0.000
+macro-F1 over fault classes: 0.962
+binary fault/no-fault  MLP: P 0.958 R 0.980 F1 0.969   rule: P 0.988 R 0.563 F1 0.717
+
+training time: forecaster 49.6 s, anomaly 44.1 s on CPU
+inference anomaly_100000_panels: 47.13 ms
+inference anomaly_1000000_panels: 441.63 ms
+saved: models_cpu/forecaster.npz anomaly.npz report.json

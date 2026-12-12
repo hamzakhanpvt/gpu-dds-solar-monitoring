@@ -1,0 +1,4 @@
+srun: error: _fwd_tree_get_addr: can't find address for host jrcai10, check slurm.conf
+srun: error: Task launch for StepId=43572.83 failed on node jrcai10: Can't find an address, check slurm.conf
+srun: error: Application launch failed: Can't find an address, check slurm.conf
+srun: Job step aborted

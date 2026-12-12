@@ -1,0 +1,41 @@
+[sub] warm-up (kernel compile) 0.1 s
+[sub] mode=cpu N=1000000 groups=4000 domain=47 waiting for data ...
+/SLURM/home/<user>/solar_project/step2/solar_analytics.py:22: RuntimeWarning: All-NaN slice encountered
+  med_p = xp.nanmedian(p, axis=1, keepdims=True)
+/SLURM/home/<user>/solar_project/step2/solar_analytics.py:23: RuntimeWarning: All-NaN slice encountered
+  med_v = xp.nanmedian(v, axis=1, keepdims=True)
+[sub] tick 9 e2e 4093.5 ms (dds 3765.01 | asm 4047.0 | h2d 0.000 | comp 43.06) backlog 0
+[sub] tick 19 e2e 4067.1 ms (dds 3596.63 | asm 3999.3 | h2d 0.000 | comp 64.28) backlog 0
+[sub] tick 29 e2e 3857.3 ms (dds 3611.22 | asm 3796.5 | h2d 0.000 | comp 57.13) backlog 0
+[sub] tick 39 e2e 3836.5 ms (dds 3379.71 | asm 3775.4 | h2d 0.000 | comp 57.49) backlog 0
+[sub] tick 49 e2e 3906.6 ms (dds 3420.20 | asm 3844.9 | h2d 0.000 | comp 57.19) backlog 0
+[sub] tick 59 e2e 3816.0 ms (dds 3441.43 | asm 3755.4 | h2d 0.000 | comp 56.96) backlog 0
+
+========== SUMMARY ==========
+mode=cpu  N=1000000  groups/tick=4000  ticks measured=64
+partial ticks=67  dropped ticks=0  stale samples=8194
+end-to-end ms   p50  3876.51  p95  4083.72  p99  4104.77  max  4123.99
+within 1 s      0.0 % of ticks
+  dds_lat_med_ms   median  3520.656   p99  3783.263
+  dds_lat_max_ms   median  3716.041   p99  3995.130
+  assemble_ms      median  3812.111   p99  4060.170
+  pack_ms          median     3.068   p99     4.260
+  queue_ms         median     0.057   p99     1.093
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    56.974   p99    63.180
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     1.897   p99     3.070
+throughput      58,328 panel-samples/s (arrival target 1,000,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 0.991  F1 0.995  (TP 5167 FP 0 FN 49)
+files: results/N1000000_cpu_ticks.csv  results/N1000000_cpu_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

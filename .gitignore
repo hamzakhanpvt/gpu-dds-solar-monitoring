@@ -3,14 +3,14 @@
 rti_license*
 *.key
 .env
-# generated
+# created when the scripts run from a clone (top-level step folders only)
 __pycache__/
 *.pyc
-data/
-models_*/
-triton_repo/
-containers/
+/step*/data/
+/step*/models_*/
+/step*/triton_repo/
+/step*/results/
+/step*/results_multi/
+/step*/*.out
+/containers/
 *.sif
-results_multi/
-step*/results/
-*.out

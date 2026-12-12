@@ -1,0 +1,40 @@
+== PPG=2500 QOS=solar_batch_qos.xml  node jrcai06  NVIDIA GeForce RTX 3090, 570.207
+
+################ N1000000_gpu-pinned_ppg2500 ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  groups/tick=400  ticks measured=34
+partial ticks=37  dropped ticks=0  stale samples=1679
+end-to-end ms   p50  3610.42  p95  3696.19  p99  3757.23  max  3779.08
+from 1st send   p50  3583.18  p95  3668.98  p99  3730.35   (excludes simulator time)
+complete ticks  0.0 % (all 400 groups arrived)
+within 1 s      0.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median  3297.483   p99  3538.723
+  dds_lat_max_ms   median  3522.848   p99  3698.403
+  assemble_ms      median  3600.301   p99  3747.085
+  pack_ms          median     0.413   p99     3.586
+  queue_ms         median     0.041   p99     6.659
+  h2d_ms           median     1.234   p99     1.276
+  compute_ms       median     3.046   p99     3.201
+  d2h_ms           median     0.285   p99     0.313
+  deliver_ms       median     3.014   p99     3.105
+throughput      76,838 panel-samples/s (arrival target 1,000,000/s at 1 s period)
+max backlog     1 ticks
+DDS status      samples lost 11407  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 1695 FP 0 FN 0)
+files: results/N1000000_gpu-pinned_ppg2500_ticks.csv  results/N1000000_gpu-pinned_ppg2500_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+ERROR DDS_QosProvider_lookup_object_from_profileI:ERROR: Profile 'Batch_Library::Participant' not found
+ERROR DDS_QosProvider_get_participant_qos_from_profile:ERROR: Profile 'Batch_Library::Participant' not found
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_gpu-pinned_ppg2500_pub0.log:[pub 0/4] DONE ticks=40 late=0 sim median 27.34 ms | write median 4.06 ms p99 5.52 ms
+results/N1000000_gpu-pinned_ppg2500_pub1.log:[pub 1/4] DONE ticks=40 late=0 sim median 29.05 ms | write median 3.70 ms p99 6.18 ms
+results/N1000000_gpu-pinned_ppg2500_pub2.log:[pub 2/4] DONE ticks=40 late=0 sim median 35.83 ms | write median 3.70 ms p99 7.99 ms
+results/N1000000_gpu-pinned_ppg2500_pub3.log:[pub 3/4] DONE ticks=40 late=0 sim median 31.47 ms | write median 3.74 ms p99 7.95 ms

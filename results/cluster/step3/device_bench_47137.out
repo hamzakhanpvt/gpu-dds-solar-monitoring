@@ -1,0 +1,29 @@
+== device {
+ "host": "jrcai09",
+ "os": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+ "python": "3.11.14",
+ "cpu": "x86_64",
+ "numpy": "2.4.6",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "gpu_mem_gb": 23.56,
+ "compute_capability": "8.6",
+ "cuda_driver": 13000,
+ "cuda_runtime": 12090,
+ "cupy": "14.2.0"
+}
+
+== host -> GPU copy of one tick (5 float32 values per panel)
+     10,000 panels     0.2 MB | pageable    0.028 ms (7.2 GB/s) | pinned    0.018 ms (10.84 GB/s)
+    100,000 panels     2.0 MB | pageable    0.129 ms (15.53 GB/s) | pinned    0.086 ms (23.22 GB/s)
+  1,000,000 panels    20.0 MB | pageable    1.123 ms (17.82 GB/s) | pinned    0.768 ms (26.03 GB/s)
+
+== full per-tick analytics (same code as the live subscriber; no DDS)
+     panels  dev |  copy in   compute  copy out     TOTAL       p99 | minute-close tick
+     10,000  gpu |     0.03      2.48      0.04      2.55      4.63 | 2.713 ms
+     10,000  cpu |     0.00      7.31      0.00      7.31      7.50 | 7.599 ms
+    100,000  gpu |     0.14      2.96      0.05      3.15      3.22 | 3.453 ms
+    100,000  cpu |     0.00     84.18      0.00     84.18     85.21 | 85.368 ms
+  1,000,000  gpu |     1.12     13.93      0.15     15.20     15.24 | 15.489 ms
+  1,000,000  cpu |     0.00    867.83      0.00    867.83    879.20 | 877.837 ms
+
+saved results/device_bench_rtx3090_47137.json  (all times in ms; medians over ticks with a full window)

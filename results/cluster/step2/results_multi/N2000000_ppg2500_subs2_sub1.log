@@ -1,0 +1,42 @@
+[sub] warm-up (kernel compile) 1.3 s
+[sub] participant QoS: Batch_Library::Participant
+[sub 1/2] mode=gpu-pinned N=2000000 groups=400 topic=solarBatchTopic_1 host=jrcai09 domain=48 waiting for data ...
+[sub] tick 9 e2e 438.3 ms (dds 15.06 | asm 428.9 | h2d 1.336 | comp 2.08) backlog 0
+[sub] tick 19 e2e 278.2 ms (dds 11.41 | asm 268.8 | h2d 1.333 | comp 2.08) backlog 0
+[sub] tick 29 e2e 290.7 ms (dds 11.62 | asm 281.1 | h2d 1.308 | comp 2.09) backlog 0
+[sub] tick 39 e2e 271.3 ms (dds 11.28 | asm 261.9 | h2d 1.336 | comp 2.08) backlog 0
+[sub] tick 49 e2e 284.1 ms (dds 11.47 | asm 274.5 | h2d 1.337 | comp 2.08) backlog 0
+[sub] tick 59 e2e 280.7 ms (dds 11.54 | asm 271.1 | h2d 1.320 | comp 2.09) backlog 0
+[sub] tick 69 e2e 281.5 ms (dds 11.56 | asm 271.8 | h2d 1.336 | comp 2.08) backlog 0
+
+========== SUMMARY ==========
+mode=gpu-pinned  N=2000000  subscriber 2 of 2 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   275.81  p95   438.23  p99   494.00  max   503.34
+from 1st send   p50   188.72  p95   346.66  p99   406.31   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    11.407   p99    16.356
+  dds_lat_max_ms   median    15.050   p99    40.755
+  assemble_ms      median   266.597   p99   484.561
+  pack_ms          median     9.595   p99     9.906
+  queue_ms         median     0.068   p99     0.317
+  h2d_ms           median     1.323   p99     1.348
+  compute_ms       median     2.081   p99     2.097
+  d2h_ms           median     0.291   p99     0.304
+  deliver_ms       median     3.138   p99     3.174
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 0.999  F1 1.000  (TP 101035 FP 1 FN 64)
+files: results_multi/N2000000_ppg2500_subs2_sub1_ticks.csv  results_multi/N2000000_ppg2500_subs2_sub1_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

@@ -1,0 +1,219 @@
+== node jrcai07  NVIDIA GeForce RTX 3090, 580.159.03  models=models
+
+################ N100000_gpu-pinned_p1_x1  (start 11:00 day 160, 150 s) ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=100000  subscriber 1 of 1 (100,000 panels)  groups/tick=40  ticks measured=10
+partial ticks=0  dropped ticks=8  stale samples=0
+end-to-end ms   p50    12.56  p95 10917.64  p99 11276.34  max 11366.01
+from 1st send   p50     6.60  p95 10911.48  p99 11270.30   (excludes simulator time)
+complete ticks  100.0 % (all 40 groups arrived)
+within 1 s      60.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     0.588   p99     2.879
+  dds_lat_max_ms   median     1.170   p99     3.635
+  assemble_ms      median    11.186   p99    12.335
+  pack_ms          median     0.835   p99     0.982
+  queue_ms         median     0.083   p99 10264.104
+  h2d_ms           median     0.173   p99     0.219
+  compute_ms       median     1.058   p99 10155.312
+  feat_ms          median     0.000   p99     2.452
+  infer_ms         median     0.000   p99     0.908
+  score_ms         median     0.000   p99 10151.862
+  rollup_ms        median     0.106   p99     0.137
+  d2h_ms           median     0.000   p99   177.007
+  deliver_ms       median     0.089   p99     0.149
+throughput      100,000 panel-samples/s (arrival target 100,000/s)
+max backlog     3 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (4 ticks, daylight panels) ----
+         normal  P 0.991  R 1.000  F1 0.995  support 388,212
+        shading  P 0.991  R 0.985  F1 0.988  support 2,454
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 1,205
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,218
+        soiling  P 0.000  R 0.000  F1 0.000  support 1,784
+    degradation  P 0.000  R 0.000  F1 0.000  support 1,756
+   stuck_sensor  P 1.000  R 0.999  F1 1.000  support 1,217
+   noisy_sensor  P 0.978  R 0.991  F1 0.984  support 1,193
+        dropout  P 0.988  R 1.000  F1 0.994  support 961
+  macro-F1 (faults present) 0.746   (raw model 0.908)
+  fault/no-fault F1: model+persistence 0.820  raw model 0.879  rule 0.615
+  healthy panels falsely flagged: 0.01% (raw model 0.69%)
+---- live forecasting (0 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N100000_gpu-pinned_p1_x1_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+
+################ N100000_cpu_p1_x1  (start 11:00 day 160, 150 s) ################
+========== SUMMARY ==========
+mode=cpu  N=100000  subscriber 1 of 1 (100,000 panels)  groups/tick=40  ticks measured=147
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    99.87  p95   101.28  p99   101.83  max   113.64
+from 1st send   p50    93.95  p95    95.36  p99    95.96   (excludes simulator time)
+complete ticks  100.0 % (all 40 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     0.495   p99     3.205
+  dds_lat_max_ms   median     1.068   p99     3.729
+  assemble_ms      median    10.812   p99    11.741
+  pack_ms          median     0.776   p99     0.929
+  queue_ms         median     0.056   p99     0.143
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    88.487   p99    90.376
+  feat_ms          median    42.144   p99    43.336
+  infer_ms         median    44.332   p99    46.010
+  score_ms         median     1.668   p99     1.701
+  rollup_ms        median     0.294   p99     0.340
+  d2h_ms           median     0.330   p99     0.347
+  deliver_ms       median     0.190   p99     0.241
+  minute close + forecast: median 0.616 ms  max 0.640 ms (2 minutes)
+throughput      100,000 panel-samples/s (arrival target 100,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (141 ticks, daylight panels) ----
+         normal  P 0.992  R 1.000  F1 0.996  support 13,706,167
+        shading  P 0.992  R 0.987  F1 0.989  support 85,645
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 41,833
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 44,929
+        soiling  P 0.786  R 0.084  F1 0.152  support 64,975
+    degradation  P 0.937  R 0.192  F1 0.319  support 63,882
+   stuck_sensor  P 0.995  R 0.999  F1 0.997  support 39,408
+   noisy_sensor  P 0.981  R 0.990  F1 0.985  support 44,034
+        dropout  P 0.983  R 1.000  F1 0.991  support 9,127
+  macro-F1 (faults present) 0.804   (raw model 0.909)
+  fault/no-fault F1: model+persistence 0.831  raw model 0.870  rule 0.649
+  healthy panels falsely flagged: 0.02% (raw model 0.70%)
+---- live forecasting (2 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N100000_cpu_p1_x1_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=150 late=0 sim median 9.28 ms | write median 1.18 ms p99 1.86 ms
+[pub 1/4] DONE ticks=150 late=0 sim median 5.83 ms | write median 1.06 ms p99 1.62 ms
+[pub 2/4] DONE ticks=150 late=0 sim median 6.16 ms | write median 1.01 ms p99 1.88 ms
+[pub 3/4] DONE ticks=150 late=0 sim median 8.91 ms | write median 1.25 ms p99 1.96 ms
+
+################ N1000000_gpu-pinned_p1_x1  (start 11:00 day 160, 150 s) ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=145
+partial ticks=0  dropped ticks=2  stale samples=0
+end-to-end ms   p50    70.67  p95    80.79  p99  3744.18  max  5161.72
+from 1st send   p50    34.27  p95    42.58  p99  3709.85   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      97.2 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.649   p99    18.208
+  dds_lat_max_ms   median    11.215   p99    19.657
+  assemble_ms      median    54.399   p99    64.277
+  pack_ms          median     4.846   p99     7.514
+  queue_ms         median     0.263   p99  2688.050
+  h2d_ms           median     1.369   p99     1.406
+  compute_ms       median    13.881   p99   415.080
+  feat_ms          median     7.817   p99     7.973
+  infer_ms         median     4.734   p99     4.803
+  score_ms         median     1.217   p99     2.300
+  rollup_ms        median     0.100   p99     2.169
+  d2h_ms           median     0.361   p99     0.649
+  deliver_ms       median     0.150   p99     0.293
+  minute close + forecast: median 2544.831 ms  max 5089.376 ms (2 minutes)
+throughput      986,395 panel-samples/s (arrival target 1,000,000/s)
+max backlog     3 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (139 ticks, daylight panels) ----
+         normal  P 0.991  R 1.000  F1 0.996  support 135,118,108
+        shading  P 0.992  R 0.987  F1 0.990  support 824,324
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 406,462
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 426,945
+        soiling  P 0.770  R 0.073  F1 0.134  support 673,427
+    degradation  P 0.912  R 0.177  F1 0.297  support 653,404
+   stuck_sensor  P 0.994  R 0.999  F1 0.997  support 374,868
+   noisy_sensor  P 0.981  R 0.989  F1 0.985  support 426,719
+        dropout  P 0.980  R 1.000  F1 0.990  support 95,743
+  macro-F1 (faults present) 0.799   (raw model 0.907)
+  fault/no-fault F1: model+persistence 0.819  raw model 0.867  rule 0.631
+  healthy panels falsely flagged: 0.02% (raw model 0.71%)
+---- live forecasting (2 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=150 late=0 sim median 37.78 ms | write median 5.76 ms p99 7.41 ms
+[pub 1/4] DONE ticks=150 late=0 sim median 37.64 ms | write median 5.30 ms p99 8.26 ms
+[pub 2/4] DONE ticks=150 late=0 sim median 37.94 ms | write median 4.80 ms p99 7.78 ms
+[pub 3/4] DONE ticks=150 late=0 sim median 37.92 ms | write median 4.87 ms p99 6.85 ms
+
+################ N1000000_cpu_p1_x1  (start 11:00 day 160, 150 s) ################
+========== SUMMARY ==========
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=147
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   916.93  p95   925.12  p99   930.97  max   936.76
+from 1st send   p50   880.03  p95   887.54  p99   894.35   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.531   p99    14.485
+  dds_lat_max_ms   median    11.037   p99    18.309
+  assemble_ms      median    54.725   p99    62.668
+  pack_ms          median     4.748   p99     7.386
+  queue_ms         median     0.287   p99     0.625
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median   858.578   p99   873.462
+  feat_ms          median   375.830   p99   391.409
+  infer_ms         median   459.602   p99   462.738
+  score_ms         median    19.403   p99    19.701
+  rollup_ms        median     2.860   p99     2.967
+  d2h_ms           median     3.162   p99     3.319
+  deliver_ms       median     0.214   p99     0.234
+  minute close + forecast: median 6.274 ms  max 6.324 ms (2 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (141 ticks, daylight panels) ----
+         normal  P 0.992  R 1.000  F1 0.996  support 137,062,349
+        shading  P 0.993  R 0.987  F1 0.990  support 836,402
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 412,347
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 433,027
+        soiling  P 0.765  R 0.080  F1 0.145  support 683,046
+    degradation  P 0.910  R 0.187  F1 0.310  support 662,745
+   stuck_sensor  P 0.994  R 0.999  F1 0.997  support 380,437
+   noisy_sensor  P 0.982  R 0.989  F1 0.986  support 432,814
+        dropout  P 0.980  R 1.000  F1 0.990  support 96,833
+  macro-F1 (faults present) 0.802   (raw model 0.908)
+  fault/no-fault F1: model+persistence 0.821  raw model 0.868  rule 0.631
+  healthy panels falsely flagged: 0.03% (raw model 0.70%)
+---- live forecasting (2 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_cpu_p1_x1_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=150 late=0 sim median 38.11 ms | write median 5.37 ms p99 7.66 ms
+[pub 1/4] DONE ticks=150 late=0 sim median 38.02 ms | write median 5.35 ms p99 7.77 ms
+[pub 2/4] DONE ticks=150 late=0 sim median 38.32 ms | write median 4.81 ms p99 6.62 ms
+[pub 3/4] DONE ticks=150 late=0 sim median 38.14 ms | write median 5.68 ms p99 7.90 ms
+
+################ N100000_gpu-pinned_p0.1_x100  (start 0:00 day 160, 900 s) ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=100000  subscriber 1 of 1 (100,000 panels)  groups/tick=40  ticks measured=8997
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    12.60  p95    16.88  p99    18.47  max   119.42
+from 1st send   p50     7.46  p95     9.60  p99    10.89   (excludes simulator time)
+complete ticks  100.0 % (all 40 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     0.832   p99     2.258
+  dds_lat_max_ms   median     1.355   p99     2.430
+  assemble_ms      median     8.604   p99    14.297
+  pack_ms          median     0.746   p99     0.894
+  queue_ms         median     0.064   p99     0.132
+  h2d_ms           median     0.171   p99     0.186
+  compute_ms       median     2.860   p99     4.427
+  feat_ms          median     2.090   p99     2.231
+  infer_ms         median     0.636   p99     0.687
+  score_ms         median     0.002   p99     0.003
+  rollup_ms        median     0.101   p99     0.164
+  d2h_ms           median     0.580   p99     0.655
+  deliver_ms       median     0.239   p99     0.301
+  minute close + forecast: median 0.392 ms  max 99.641 ms (1499 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     1 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (0 ticks, daylight panels) ----   [scoring off: fast mode]
+  macro-F1 (faults present) nan   (raw model nan)
+  fault/no-fault F1: model+persistence 0.000  raw model 0.000  rule 0.000
+  healthy panels falsely flagged: 0.00% (raw model 0.00%)
+---- live forecasting (1499 minutes rolled up, 1 days closed) ----
+  +  1min  model: MAE 23.68 RMSE 31.82 W   smart: MAE 36.10 RMSE 50.98 W   persist: MAE 36.12 RMSE 50.98 W   (n=273200)
+  + 15min  model: MAE 34.00 RMSE 42.49 W   smart: MAE 60.99 RMSE 77.91 W   persist: MAE 61.61 RMSE 78.21 W   (n=270400)
+  + 60min  model: MAE 46.07 RMSE 56.46 W   smart: MAE 39.71 RMSE 56.75 W   persist: MAE 51.45 RMSE 64.84 W   (n=252400)
+files: results/N100000_gpu-pinned_p0.1_x100_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=9000 late=0 sim median 6.55 ms | write median 0.96 ms p99 1.26 ms
+[pub 1/4] DONE ticks=9000 late=0 sim median 5.86 ms | write median 0.97 ms p99 1.26 ms
+[pub 2/4] DONE ticks=9000 late=0 sim median 6.38 ms | write median 0.93 ms p99 1.23 ms
+[pub 3/4] DONE ticks=9000 late=0 sim median 6.58 ms | write median 0.95 ms p99 1.24 ms

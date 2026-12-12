@@ -1,0 +1,39 @@
+[sub] warm-up (kernel compile) 0.2 s
+[sub] participant QoS: Batch_Library::Participant
+[sub 0/1] mode=gpu-pinned N=1000000 groups=400 topic=solarBatchTopic host=jrcai07 domain=48 waiting for data ...
+[sub] tick 9 e2e 464.4 ms (dds 4.25 | asm 454.6 | h2d 1.250 | comp 2.12) backlog 0
+[sub] tick 19 e2e 471.5 ms (dds 4.04 | asm 462.2 | h2d 1.229 | comp 2.08) backlog 0
+[sub] tick 31 e2e 4494.8 ms (dds 3915.43 | asm 4484.4 | h2d 1.313 | comp 3.06) backlog 0
+[sub] tick 44 e2e 4292.5 ms (dds 3712.10 | asm 4282.1 | h2d 1.229 | comp 3.10) backlog 0
+
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=40
+partial ticks=15  dropped ticks=0  stale samples=19
+end-to-end ms   p50   470.47  p95  4447.30  p99  4793.49  max  4984.48
+from 1st send   p50   419.77  p95  4396.13  p99  4494.42   (excludes simulator time)
+complete ticks  62.5 % (all 400 groups arrived)
+within 1 s      60.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     4.044   p99  3971.730
+  dds_lat_max_ms   median     9.031   p99  4006.690
+  assemble_ms      median   460.876   p99  4783.179
+  pack_ms          median     8.236   p99     8.630
+  queue_ms         median     0.062   p99     6.585
+  h2d_ms           median     1.276   p99     1.335
+  compute_ms       median     2.099   p99     3.126
+  d2h_ms           median     0.296   p99     0.322
+  deliver_ms       median     3.139   p99     3.274
+throughput      607,394 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     1 ticks
+DDS status      samples lost 10162  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 22387 FP 0 FN 0)
+files: results_multi/N1000000_ppg2500_subs1_spread400_sub0_ticks.csv  results_multi/N1000000_ppg2500_subs1_spread400_sub0_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

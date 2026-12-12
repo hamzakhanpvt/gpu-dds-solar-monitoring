@@ -1,0 +1,58 @@
+[triton] model loaded on CPU, warm-up 0.0 s
+I1123 10:59:24.249986 2411149 pinned_memory_manager.cc:277] "Pinned memory pool is created at '0x6ffc9e000000' with size 268435456"
+I1123 10:59:24.252210 2411149 cuda_memory_manager.cc:107] "CUDA memory pool is created on device 0 with size 67108864"
+I1123 10:59:24.259087 2411149 server.cc:604] 
++------------------+------+
+| Repository Agent | Path |
++------------------+------+
++------------------+------+
+
+I1123 10:59:24.259119 2411149 server.cc:631] 
++---------+------+--------+
+| Backend | Path | Config |
++---------+------+--------+
++---------+------+--------+
+
+I1123 10:59:24.259127 2411149 server.cc:674] 
++-------+---------+--------+
+| Model | Version | Status |
++-------+---------+--------+
++-------+---------+--------+
+
+I1123 10:59:24.324569 2411149 metrics.cc:877] "Collecting metrics for GPU 0: NVIDIA GeForce RTX 3090"
+I1123 10:59:24.326778 2411149 metrics.cc:770] "Collecting CPU metrics"
+I1123 10:59:24.327993 2411149 tritonserver.cc:2598] 
++----------------------------------+------------------------------------------+
+| Option                           | Value                                    |
++----------------------------------+------------------------------------------+
+| server_id                        | triton                                   |
+| server_version                   | 2.51.0                                   |
+| server_extensions                | classification sequence model_repository |
+|                                  |  model_repository(unload_dependents) sch |
+|                                  | edule_policy model_configuration system_ |
+|                                  | shared_memory cuda_shared_memory binary_ |
+|                                  | tensor_data parameters statistics trace  |
+|                                  | logging                                  |
+| model_repository_path[0]         | /SLURM/home/<user>/.cache/pytr |
+|                                  | iton/workspace_dpekd54g/model-store      |
+| model_control_mode               | MODE_EXPLICIT                            |
+| startup_models_0                 | *                                        |
+| strict_model_config              | 0                                        |
+| model_config_name                |                                          |
+| rate_limit                       | OFF                                      |
+| pinned_memory_pool_byte_size     | 268435456                                |
+| cuda_memory_pool_byte_size{0}    | 67108864                                 |
+| min_supported_compute_capability | 6.0                                      |
+| strict_readiness                 | 1                                        |
+| exit_timeout                     | 30                                       |
+| cache_enabled                    | 0                                        |
++----------------------------------+------------------------------------------+
+
+I1123 10:59:24.379149 2411149 grpc_server.cc:2558] "Started GRPCInferenceService at 0.0.0.0:18304"
+I1123 10:59:24.379479 2411149 http_server.cc:4713] "Started HTTPService at 0.0.0.0:18303"
+I1123 10:59:24.422519 2411149 http_server.cc:362] "Started Metrics Service at 0.0.0.0:18305"
+E1123 10:59:24.753108 2411149 model_repository_manager.cc:470] "Failed to set config modification time: model_config_content_name_ is empty"
+I1123 10:59:24.753381 2411149 model_lifecycle.cc:472] "loading: solar_anomaly:1"
+I1123 10:59:27.001082 2411149 python_be.cc:2249] "TRITONBACKEND_ModelInstanceInitialize: solar_anomaly_0_0 (CPU device 0)"
+I1123 10:59:27.513069 2411149 model_lifecycle.cc:839] "successfully loaded 'solar_anomaly'"
+[triton] serving solar_anomaly  http:18303  grpc:18304

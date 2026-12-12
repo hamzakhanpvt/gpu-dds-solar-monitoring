@@ -1,0 +1,57 @@
+[sub] warm-up (kernel compile) 0.0 s
+[sub] mode=cpu N=1000 groups=4 domain=47 waiting for data ...
+/SLURM/home/<user>/solar_project/step2/solar_analytics.py:22: RuntimeWarning: All-NaN slice encountered
+  med_p = xp.nanmedian(p, axis=1, keepdims=True)
+/SLURM/home/<user>/solar_project/step2/solar_analytics.py:23: RuntimeWarning: All-NaN slice encountered
+  med_v = xp.nanmedian(v, axis=1, keepdims=True)
+[sub] tick 9 e2e 503.0 ms (dds 0.28 | asm 501.7 | h2d 0.000 | comp 1.08) backlog 0
+[sub] tick 19 e2e 503.0 ms (dds 0.29 | asm 501.8 | h2d 0.000 | comp 1.02) backlog 0
+[sub] tick 29 e2e 503.0 ms (dds 0.24 | asm 501.7 | h2d 0.000 | comp 1.14) backlog 0
+[sub] tick 39 e2e 503.2 ms (dds 0.29 | asm 502.0 | h2d 0.000 | comp 1.01) backlog 0
+[sub] tick 49 e2e 503.2 ms (dds 0.29 | asm 502.0 | h2d 0.000 | comp 1.02) backlog 0
+[sub] tick 59 e2e 503.2 ms (dds 0.31 | asm 502.0 | h2d 0.000 | comp 1.00) backlog 0
+[sub] tick 69 e2e 503.2 ms (dds 0.29 | asm 502.0 | h2d 0.000 | comp 1.00) backlog 0
+
+========== SUMMARY ==========
+mode=cpu  N=1000  groups/tick=4  ticks measured=67
+partial ticks=70  dropped ticks=0  stale samples=0
+end-to-end ms   p50   503.17  p95   505.94  p99   506.44  max   506.52
+within 1 s      100.0 % of ticks
+  dds_lat_med_ms   median     0.277   p99     0.331
+  dds_lat_max_ms   median     0.277   p99     0.331
+  assemble_ms      median   502.021   p99   505.267
+  pack_ms          median     0.025   p99     0.031
+  queue_ms         median     0.052   p99     0.134
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median     0.999   p99     1.155
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     0.066   p99     0.082
+throughput      250 panel-samples/s (arrival target 1,000/s at 1 s period)
+max backlog     0 ticks
+files: results/N1000_cpu_ticks.csv  results/N1000_cpu_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
+  Participant name: "", address: "udpv4://10.22.188.17:19172", GUID: 0x0101568A,0xC0F6E251,0x635A40D6:0x000001C1
+  Reason: Exceeds the license limit of 6 DomainParticipants.
+  Please contact evaluations@rti.com for a license that removes these restrictions.
+[RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
+  Participant name: "", address: "udpv4://10.22.188.17:19174", GUID: 0x01019CFE,0x88347AE8,0x9A98D03A:0x000001C1
+  Reason: Exceeds the license limit of 6 DomainParticipants.
+  Please contact evaluations@rti.com for a license that removes these restrictions.
+[RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
+  Participant name: "", address: "udpv4://10.22.188.17:19176", GUID: 0x010193FE,0xF532909E,0x41516818:0x000001C1
+  Reason: Exceeds the license limit of 6 DomainParticipants.
+  Please contact evaluations@rti.com for a license that removes these restrictions.
+[RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
+  Participant name: "", address: "udpv4://10.22.188.17:19178", GUID: 0x01017982,0x62221810,0xAE1C3F61:0x000001C1
+  Reason: Exceeds the license limit of 6 DomainParticipants.
+  Please contact evaluations@rti.com for a license that removes these restrictions.

@@ -1,0 +1,199 @@
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  ports http 18303 grpc 18304
+== 1. CuPy check in the triton environment
+Traceback (most recent call last):
+  File "cupy_backends/cuda/_softlink.pyx", line 25, in cupy_backends.cuda._softlink.SoftLink.__init__
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/ctypes/__init__.py", line 376, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libnvrtc.so.12: cannot open shared object file: No such file or directory
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/cupy/_creation/basic.py", line 184, in ones
+    a.fill(1)
+  File "cupy/_core/core.pyx", line 819, in cupy._core.core._ndarray_base.fill
+  File "cupy/_core/core.pyx", line 845, in cupy._core.core._ndarray_base.fill
+  File "cupy/_core/_kernel.pyx", line 920, in cupy._core._kernel.ElementwiseKernel.__call__
+  File "cupy/_core/_kernel.pyx", line 945, in cupy._core._kernel.ElementwiseKernel._get_elementwise_kernel
+  File "cupy/_util.pyx", line 67, in cupy._util.memoize.decorator.ret
+  File "cupy/_core/_kernel.pyx", line 728, in cupy._core._kernel._get_elementwise_kernel
+  File "cupy/_core/_kernel.pyx", line 82, in cupy._core._kernel._get_simple_elementwise_kernel_from_code
+  File "cupy/_core/core.pyx", line 2375, in cupy._core.core.compile_with_cache
+  File "cupy/_core/core.pyx", line 2320, in cupy._core.core.assemble_cupy_compiler_options
+  File "cupy_backends/cuda/libs/nvrtc.pyx", line 57, in cupy_backends.cuda.libs.nvrtc.getVersion
+  File "cupy_backends/cuda/libs/_cnvrtc.pxi", line 72, in cupy_backends.cuda.libs.nvrtc.initialize
+  File "cupy_backends/cuda/libs/_cnvrtc.pxi", line 75, in cupy_backends.cuda.libs.nvrtc._initialize
+  File "cupy_backends/cuda/libs/_cnvrtc.pxi", line 153, in cupy_backends.cuda.libs.nvrtc._get_softlink
+  File "cupy_backends/cuda/_softlink.pyx", line 32, in cupy_backends.cuda._softlink.SoftLink.__init__
+RuntimeError: CuPy failed to load libnvrtc.so.12: OSError: libnvrtc.so.12: cannot open shared object file: No such file or directory
+   CuPy failed in the triton environment -> serving on CPU instead (see error above)
+== 2. starting Triton server
+[triton] model loaded on CPU, warm-up 0.0 s
+[triton] serving solar_anomaly  http:18303  grpc:18304
+
+== 3. benchmark
+   panels | method       | median ms   p99 ms | overhead vs in-process | same classes
+------------------------------------------------------------------------------------
+   10,000 | in-process   |      0.19     0.20 |                      - | -
+          | triton-grpc  |     14.22    14.77 |       +14.03 ms ( 76.7x) | True
+          | triton-http  |     14.04    14.28 |       +13.86 ms ( 75.8x) | True
+          | request size 0.5 MB of features + 0.0 MB of classes back
+------------------------------------------------------------------------------------
+  100,000 | in-process   |      0.53     0.54 |                      - | -
+          | triton-grpc  |     72.90    76.33 |       +72.38 ms (138.7x) | True
+          | triton-http  |     66.96    76.01 |       +66.43 ms (127.3x) | True
+          | request size 5.2 MB of features + 0.4 MB of classes back
+------------------------------------------------------------------------------------
+1,000,000 | in-process   |      4.60     4.62 |                      - | -
+          | triton-grpc  |    690.35   763.10 |      +685.74 ms (150.0x) | True
+          | triton-http  |    653.53   658.95 |      +648.92 ms (142.0x) | True
+          | request size 52.0 MB of features + 4.0 MB of classes back
+------------------------------------------------------------------------------------
+
+== 4. live runs with Triton inference
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  models=models
+
+################ N1000000_gpu-pinned_p1_x1_triton-grpc  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=triton-grpc
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   794.94  p95   838.35  p99   872.22  max   890.16
+from 1st send   p50   756.84  p95   800.84  p99   832.78   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    12.765   p99    19.594
+  dds_lat_max_ms   median    17.413   p99    22.826
+  assemble_ms      median    61.261   p99    67.905
+  pack_ms          median     7.166   p99     7.844
+  queue_ms         median     0.435   p99     1.002
+  h2d_ms           median     1.239   p99     1.278
+  compute_ms       median   730.925   p99   806.170
+  feat_ms          median     7.819   p99     7.973
+  infer_ms         median   721.608   p99   796.822
+  score_ms         median     1.542   p99     1.748
+  rollup_ms        median     0.113   p99     2.054
+  d2h_ms           median     0.435   p99     0.581
+  deliver_ms       median     0.219   p99     0.268
+  minute close + forecast: median 0.342 ms  max 0.415 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_triton-grpc_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 40.53 ms | write median 4.27 ms p99 6.76 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 39.27 ms | write median 4.60 ms p99 6.94 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 39.01 ms | write median 4.66 ms p99 6.64 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 39.24 ms | write median 4.47 ms p99 6.61 ms
+
+################ N100000_gpu-pinned_p1_x1_triton-grpc  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=triton-grpc
+mode=gpu-pinned  N=100000  subscriber 1 of 1 (100,000 panels)  groups/tick=40  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    90.10  p95    94.15  p99    96.87  max   159.59
+from 1st send   p50    82.90  p95    86.27  p99    88.86   (excludes simulator time)
+complete ticks  100.0 % (all 40 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     0.623   p99     2.320
+  dds_lat_max_ms   median     1.383   p99     2.526
+  assemble_ms      median    11.006   p99    13.378
+  pack_ms          median     0.760   p99     0.930
+  queue_ms         median     0.076   p99     0.153
+  h2d_ms           median     0.157   p99     0.196
+  compute_ms       median    78.157   p99    82.871
+  feat_ms          median     2.106   p99     2.278
+  infer_ms         median    75.086   p99    80.290
+  score_ms         median     1.396   p99     1.475
+  rollup_ms        median     0.076   p99     0.112
+  d2h_ms           median     0.374   p99     0.666
+  deliver_ms       median     0.199   p99     0.234
+  minute close + forecast: median 0.297 ms  max 0.377 ms (7 minutes)
+throughput      100,000 panel-samples/s (arrival target 100,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.998  R 0.998  F1 0.998  support 29,209,693
+        shading  P 0.984  R 0.986  F1 0.985  support 139,409
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 72,131
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 109,614
+        soiling  P 0.739  R 0.650  F1 0.691  support 158,601
+    degradation  P 0.895  R 0.849  F1 0.871  support 159,332
+   stuck_sensor  P 0.994  R 0.998  F1 0.996  support 48,587
+   noisy_sensor  P 0.977  R 0.990  F1 0.984  support 99,218
+        dropout  P 0.975  R 1.000  F1 0.987  support 3,415
+  macro-F1 (faults present) 0.939   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.923  raw model 0.859  rule 0.647
+  healthy panels falsely flagged: 0.16% (raw model 0.71%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N100000_gpu-pinned_p1_x1_triton-grpc_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 8.85 ms | write median 1.07 ms p99 1.88 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 9.08 ms | write median 1.14 ms p99 1.90 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 8.73 ms | write median 1.08 ms p99 1.94 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 5.97 ms | write median 1.02 ms p99 1.91 ms
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  models=models
+
+################ N1000000_gpu-pinned_p1_x1_triton-http  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=triton-http
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   763.85  p95   798.95  p99   809.58  max   863.93
+from 1st send   p50   726.46  p95   761.97  p99   773.03   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    11.338   p99    18.103
+  dds_lat_max_ms   median    11.872   p99    19.573
+  assemble_ms      median    56.402   p99    64.726
+  pack_ms          median     5.041   p99     7.363
+  queue_ms         median     0.418   p99     0.897
+  h2d_ms           median     1.181   p99     1.232
+  compute_ms       median   704.401   p99   743.257
+  feat_ms          median     7.850   p99     7.990
+  infer_ms         median   695.255   p99   734.242
+  score_ms         median     1.522   p99     1.594
+  rollup_ms        median     0.112   p99     1.994
+  d2h_ms           median     0.428   p99     0.600
+  deliver_ms       median     0.223   p99     0.247
+  minute close + forecast: median 0.356 ms  max 0.428 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_triton-http_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 38.50 ms | write median 4.77 ms p99 6.67 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 38.05 ms | write median 4.76 ms p99 6.84 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 38.55 ms | write median 4.52 ms p99 6.45 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 38.04 ms | write median 4.74 ms p99 6.49 ms
+== done

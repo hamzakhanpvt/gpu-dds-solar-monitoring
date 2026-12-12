@@ -1,0 +1,70 @@
+{"seq": 0, "sim_time_s": 43200.0, "farm_kw": 323.33, "n_flagged": 0, "flagged": []}
+{"seq": 1, "sim_time_s": 43201.0, "farm_kw": 323.45, "n_flagged": 0, "flagged": []}
+{"seq": 2, "sim_time_s": 43202.0, "farm_kw": 323.51, "n_flagged": 0, "flagged": []}
+{"seq": 3, "sim_time_s": 43203.0, "farm_kw": 323.5, "n_flagged": 0, "flagged": []}
+{"seq": 4, "sim_time_s": 43204.0, "farm_kw": 323.64, "n_flagged": 0, "flagged": []}
+{"seq": 5, "sim_time_s": 43205.0, "farm_kw": 323.76, "n_flagged": 0, "flagged": []}
+{"seq": 6, "sim_time_s": 43206.0, "farm_kw": 323.85, "n_flagged": 0, "flagged": []}
+{"seq": 7, "sim_time_s": 43207.0, "farm_kw": 323.86, "n_flagged": 0, "flagged": []}
+{"seq": 8, "sim_time_s": 43208.0, "farm_kw": 323.95, "n_flagged": 0, "flagged": []}
+{"seq": 9, "sim_time_s": 43209.0, "farm_kw": 323.95, "n_flagged": 0, "flagged": []}
+{"seq": 10, "sim_time_s": 43210.0, "farm_kw": 324.02, "n_flagged": 0, "flagged": []}
+{"seq": 11, "sim_time_s": 43211.0, "farm_kw": 324.25, "n_flagged": 0, "flagged": []}
+{"seq": 12, "sim_time_s": 43212.0, "farm_kw": 324.08, "n_flagged": 1, "flagged": [[164, 1]]}
+{"seq": 13, "sim_time_s": 43213.0, "farm_kw": 324.11, "n_flagged": 1, "flagged": [[164, 1]]}
+{"seq": 14, "sim_time_s": 43214.0, "farm_kw": 324.09, "n_flagged": 1, "flagged": [[164, 1]]}
+{"seq": 15, "sim_time_s": 43215.0, "farm_kw": 324.24, "n_flagged": 1, "flagged": [[164, 1]]}
+{"seq": 16, "sim_time_s": 43216.0, "farm_kw": 324.3, "n_flagged": 1, "flagged": [[164, 1]]}
+{"seq": 17, "sim_time_s": 43217.0, "farm_kw": 323.99, "n_flagged": 2, "flagged": [[164, 1], [775, 4]]}
+{"seq": 18, "sim_time_s": 43218.0, "farm_kw": 324.07, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 19, "sim_time_s": 43219.0, "farm_kw": 324.12, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 20, "sim_time_s": 43220.0, "farm_kw": 324.2, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 21, "sim_time_s": 43221.0, "farm_kw": 324.25, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 22, "sim_time_s": 43222.0, "farm_kw": 324.24, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 23, "sim_time_s": 43223.0, "farm_kw": 324.36, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 24, "sim_time_s": 43224.0, "farm_kw": 324.44, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 25, "sim_time_s": 43225.0, "farm_kw": 324.56, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 26, "sim_time_s": 43226.0, "farm_kw": 324.55, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 27, "sim_time_s": 43227.0, "farm_kw": 324.68, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 28, "sim_time_s": 43228.0, "farm_kw": 324.67, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 29, "sim_time_s": 43229.0, "farm_kw": 324.75, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 30, "sim_time_s": 43230.0, "farm_kw": 324.81, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 31, "sim_time_s": 43231.0, "farm_kw": 324.76, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 32, "sim_time_s": 43232.0, "farm_kw": 324.88, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 33, "sim_time_s": 43233.0, "farm_kw": 324.95, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 34, "sim_time_s": 43234.0, "farm_kw": 325.0, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 35, "sim_time_s": 43235.0, "farm_kw": 325.17, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 36, "sim_time_s": 43236.0, "farm_kw": 325.17, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 37, "sim_time_s": 43237.0, "farm_kw": 325.17, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 38, "sim_time_s": 43238.0, "farm_kw": 325.23, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 39, "sim_time_s": 43239.0, "farm_kw": 325.34, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 40, "sim_time_s": 43240.0, "farm_kw": 325.34, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 41, "sim_time_s": 43241.0, "farm_kw": 325.41, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 42, "sim_time_s": 43242.0, "farm_kw": 325.5, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 43, "sim_time_s": 43243.0, "farm_kw": 325.51, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 44, "sim_time_s": 43244.0, "farm_kw": 325.61, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 45, "sim_time_s": 43245.0, "farm_kw": 325.62, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 46, "sim_time_s": 43246.0, "farm_kw": 325.66, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 47, "sim_time_s": 43247.0, "farm_kw": 325.73, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 48, "sim_time_s": 43248.0, "farm_kw": 325.81, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 49, "sim_time_s": 43249.0, "farm_kw": 325.89, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 50, "sim_time_s": 43250.0, "farm_kw": 325.87, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 51, "sim_time_s": 43251.0, "farm_kw": 325.91, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 52, "sim_time_s": 43252.0, "farm_kw": 325.98, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 53, "sim_time_s": 43253.0, "farm_kw": 325.99, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 54, "sim_time_s": 43254.0, "farm_kw": 326.14, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 55, "sim_time_s": 43255.0, "farm_kw": 326.06, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 56, "sim_time_s": 43256.0, "farm_kw": 326.19, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 57, "sim_time_s": 43257.0, "farm_kw": 326.18, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 58, "sim_time_s": 43258.0, "farm_kw": 326.29, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 59, "sim_time_s": 43259.0, "farm_kw": 326.38, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 60, "sim_time_s": 43260.0, "farm_kw": 326.4, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 61, "sim_time_s": 43261.0, "farm_kw": 326.47, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 62, "sim_time_s": 43262.0, "farm_kw": 326.5, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 63, "sim_time_s": 43263.0, "farm_kw": 326.52, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 64, "sim_time_s": 43264.0, "farm_kw": 326.56, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 65, "sim_time_s": 43265.0, "farm_kw": 326.61, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 66, "sim_time_s": 43266.0, "farm_kw": 326.64, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 67, "sim_time_s": 43267.0, "farm_kw": 326.68, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 68, "sim_time_s": 43268.0, "farm_kw": 326.77, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}
+{"seq": 69, "sim_time_s": 43269.0, "farm_kw": 326.8, "n_flagged": 3, "flagged": [[164, 1], [775, 4], [832, 3]]}

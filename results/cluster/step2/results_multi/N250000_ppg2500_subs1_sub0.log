@@ -1,0 +1,35 @@
+[sub] warm-up (kernel compile) 1.7 s
+[sub] participant QoS: Batch_Library::Participant
+[sub 0/1] mode=gpu-pinned N=250000 groups=100 topic=solarBatchTopic host=jrcai07 domain=48 waiting for data ...
+
+========== SUMMARY ==========
+mode=gpu-pinned  N=250000  subscriber 1 of 1 (250,000 panels)  groups/tick=100  ticks measured=1
+partial ticks=1  dropped ticks=0  stale samples=3
+end-to-end ms   p50   551.51  p95   551.51  p99   551.51  max   551.51
+from 1st send   p50   537.89  p95   537.89  p99   537.89   (excludes simulator time)
+complete ticks  0.0 % (all 100 groups arrived)
+within 1 s      0.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     8.008   p99     8.008
+  dds_lat_max_ms   median    27.963   p99    27.963
+  assemble_ms      median   547.976   p99   547.976
+  pack_ms          median     1.251   p99     1.251
+  queue_ms         median     0.056   p99     0.056
+  h2d_ms           median     0.351   p99     0.351
+  compute_ms       median     1.440   p99     1.440
+  d2h_ms           median     0.139   p99     0.139
+  deliver_ms       median     0.852   p99     0.852
+throughput      127,500 panel-samples/s (arrival target 250,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 446  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 17 FP 0 FN 0)
+files: results_multi/N250000_ppg2500_subs1_sub0_ticks.csv  results_multi/N250000_ppg2500_subs1_sub0_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

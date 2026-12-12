@@ -1,0 +1,46 @@
+== Node: jrcai06  arch: x86_64
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 3090, 570.207, 24576 MiB
+NVIDIA GeForce RTX 3090, 570.207, 24576 MiB
+== GPU topology (PCIe / NVLink between GPUs)
+	[4mGPU0	GPU1	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	NODE	4-7,36-39	0		N/A
+GPU1	NODE	 X 	4-7,36-39	0		N/A
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+== Network interconnect (InfiniBand present?)
+ibstat not available
+no Mellanox/IB device listed
+
+GPU 0: NVIDIA GeForce RTX 3090 | 23.6 GiB
+GPU 1: NVIDIA GeForce RTX 3090 | 23.6 GiB
+  P2P GPU0 -> GPU1: no
+  P2P GPU1 -> GPU0: no
+
+Traceback (most recent call last):
+  File "/SLURM/home/<user>/solar_project/step0_gpu_transfer_bench.py", line 105, in <module>
+    bench(n)
+  File "/SLURM/home/<user>/solar_project/step0_gpu_transfer_bench.py", line 93, in bench
+    run("pinned async + kernel", copy_pinned_async_plus_kernel)
+  File "/SLURM/home/<user>/solar_project/step0_gpu_transfer_bench.py", line 67, in run
+    fn()
+  File "/SLURM/home/<user>/solar_project/step0_gpu_transfer_bench.py", line 86, in copy_pinned_async_plus_kernel
+    p, flag = tick_kernel(d[0], d[1], cp.float32(50.0))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cupy/_core/fusion.pyx", line 878, in cupy._core.fusion.Fusion.__call__
+  File "cupy/_core/_kernel.pyx", line 932, in cupy._core._kernel.ElementwiseKernel.__call__
+  File "cupy/_core/_kernel.pyx", line 957, in cupy._core._kernel.ElementwiseKernel._get_elementwise_kernel
+  File "cupy/_util.pyx", line 67, in cupy._util.memoize.decorator.ret
+  File "cupy/_core/_kernel.pyx", line 740, in cupy._core._kernel._get_elementwise_kernel
+  File "cupy/_core/_kernel.pyx", line 112, in cupy._core._kernel._get_simple_elementwise_kernel_from_code
+  File "cupy/_core/core.pyx", line 2637, in cupy._core.core.compile_with_cache
+  File "cupy/_core/core.pyx", line 2599, in cupy._core.core.assemble_cupy_compiler_options
+RuntimeError: Failed to find CUDA headers. Please install CUDA toolkit headers (e.g., pip install cupy-cuda12x[ctk]) or specify CUDA_PATH environment variable.

@@ -1,0 +1,189 @@
+{
+  "ticks_scored": 0,
+  "per_class": {
+    "normal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "shading": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "open_circuit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "bypass_diode": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "soiling": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "degradation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "stuck_sensor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "noisy_sensor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "dropout": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    }
+  },
+  "macro_f1_faults": NaN,
+  "binary_model": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "normal_false_alarm_rate": 0.0,
+  "raw_per_class": {
+    "normal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "shading": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "open_circuit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "bypass_diode": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "soiling": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "degradation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "stuck_sensor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "noisy_sensor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "dropout": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    }
+  },
+  "raw_macro_f1_faults": NaN,
+  "raw_binary_model": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "raw_normal_false_alarm_rate": 0.0,
+  "binary_rule": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "forecast": {
+    "1min": {
+      "model": {
+        "MAE_W": 23.675629166659878,
+        "RMSE_W": 31.81558122570154,
+        "n": 273200
+      },
+      "smart": {
+        "MAE_W": 36.1039442445557,
+        "RMSE_W": 50.98418708335278,
+        "n": 273200
+      },
+      "persist": {
+        "MAE_W": 36.12281095827115,
+        "RMSE_W": 50.98364654081243,
+        "n": 273200
+      }
+    },
+    "15min": {
+      "model": {
+        "MAE_W": 33.99564533485307,
+        "RMSE_W": 42.485163373951224,
+        "n": 270400
+      },
+      "smart": {
+        "MAE_W": 60.99293094733497,
+        "RMSE_W": 77.9099319122779,
+        "n": 270400
+      },
+      "persist": {
+        "MAE_W": 61.605488775012724,
+        "RMSE_W": 78.20778488897437,
+        "n": 270400
+      }
+    },
+    "60min": {
+      "model": {
+        "MAE_W": 46.06707151433845,
+        "RMSE_W": 56.462881276515496,
+        "n": 252400
+      },
+      "smart": {
+        "MAE_W": 39.7057160305091,
+        "RMSE_W": 56.754972207713884,
+        "n": 252400
+      },
+      "persist": {
+        "MAE_W": 51.45055698867215,
+        "RMSE_W": 64.83799987723043,
+        "n": 252400
+      }
+    }
+  },
+  "minutes": 1499,
+  "days_closed": 1
+}

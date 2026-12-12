@@ -1,0 +1,457 @@
+== publishers on jrcai01 (10.22.154.11) | sub 0 on jrcai06 (10.22.154.16) | sub 1 on jrcai06 (10.22.154.16)
+== discovery peers: shmem://,udpv4://10.22.154.11,udpv4://10.22.154.16,udpv4://10.22.154.16
+-- jrcai01: iface=enp68s0 speed=1000Mb/s mtu=1500 rmem_max=212992 wmem_max=212992 ntp=no
+-- jrcai06: iface=lo speed=Mb/s mtu=65536 rmem_max=212992 wmem_max=212992 ntp=yes
+-- jrcai06: iface=lo speed=Mb/s mtu=65536 rmem_max=212992 wmem_max=212992 ntp=yes
+-- ping A->B: rtt min/avg/max/mdev = 0.229/0.235/0.248/0.007 ms
+-- ping A->C: rtt min/avg/max/mdev = 0.228/0.234/0.240/0.004 ms
+
+################ c2c_r1_N1000000_ppg2500_subs1_spread0 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   553.63  p95   562.38  p99   569.06  max   571.74
+from 1st send   p50   505.13  p95   510.01  p99   511.26   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   359.060   p99   360.148
+  dds_lat_max_ms   median   367.606   p99   377.425
+  assemble_ms      median   544.231   p99   559.622
+  pack_ms          median     8.423   p99     8.972
+  queue_ms         median     0.065   p99     0.075
+  h2d_ms           median     1.256   p99     1.296
+  compute_ms       median     2.061   p99     2.077
+  d2h_ms           median     0.300   p99     0.316
+  deliver_ms       median     3.147   p99     3.349
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r1_N1000000_ppg2500_subs1_spread0_sub0_ticks.csv  results_multi/c2c_r1_N1000000_ppg2500_subs1_spread0_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 10   jrcai06 10
+[pub 0/4] DONE ticks=70 late=0 sim median 74.09 ms | write median 112.01 ms p99 132.92 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 52.11 ms | write median 110.87 ms p99 129.41 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 71.78 ms | write median 113.46 ms p99 129.83 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 48.18 ms | write median 98.50 ms p99 136.37 ms
+
+################ c2c_r2_N1000000_ppg2500_subs1_spread150 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   582.11  p95   594.07  p99   596.18  max   596.91
+from 1st send   p50   533.89  p95   545.50  p99   548.35   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   352.438   p99   352.661
+  dds_lat_max_ms   median   353.759   p99   354.281
+  assemble_ms      median   572.611   p99   586.799
+  pack_ms          median     8.457   p99     8.822
+  queue_ms         median     0.068   p99     0.078
+  h2d_ms           median     1.276   p99     1.302
+  compute_ms       median     2.064   p99     2.082
+  d2h_ms           median     0.293   p99     0.309
+  deliver_ms       median     3.144   p99     3.202
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r2_N1000000_ppg2500_subs1_spread150_sub0_ticks.csv  results_multi/c2c_r2_N1000000_ppg2500_subs1_spread150_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 0   jrcai06 0
+[pub 0/4] DONE ticks=70 late=0 sim median 48.19 ms | write median 148.73 ms p99 148.79 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 48.10 ms | write median 148.73 ms p99 148.80 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 71.13 ms | write median 148.74 ms p99 148.81 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 70.87 ms | write median 148.74 ms p99 148.83 ms
+
+################ c2c_r3_N1000000_ppg2500_subs1_spread0_flow ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   569.74  p95   581.89  p99   607.25  max   611.96
+from 1st send   p50   520.00  p95   537.18  p99   558.59   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   421.404   p99   500.082
+  dds_lat_max_ms   median   492.916   p99   531.706
+  assemble_ms      median   560.268   p99   597.656
+  pack_ms          median     8.189   p99     8.615
+  queue_ms         median     0.071   p99     0.289
+  h2d_ms           median     1.261   p99     1.304
+  compute_ms       median     2.062   p99     2.078
+  d2h_ms           median     0.296   p99     0.343
+  deliver_ms       median     3.142   p99     3.174
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r3_N1000000_ppg2500_subs1_spread0_flow_sub0_ticks.csv  results_multi/c2c_r3_N1000000_ppg2500_subs1_spread0_flow_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 32   jrcai06 32
+kernel IP reassembly failures during run:   jrcai06 109   jrcai06 109
+[pub 0/4] DONE ticks=70 late=0 sim median 49.04 ms | write median 6.31 ms p99 7.93 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 51.05 ms | write median 6.57 ms p99 10.11 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 51.52 ms | write median 6.71 ms p99 10.09 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 51.06 ms | write median 6.49 ms p99 9.56 ms
+
+################ c2c_r4_N1000000_ppg2500_subs1_spread150_f16 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   583.46  p95   585.98  p99   590.41  max   594.57
+from 1st send   p50   533.97  p95   536.22  p99   540.41   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   352.476   p99   352.652
+  dds_lat_max_ms   median   352.912   p99   354.367
+  assemble_ms      median   574.123   p99   581.032
+  pack_ms          median    18.438   p99    19.376
+  queue_ms         median     0.069   p99     0.080
+  h2d_ms           median     1.277   p99     1.303
+  compute_ms       median     2.074   p99     2.093
+  d2h_ms           median     0.293   p99     0.308
+  deliver_ms       median     3.142   p99     3.166
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r4_N1000000_ppg2500_subs1_spread150_f16_sub0_ticks.csv  results_multi/c2c_r4_N1000000_ppg2500_subs1_spread150_f16_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 25   jrcai06 25
+[pub 0/4] DONE ticks=70 late=0 sim median 72.08 ms | write median 148.75 ms p99 148.81 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 49.66 ms | write median 148.74 ms p99 148.79 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 51.04 ms | write median 148.74 ms p99 148.81 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 72.07 ms | write median 148.75 ms p99 148.82 ms
+
+################ c2c_r5_N1000000_ppg2500_subs1_spread0_f16 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   489.05  p95   493.18  p99   497.30  max   497.42
+from 1st send   p50   440.58  p95   442.64  p99   443.56   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   357.268   p99   360.214
+  dds_lat_max_ms   median   368.034   p99   374.778
+  assemble_ms      median   479.643   p99   487.884
+  pack_ms          median    16.562   p99    16.927
+  queue_ms         median     0.068   p99     0.080
+  h2d_ms           median     1.250   p99     1.276
+  compute_ms       median     2.075   p99     2.092
+  d2h_ms           median     0.293   p99     0.305
+  deliver_ms       median     3.145   p99     3.238
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r5_N1000000_ppg2500_subs1_spread0_f16_sub0_ticks.csv  results_multi/c2c_r5_N1000000_ppg2500_subs1_spread0_f16_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 4   jrcai06 4
+[pub 0/4] DONE ticks=70 late=0 sim median 70.92 ms | write median 48.63 ms p99 57.56 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 48.16 ms | write median 42.28 ms p99 55.81 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 70.64 ms | write median 53.71 ms p99 62.20 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 48.63 ms | write median 45.33 ms p99 57.08 ms
+
+################ c2c_r6_N1000000_ppg2500_subs1_spread0 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   557.03  p95   562.97  p99   565.04  max   566.88
+from 1st send   p50   508.06  p95   512.98  p99   514.80   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   360.066   p99   360.857
+  dds_lat_max_ms   median   368.363   p99   374.542
+  assemble_ms      median   547.636   p99   555.701
+  pack_ms          median     8.485   p99     8.597
+  queue_ms         median     0.070   p99     0.085
+  h2d_ms           median     1.231   p99     1.267
+  compute_ms       median     2.063   p99     2.082
+  d2h_ms           median     0.297   p99     0.312
+  deliver_ms       median     3.146   p99     3.175
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r6_N1000000_ppg2500_subs1_spread0_sub0_ticks.csv  results_multi/c2c_r6_N1000000_ppg2500_subs1_spread0_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 9   jrcai06 9
+[pub 0/4] DONE ticks=70 late=0 sim median 49.86 ms | write median 114.87 ms p99 139.01 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 71.58 ms | write median 118.00 ms p99 139.31 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 52.06 ms | write median 120.74 ms p99 138.26 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 70.37 ms | write median 116.99 ms p99 131.50 ms
+
+################ c2c_r7_N1000000_ppg2500_subs1_spread150 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   583.91  p95   597.71  p99   602.15  max   602.31
+from 1st send   p50   534.49  p95   548.93  p99   552.90   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   352.960   p99   353.261
+  dds_lat_max_ms   median   354.269   p99   354.848
+  assemble_ms      median   574.624   p99   592.049
+  pack_ms          median     8.440   p99     9.471
+  queue_ms         median     0.066   p99     0.077
+  h2d_ms           median     1.248   p99     1.270
+  compute_ms       median     2.064   p99     2.089
+  d2h_ms           median     0.294   p99     0.311
+  deliver_ms       median     3.143   p99     3.596
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r7_N1000000_ppg2500_subs1_spread150_sub0_ticks.csv  results_multi/c2c_r7_N1000000_ppg2500_subs1_spread150_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 38   jrcai06 38
+[pub 0/4] DONE ticks=70 late=0 sim median 70.84 ms | write median 148.74 ms p99 148.82 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 48.88 ms | write median 148.73 ms p99 148.80 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 48.60 ms | write median 148.73 ms p99 148.79 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 71.21 ms | write median 148.74 ms p99 148.82 ms
+
+################ c2c_r8_N1000000_ppg2500_subs1_spread0_flow ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   567.54  p95   583.56  p99   612.19  max   618.99
+from 1st send   p50   520.62  p95   536.20  p99   565.08   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   422.174   p99   444.098
+  dds_lat_max_ms   median   493.574   p99   529.949
+  assemble_ms      median   557.990   p99   602.751
+  pack_ms          median     8.390   p99     8.574
+  queue_ms         median     0.067   p99     0.268
+  h2d_ms           median     1.229   p99     1.264
+  compute_ms       median     2.055   p99     2.076
+  d2h_ms           median     0.301   p99     0.317
+  deliver_ms       median     3.148   p99     3.297
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r8_N1000000_ppg2500_subs1_spread0_flow_sub0_ticks.csv  results_multi/c2c_r8_N1000000_ppg2500_subs1_spread0_flow_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 1   jrcai06 1
+kernel IP reassembly failures during run:   jrcai06 52   jrcai06 52
+[pub 0/4] DONE ticks=70 late=0 sim median 50.40 ms | write median 6.54 ms p99 10.38 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 47.03 ms | write median 6.76 ms p99 7.48 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 52.62 ms | write median 6.27 ms p99 10.29 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 51.78 ms | write median 6.43 ms p99 10.30 ms
+
+################ c2c_r9_N1000000_ppg2500_subs1_spread150_f16 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   584.12  p95   593.98  p99   597.71  max   598.28
+from 1st send   p50   534.96  p95   544.76  p99   548.60   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   353.702   p99   353.921
+  dds_lat_max_ms   median   354.504   p99   355.617
+  assemble_ms      median   574.762   p99   588.306
+  pack_ms          median    16.904   p99    18.361
+  queue_ms         median     0.071   p99     0.083
+  h2d_ms           median     1.255   p99     1.274
+  compute_ms       median     2.075   p99     2.092
+  d2h_ms           median     0.293   p99     0.306
+  deliver_ms       median     3.144   p99     3.169
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r9_N1000000_ppg2500_subs1_spread150_f16_sub0_ticks.csv  results_multi/c2c_r9_N1000000_ppg2500_subs1_spread150_f16_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 4   jrcai06 4
+[pub 0/4] DONE ticks=70 late=0 sim median 49.70 ms | write median 148.72 ms p99 148.78 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 51.90 ms | write median 148.72 ms p99 148.76 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 71.07 ms | write median 148.75 ms p99 148.83 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 71.86 ms | write median 148.74 ms p99 148.84 ms
+
+################ c2c_r10_N1000000_ppg2500_subs1_spread0_f16 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   494.25  p95   497.02  p99   500.02  max   504.57
+from 1st send   p50   446.21  p95   448.17  p99   448.95   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   358.829   p99   360.264
+  dds_lat_max_ms   median   369.530   p99   372.393
+  assemble_ms      median   484.812   p99   490.649
+  pack_ms          median    19.965   p99    20.954
+  queue_ms         median     0.071   p99     0.085
+  h2d_ms           median     1.256   p99     1.284
+  compute_ms       median     2.073   p99     2.088
+  d2h_ms           median     0.292   p99     0.305
+  deliver_ms       median     3.152   p99     3.183
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r10_N1000000_ppg2500_subs1_spread0_f16_sub0_ticks.csv  results_multi/c2c_r10_N1000000_ppg2500_subs1_spread0_f16_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 4   jrcai06 4
+[pub 0/4] DONE ticks=70 late=0 sim median 71.20 ms | write median 54.38 ms p99 61.12 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 71.36 ms | write median 53.93 ms p99 61.02 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 48.52 ms | write median 44.76 ms p99 52.87 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 47.86 ms | write median 42.44 ms p99 51.41 ms
+
+################ c2c_r11_N1000000_ppg2500_subs1_spread0 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   556.39  p95   559.93  p99   563.06  max   563.31
+from 1st send   p50   509.58  p95   512.54  p99   514.25   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   362.319   p99   362.858
+  dds_lat_max_ms   median   370.886   p99   386.895
+  assemble_ms      median   547.017   p99   553.695
+  pack_ms          median     8.396   p99     8.656
+  queue_ms         median     0.066   p99     0.086
+  h2d_ms           median     1.249   p99     1.283
+  compute_ms       median     2.067   p99     2.081
+  d2h_ms           median     0.294   p99     0.310
+  deliver_ms       median     3.145   p99     3.252
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r11_N1000000_ppg2500_subs1_spread0_sub0_ticks.csv  results_multi/c2c_r11_N1000000_ppg2500_subs1_spread0_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 1   jrcai06 1
+kernel IP reassembly failures during run:   jrcai06 115   jrcai06 115
+[pub 0/4] DONE ticks=70 late=0 sim median 46.50 ms | write median 114.67 ms p99 129.02 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 51.30 ms | write median 131.09 ms p99 141.23 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 51.33 ms | write median 132.15 ms p99 142.82 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 50.94 ms | write median 131.71 ms p99 141.51 ms
+
+################ c2c_r12_N1000000_ppg2500_subs1_spread150 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   565.14  p95   577.98  p99   581.25  max   581.38
+from 1st send   p50   518.22  p95   528.68  p99   534.64   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   355.240   p99   355.649
+  dds_lat_max_ms   median   355.696   p99   357.826
+  assemble_ms      median   555.713   p99   571.829
+  pack_ms          median     8.564   p99     8.968
+  queue_ms         median     0.071   p99     0.086
+  h2d_ms           median     1.276   p99     1.308
+  compute_ms       median     2.067   p99     2.084
+  d2h_ms           median     0.301   p99     0.315
+  deliver_ms       median     3.144   p99     3.172
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r12_N1000000_ppg2500_subs1_spread150_sub0_ticks.csv  results_multi/c2c_r12_N1000000_ppg2500_subs1_spread150_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 18   jrcai06 18
+[pub 0/4] DONE ticks=70 late=0 sim median 50.84 ms | write median 148.73 ms p99 148.77 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 46.53 ms | write median 148.72 ms p99 148.98 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 51.03 ms | write median 148.73 ms p99 148.78 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 50.83 ms | write median 148.72 ms p99 148.77 ms
+
+################ c2c_r13_N1000000_ppg2500_subs1_spread0_flow ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   570.83  p95   588.75  p99   601.28  max   608.58
+from 1st send   p50   526.96  p95   543.33  p99   552.69   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   424.118   p99   471.323
+  dds_lat_max_ms   median   495.494   p99   532.078
+  assemble_ms      median   561.282   p99   591.884
+  pack_ms          median     8.403   p99     8.687
+  queue_ms         median     0.067   p99     0.256
+  h2d_ms           median     1.252   p99     1.286
+  compute_ms       median     2.062   p99     2.076
+  d2h_ms           median     0.292   p99     0.307
+  deliver_ms       median     3.138   p99     3.167
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r13_N1000000_ppg2500_subs1_spread0_flow_sub0_ticks.csv  results_multi/c2c_r13_N1000000_ppg2500_subs1_spread0_flow_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 31   jrcai06 31
+kernel IP reassembly failures during run:   jrcai06 69   jrcai06 69
+[pub 0/4] DONE ticks=70 late=0 sim median 50.70 ms | write median 6.51 ms p99 9.35 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 46.92 ms | write median 6.57 ms p99 7.48 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 53.74 ms | write median 6.31 ms p99 8.77 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 51.47 ms | write median 6.36 ms p99 9.43 ms
+
+################ c2c_r14_N1000000_ppg2500_subs1_spread150_f16 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   586.70  p95   600.15  p99   600.91  max   601.04
+from 1st send   p50   536.91  p95   550.72  p99   551.11   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   355.562   p99   355.743
+  dds_lat_max_ms   median   356.616   p99   357.529
+  assemble_ms      median   577.253   p99   591.543
+  pack_ms          median    16.828   p99    17.561
+  queue_ms         median     0.065   p99     0.084
+  h2d_ms           median     1.248   p99     1.269
+  compute_ms       median     2.070   p99     2.087
+  d2h_ms           median     0.292   p99     0.322
+  deliver_ms       median     3.143   p99     3.235
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r14_N1000000_ppg2500_subs1_spread150_f16_sub0_ticks.csv  results_multi/c2c_r14_N1000000_ppg2500_subs1_spread150_f16_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 13   jrcai06 13
+[pub 0/4] DONE ticks=70 late=0 sim median 61.12 ms | write median 148.74 ms p99 148.83 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 70.83 ms | write median 148.75 ms p99 148.81 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 56.90 ms | write median 148.74 ms p99 148.83 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 70.96 ms | write median 148.74 ms p99 148.81 ms
+
+################ c2c_r15_N1000000_ppg2500_subs1_spread0_f16 ################
+---- subscriber 0 ----
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   493.54  p95   495.60  p99   497.08  max   498.24
+from 1st send   p50   446.68  p95   448.51  p99   449.84   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median   363.843   p99   364.372
+  dds_lat_max_ms   median   373.243   p99   382.640
+  assemble_ms      median   484.092   p99   487.680
+  pack_ms          median    16.567   p99    17.379
+  queue_ms         median     0.062   p99     0.081
+  h2d_ms           median     1.258   p99     1.278
+  compute_ms       median     2.070   p99     2.089
+  d2h_ms           median     0.291   p99     0.304
+  deliver_ms       median     3.147   p99     3.332
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results_multi/c2c_r15_N1000000_ppg2500_subs1_spread0_f16_sub0_ticks.csv  results_multi/c2c_r15_N1000000_ppg2500_subs1_spread0_f16_sub0_results.jsonl
+kernel UDP receive-buffer drops during run: jrcai06 0   jrcai06 0
+kernel IP reassembly failures during run:   jrcai06 48   jrcai06 48
+[pub 0/4] DONE ticks=70 late=0 sim median 51.32 ms | write median 67.71 ms p99 75.41 ms
+[pub 1/4] DONE ticks=70 late=0 sim median 51.01 ms | write median 66.52 ms p99 75.34 ms
+[pub 2/4] DONE ticks=70 late=0 sim median 46.71 ms | write median 54.61 ms p99 65.53 ms
+[pub 3/4] DONE ticks=70 late=0 sim median 51.34 ms | write median 68.64 ms p99 75.61 ms

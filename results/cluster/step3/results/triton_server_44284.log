@@ -1,0 +1,133 @@
+[triton] model loaded on GPU, warm-up 2.5 s
+Triton Inference Server exited with failure. Please wait.
+I1119 10:00:30.560894 2348702 pinned_memory_manager.cc:277] "Pinned memory pool is created at '0x7a5466000000' with size 268435456"
+I1119 10:00:30.565193 2348702 cuda_memory_manager.cc:107] "CUDA memory pool is created on device 0 with size 67108864"
+I1119 10:00:30.588107 2348702 server.cc:604] 
++------------------+------+
+| Repository Agent | Path |
++------------------+------+
++------------------+------+
+
+I1119 10:00:30.588141 2348702 server.cc:631] 
++---------+------+--------+
+| Backend | Path | Config |
++---------+------+--------+
++---------+------+--------+
+
+I1119 10:00:30.588151 2348702 server.cc:674] 
++-------+---------+--------+
+| Model | Version | Status |
++-------+---------+--------+
++-------+---------+--------+
+
+I1119 10:00:30.656333 2348702 metrics.cc:877] "Collecting metrics for GPU 0: NVIDIA GeForce RTX 3090"
+I1119 10:00:30.659467 2348702 metrics.cc:770] "Collecting CPU metrics"
+I1119 10:00:30.660760 2348702 tritonserver.cc:2598] 
++----------------------------------+------------------------------------------+
+| Option                           | Value                                    |
++----------------------------------+------------------------------------------+
+| server_id                        | triton                                   |
+| server_version                   | 2.51.0                                   |
+| server_extensions                | classification sequence model_repository |
+|                                  |  model_repository(unload_dependents) sch |
+|                                  | edule_policy model_configuration system_ |
+|                                  | shared_memory cuda_shared_memory binary_ |
+|                                  | tensor_data parameters statistics trace  |
+|                                  | logging                                  |
+| model_repository_path[0]         | /SLURM/home/<user>/.cache/pytr |
+|                                  | iton/workspace_yvfbkkli/model-store      |
+| model_control_mode               | MODE_EXPLICIT                            |
+| startup_models_0                 | *                                        |
+| strict_model_config              | 0                                        |
+| model_config_name                |                                          |
+| rate_limit                       | OFF                                      |
+| pinned_memory_pool_byte_size     | 268435456                                |
+| cuda_memory_pool_byte_size{0}    | 67108864                                 |
+| min_supported_compute_capability | 6.0                                      |
+| strict_readiness                 | 1                                        |
+| exit_timeout                     | 30                                       |
+| cache_enabled                    | 0                                        |
++----------------------------------+------------------------------------------+
+
+I1119 10:00:30.992355 2348702 grpc_server.cc:2558] "Started GRPCInferenceService at 0.0.0.0:18553"
+I1119 10:00:30.992536 2348702 http_server.cc:4713] "Started HTTPService at 0.0.0.0:18552"
+I1119 10:00:31.034928 2348702 http_server.cc:362] "Started Metrics Service at 0.0.0.0:18554"
+E1119 10:00:31.758035 2348702 model_repository_manager.cc:470] "Failed to set config modification time: model_config_content_name_ is empty"
+I1119 10:00:31.758416 2348702 model_lifecycle.cc:472] "loading: solar_anomaly:1"
+/SLURM/home/<user>/.cache/pytriton/workspace_yvfbkkli/tritonserver/backends/python/triton_python_backend_stub: error while loading shared libraries: libpython3.11.so.1.0: cannot open shared object file: No such file or directory
+Signal (2) received.
+I1119 10:01:31.838321 2348702 http_server.cc:248] "Timeout 30: Found 1 HTTP service connections"
+I1119 10:01:32.838421 2348702 http_server.cc:248] "Timeout 29: Found 1 HTTP service connections"
+I1119 10:01:33.838527 2348702 http_server.cc:248] "Timeout 28: Found 1 HTTP service connections"
+I1119 10:01:34.838620 2348702 http_server.cc:248] "Timeout 27: Found 1 HTTP service connections"
+I1119 10:01:35.838724 2348702 http_server.cc:248] "Timeout 26: Found 1 HTTP service connections"
+I1119 10:01:36.838812 2348702 http_server.cc:248] "Timeout 25: Found 1 HTTP service connections"
+I1119 10:01:37.838913 2348702 http_server.cc:248] "Timeout 24: Found 1 HTTP service connections"
+I1119 10:01:38.839007 2348702 http_server.cc:248] "Timeout 23: Found 1 HTTP service connections"
+I1119 10:01:39.839115 2348702 http_server.cc:248] "Timeout 22: Found 1 HTTP service connections"
+I1119 10:01:40.839206 2348702 http_server.cc:248] "Timeout 21: Found 1 HTTP service connections"
+I1119 10:01:41.839311 2348702 http_server.cc:248] "Timeout 20: Found 1 HTTP service connections"
+I1119 10:01:42.839404 2348702 http_server.cc:248] "Timeout 19: Found 1 HTTP service connections"
+I1119 10:01:43.839512 2348702 http_server.cc:248] "Timeout 18: Found 1 HTTP service connections"
+I1119 10:01:44.839610 2348702 http_server.cc:248] "Timeout 17: Found 1 HTTP service connections"
+I1119 10:01:45.839719 2348702 http_server.cc:248] "Timeout 16: Found 1 HTTP service connections"
+I1119 10:01:46.839817 2348702 http_server.cc:248] "Timeout 15: Found 1 HTTP service connections"
+I1119 10:01:47.839928 2348702 http_server.cc:248] "Timeout 14: Found 1 HTTP service connections"
+I1119 10:01:48.840040 2348702 http_server.cc:248] "Timeout 13: Found 1 HTTP service connections"
+I1119 10:01:49.840144 2348702 http_server.cc:248] "Timeout 12: Found 1 HTTP service connections"
+I1119 10:01:50.840254 2348702 http_server.cc:248] "Timeout 11: Found 1 HTTP service connections"
+I1119 10:01:51.840367 2348702 http_server.cc:248] "Timeout 10: Found 1 HTTP service connections"
+I1119 10:01:52.840455 2348702 http_server.cc:248] "Timeout 9: Found 1 HTTP service connections"
+I1119 10:01:53.840540 2348702 http_server.cc:248] "Timeout 8: Found 1 HTTP service connections"
+I1119 10:01:54.840643 2348702 http_server.cc:248] "Timeout 7: Found 1 HTTP service connections"
+I1119 10:01:55.840753 2348702 http_server.cc:248] "Timeout 6: Found 1 HTTP service connections"
+I1119 10:01:56.840856 2348702 http_server.cc:248] "Timeout 5: Found 1 HTTP service connections"
+I1119 10:01:57.840959 2348702 http_server.cc:248] "Timeout 4: Found 1 HTTP service connections"
+I1119 10:01:58.841062 2348702 http_server.cc:248] "Timeout 3: Found 1 HTTP service connections"
+I1119 10:01:59.841165 2348702 http_server.cc:248] "Timeout 2: Found 1 HTTP service connections"
+I1119 10:02:00.841270 2348702 http_server.cc:248] "Timeout 1: Found 1 HTTP service connections"
+Traceback (most recent call last):
+  File "/SLURM/home/<user>/solar_project/step3/triton_server.py", line 66, in <module>
+    main()
+  File "/SLURM/home/<user>/solar_project/step3/triton_server.py", line 57, in main
+    triton.bind(model_name="solar_anomaly", infer_func=infer,
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/pytriton/triton.py", line 560, in bind
+    self._model_manager.add_model(model, self.is_connected())
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/pytriton/models/manager.py", line 102, in add_model
+    self._load_model_with_warmup(model, _is_model_store_local)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/pytriton/models/manager.py", line 165, in _load_model_with_warmup
+    self._load_model(model, local_model_store)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/pytriton/models/manager.py", line 239, in _load_model
+    client.load_model(config=config, files=files)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/pytriton/client/client.py", line 423, in load_model
+    self._general_client.load_model(self._model_name, config=config, files=files, headers=self._headers)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/tritonclient/http/_client.py", line 673, in load_model
+    response = self._post(
+               ^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/tritonclient/http/_client.py", line 306, in _post
+    response = self._client_stub.post(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/client.py", line 633, in post
+    return self.request(METHOD_POST, request_uri, body=body, headers=headers)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/client.py", line 549, in request
+    response = HTTPSocketPoolResponse(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/response.py", line 342, in __init__
+    super().__init__(sock, **kw)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/response.py", line 205, in __init__
+    self._read_headers(pre_buffered)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/response.py", line 234, in _read_headers
+    data = sock.recv(self.block_size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/gevent/_socketcommon.py", line 657, in recv
+    self._wait(self._read_event)
+  File "src/gevent/_hub_primitives.py", line 317, in gevent._gevent_c_hub_primitives.wait_on_socket
+  File "src/gevent/_hub_primitives.py", line 322, in gevent._gevent_c_hub_primitives.wait_on_socket
+  File "src/gevent/_hub_primitives.py", line 313, in gevent._gevent_c_hub_primitives._primitive_wait
+  File "src/gevent/_hub_primitives.py", line 314, in gevent._gevent_c_hub_primitives._primitive_wait
+  File "src/gevent/_hub_primitives.py", line 55, in gevent._gevent_c_hub_primitives.WaitOperationsGreenlet.wait
+  File "src/gevent/_waiter.py", line 154, in gevent._gevent_c_waiter.Waiter.get
+  File "src/gevent/_greenlet_primitives.py", line 65, in gevent._gevent_c_greenlet_primitives.SwitchOutGreenletWithLoop.switch
+  File "src/gevent/_gevent_c_greenlet_primitives.pxd", line 35, in gevent._gevent_c_greenlet_primitives._greenlet_switch
+TimeoutError: timed out

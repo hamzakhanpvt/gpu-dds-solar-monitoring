@@ -1,0 +1,60 @@
+[triton] model loaded on GPU, warm-up 2.9 s
+I1123 14:48:17.786931 2447190 pinned_memory_manager.cc:277] "Pinned memory pool is created at '0x7a58fc000000' with size 268435456"
+I1123 14:48:17.789371 2447190 cuda_memory_manager.cc:107] "CUDA memory pool is created on device 0 with size 67108864"
+I1123 14:48:17.796043 2447190 server.cc:604] 
++------------------+------+
+| Repository Agent | Path |
++------------------+------+
++------------------+------+
+
+I1123 14:48:17.796061 2447190 server.cc:631] 
++---------+------+--------+
+| Backend | Path | Config |
++---------+------+--------+
++---------+------+--------+
+
+I1123 14:48:17.796073 2447190 server.cc:674] 
++-------+---------+--------+
+| Model | Version | Status |
++-------+---------+--------+
++-------+---------+--------+
+
+I1123 14:48:17.827891 2447190 metrics.cc:877] "Collecting metrics for GPU 0: NVIDIA GeForce RTX 3090"
+I1123 14:48:17.830007 2447190 metrics.cc:770] "Collecting CPU metrics"
+I1123 14:48:17.830097 2447190 tritonserver.cc:2598] 
++----------------------------------+------------------------------------------+
+| Option                           | Value                                    |
++----------------------------------+------------------------------------------+
+| server_id                        | triton                                   |
+| server_version                   | 2.51.0                                   |
+| server_extensions                | classification sequence model_repository |
+|                                  |  model_repository(unload_dependents) sch |
+|                                  | edule_policy model_configuration system_ |
+|                                  | shared_memory cuda_shared_memory binary_ |
+|                                  | tensor_data parameters statistics trace  |
+|                                  | logging                                  |
+| model_repository_path[0]         | /SLURM/home/<user>/.cache/pytr |
+|                                  | iton/workspace_beyye7c3/model-store      |
+| model_control_mode               | MODE_EXPLICIT                            |
+| startup_models_0                 | *                                        |
+| strict_model_config              | 0                                        |
+| model_config_name                |                                          |
+| rate_limit                       | OFF                                      |
+| pinned_memory_pool_byte_size     | 268435456                                |
+| cuda_memory_pool_byte_size{0}    | 67108864                                 |
+| min_supported_compute_capability | 6.0                                      |
+| strict_readiness                 | 1                                        |
+| exit_timeout                     | 30                                       |
+| cache_enabled                    | 0                                        |
++----------------------------------+------------------------------------------+
+
+I1123 14:48:17.882067 2447190 grpc_server.cc:2558] "Started GRPCInferenceService at 0.0.0.0:18703"
+I1123 14:48:17.882380 2447190 http_server.cc:4713] "Started HTTPService at 0.0.0.0:18702"
+I1123 14:48:17.925024 2447190 http_server.cc:362] "Started Metrics Service at 0.0.0.0:18704"
+E1123 14:48:18.376012 2447190 model_repository_manager.cc:470] "Failed to set config modification time: model_config_content_name_ is empty"
+I1123 14:48:18.376171 2447190 model_lifecycle.cc:472] "loading: solar_anomaly:1"
+I1123 14:48:20.017283 2447190 python_be.cc:2249] "TRITONBACKEND_ModelInstanceInitialize: solar_anomaly_0_0 (CPU device 0)"
+I1123 14:48:20.508571 2447190 model_lifecycle.cc:839] "successfully loaded 'solar_anomaly'"
+[triton] serving solar_anomaly  http:18702  grpc:18703
+/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 4 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

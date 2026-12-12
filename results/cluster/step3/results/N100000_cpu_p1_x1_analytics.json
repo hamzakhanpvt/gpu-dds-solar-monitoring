@@ -1,0 +1,141 @@
+{
+  "ticks_scored": 300,
+  "per_class": {
+    "normal": {
+      "precision": 0.9975106563991619,
+      "recall": 0.9983754365374535,
+      "f1": 0.9979428591217728,
+      "support": 29209693
+    },
+    "shading": {
+      "precision": 0.9841691298031161,
+      "recall": 0.9864140765660754,
+      "f1": 0.9852903244296687,
+      "support": 139409
+    },
+    "open_circuit": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 72131
+    },
+    "bypass_diode": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 109614
+    },
+    "soiling": {
+      "precision": 0.7387020437432772,
+      "recall": 0.6495041014873802,
+      "f1": 0.6912374056788938,
+      "support": 158601
+    },
+    "degradation": {
+      "precision": 0.8947103774521156,
+      "recall": 0.8487372279265936,
+      "f1": 0.8711176673312355,
+      "support": 159332
+    },
+    "stuck_sensor": {
+      "precision": 0.9938338625422514,
+      "recall": 0.9984975404943709,
+      "f1": 0.9961602431161578,
+      "support": 48587
+    },
+    "noisy_sensor": {
+      "precision": 0.97676984552991,
+      "recall": 0.9903948880243504,
+      "f1": 0.9835351816634972,
+      "support": 99218
+    },
+    "dropout": {
+      "precision": 0.9754285714285714,
+      "recall": 0.9997071742313324,
+      "f1": 0.9874186550976138,
+      "support": 3415
+    }
+  },
+  "macro_f1_faults": 0.9393449346646333,
+  "binary_model": {
+    "precision": 0.9379686372525439,
+    "recall": 0.9079142662281873,
+    "f1": 0.9226967815026256
+  },
+  "normal_false_alarm_rate": 0.001624563462546491,
+  "raw_per_class": {
+    "normal": {
+      "precision": 0.9986324424577017,
+      "recall": 0.9929091346492412,
+      "f1": 0.9957625647100311,
+      "support": 29209693
+    },
+    "shading": {
+      "precision": 0.9841691298031161,
+      "recall": 0.9864140765660754,
+      "f1": 0.9852903244296687,
+      "support": 139409
+    },
+    "open_circuit": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 72131
+    },
+    "bypass_diode": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 109614
+    },
+    "soiling": {
+      "precision": 0.4421324869217657,
+      "recall": 0.7588350640916514,
+      "f1": 0.5587255605152167,
+      "support": 158601
+    },
+    "degradation": {
+      "precision": 0.6953035075669659,
+      "recall": 0.9212775839128361,
+      "f1": 0.7924966324467468,
+      "support": 159332
+    },
+    "stuck_sensor": {
+      "precision": 0.9938338625422514,
+      "recall": 0.9984975404943709,
+      "f1": 0.9961602431161578,
+      "support": 48587
+    },
+    "noisy_sensor": {
+      "precision": 0.97676984552991,
+      "recall": 0.9903948880243504,
+      "f1": 0.9835351816634972,
+      "support": 99218
+    },
+    "dropout": {
+      "precision": 0.9754285714285714,
+      "recall": 0.9997071742313324,
+      "f1": 0.9874186550976138,
+      "support": 3415
+    }
+  },
+  "raw_macro_f1_faults": 0.9129533246586126,
+  "raw_binary_model": {
+    "precision": 0.7837324790751291,
+    "recall": 0.9497448459902291,
+    "f1": 0.8587892923360673
+  },
+  "raw_normal_false_alarm_rate": 0.007090865350758736,
+  "binary_rule": {
+    "precision": 0.6356014468186818,
+    "recall": 0.6594867564123815,
+    "f1": 0.6473238432528334
+  },
+  "forecast": {
+    "1min": {},
+    "15min": {},
+    "60min": {}
+  },
+  "minutes": 7,
+  "days_closed": 0
+}

@@ -1,0 +1,525 @@
+== repeats on node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  Wed Nov 25 15:14:59 +03 2026
+
+==================== repeat 1 of 3 : step 2 (communication) ====================
+== PPG=2500 QOS=solar_batch_qos_tuned.xml  node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09
+
+################ N1000000_gpu-pinned_ppg2500_tuned_rep1 ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    57.79  p95    64.92  p99    67.34  max    67.78
+from 1st send   p50    26.78  p95    35.26  p99    36.19   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.139   p99    16.794
+  dds_lat_max_ms   median    11.290   p99    19.363
+  assemble_ms      median    49.897   p99    58.542
+  pack_ms          median     5.060   p99     8.039
+  queue_ms         median     0.203   p99     0.829
+  h2d_ms           median     1.292   p99     1.315
+  compute_ms       median     2.025   p99     2.142
+  d2h_ms           median     0.254   p99     0.301
+  deliver_ms       median     1.737   p99     3.618
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results/N1000000_gpu-pinned_ppg2500_tuned_rep1_ticks.csv  results/N1000000_gpu-pinned_ppg2500_tuned_rep1_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_gpu-pinned_ppg2500_tuned_rep1_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 33.51 ms | write median 5.27 ms p99 7.40 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep1_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 32.20 ms | write median 5.79 ms p99 8.15 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep1_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 32.27 ms | write median 5.96 ms p99 7.94 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep1_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 33.10 ms | write median 5.43 ms p99 8.74 ms
+
+################ N1000000_cpu_ppg2500_tuned_rep1 ################
+========== SUMMARY ==========
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    98.11  p95   117.01  p99   126.03  max   132.34
+from 1st send   p50    66.56  p95    85.41  p99    93.72   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.365   p99    17.350
+  dds_lat_max_ms   median    11.175   p99    19.160
+  assemble_ms      median    49.845   p99    58.636
+  pack_ms          median     4.916   p99     7.752
+  queue_ms         median     0.219   p99     0.817
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    44.529   p99    67.674
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     1.740   p99     1.785
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results/N1000000_cpu_ppg2500_tuned_rep1_ticks.csv  results/N1000000_cpu_ppg2500_tuned_rep1_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_cpu_ppg2500_tuned_rep1_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 32.42 ms | write median 5.89 ms p99 9.41 ms
+results/N1000000_cpu_ppg2500_tuned_rep1_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 32.85 ms | write median 5.61 ms p99 8.46 ms
+results/N1000000_cpu_ppg2500_tuned_rep1_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 32.88 ms | write median 5.27 ms p99 8.42 ms
+results/N1000000_cpu_ppg2500_tuned_rep1_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 32.99 ms | write median 5.63 ms p99 8.72 ms
+
+==================== repeat 2 of 3 : step 2 (communication) ====================
+== PPG=2500 QOS=solar_batch_qos_tuned.xml  node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09
+
+################ N1000000_gpu-pinned_ppg2500_tuned_rep2 ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    57.99  p95    64.97  p99    67.13  max    67.57
+from 1st send   p50    26.83  p95    34.35  p99    36.55   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     8.261   p99    13.206
+  dds_lat_max_ms   median    10.069   p99    14.004
+  assemble_ms      median    50.021   p99    58.163
+  pack_ms          median     5.143   p99     7.806
+  queue_ms         median     0.177   p99     0.539
+  h2d_ms           median     1.279   p99     1.312
+  compute_ms       median     2.060   p99     2.107
+  d2h_ms           median     0.266   p99     0.289
+  deliver_ms       median     1.736   p99     3.381
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results/N1000000_gpu-pinned_ppg2500_tuned_rep2_ticks.csv  results/N1000000_gpu-pinned_ppg2500_tuned_rep2_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_gpu-pinned_ppg2500_tuned_rep2_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 31.19 ms | write median 5.83 ms p99 7.60 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep2_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 39.01 ms | write median 4.61 ms p99 8.51 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep2_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 32.40 ms | write median 4.71 ms p99 9.55 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep2_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 31.98 ms | write median 5.26 ms p99 7.52 ms
+
+################ N1000000_cpu_ppg2500_tuned_rep2 ################
+========== SUMMARY ==========
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    99.01  p95   116.86  p99   123.07  max   123.34
+from 1st send   p50    67.94  p95    84.88  p99    92.69   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.615   p99    14.002
+  dds_lat_max_ms   median    11.327   p99    15.231
+  assemble_ms      median    49.763   p99    57.021
+  pack_ms          median     4.958   p99     7.837
+  queue_ms         median     0.234   p99     0.595
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    45.224   p99    66.179
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     1.757   p99     1.814
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results/N1000000_cpu_ppg2500_tuned_rep2_ticks.csv  results/N1000000_cpu_ppg2500_tuned_rep2_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_cpu_ppg2500_tuned_rep2_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 33.24 ms | write median 5.45 ms p99 8.69 ms
+results/N1000000_cpu_ppg2500_tuned_rep2_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 32.62 ms | write median 4.93 ms p99 9.70 ms
+results/N1000000_cpu_ppg2500_tuned_rep2_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 33.68 ms | write median 5.76 ms p99 8.39 ms
+results/N1000000_cpu_ppg2500_tuned_rep2_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 32.44 ms | write median 5.84 ms p99 7.36 ms
+
+==================== repeat 3 of 3 : step 2 (communication) ====================
+== PPG=2500 QOS=solar_batch_qos_tuned.xml  node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09
+
+################ N1000000_gpu-pinned_ppg2500_tuned_rep3 ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    57.73  p95    60.39  p99    61.55  max    61.75
+from 1st send   p50    26.45  p95    29.75  p99    31.80   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    11.123   p99    12.083
+  dds_lat_max_ms   median    11.707   p99    12.432
+  assemble_ms      median    49.892   p99    52.894
+  pack_ms          median     5.009   p99     6.134
+  queue_ms         median     0.158   p99     0.715
+  h2d_ms           median     1.274   p99     1.289
+  compute_ms       median     2.065   p99     2.112
+  d2h_ms           median     0.268   p99     0.294
+  deliver_ms       median     1.729   p99     3.343
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results/N1000000_gpu-pinned_ppg2500_tuned_rep3_ticks.csv  results/N1000000_gpu-pinned_ppg2500_tuned_rep3_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_gpu-pinned_ppg2500_tuned_rep3_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 32.91 ms | write median 4.79 ms p99 7.50 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep3_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 33.41 ms | write median 6.11 ms p99 9.58 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep3_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 32.00 ms | write median 5.71 ms p99 7.44 ms
+results/N1000000_gpu-pinned_ppg2500_tuned_rep3_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 32.17 ms | write median 5.08 ms p99 9.90 ms
+
+################ N1000000_cpu_ppg2500_tuned_rep3 ################
+========== SUMMARY ==========
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    97.03  p95   120.88  p99   129.95  max   130.13
+from 1st send   p50    65.47  p95    90.51  p99    97.61   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     9.641   p99    12.958
+  dds_lat_max_ms   median    11.391   p99    13.207
+  assemble_ms      median    49.643   p99    52.937
+  pack_ms          median     4.863   p99     5.831
+  queue_ms         median     0.162   p99     0.584
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    43.973   p99    76.494
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     1.740   p99     1.780
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 102785 FP 0 FN 2)
+files: results/N1000000_cpu_ppg2500_tuned_rep3_ticks.csv  results/N1000000_cpu_ppg2500_tuned_rep3_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_cpu_ppg2500_tuned_rep3_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 32.71 ms | write median 5.84 ms p99 7.57 ms
+results/N1000000_cpu_ppg2500_tuned_rep3_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 33.91 ms | write median 4.65 ms p99 8.81 ms
+results/N1000000_cpu_ppg2500_tuned_rep3_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 32.51 ms | write median 4.98 ms p99 9.72 ms
+results/N1000000_cpu_ppg2500_tuned_rep3_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 32.34 ms | write median 5.88 ms p99 7.53 ms
+
+==================== repeat 1 of 3 : step 3 (live models) ====================
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  models=models
+
+################ N1000000_gpu-pinned_p1_x1_rep1  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=inproc
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    71.89  p95    74.72  p99    81.66  max   178.05
+from 1st send   p50    34.27  p95    37.82  p99    45.07   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    11.130   p99    16.033
+  dds_lat_max_ms   median    11.613   p99    19.015
+  assemble_ms      median    56.188   p99    64.590
+  pack_ms          median     5.062   p99     7.906
+  queue_ms         median     0.258   p99     0.575
+  h2d_ms           median     1.277   p99     1.313
+  compute_ms       median    13.891   p99    15.049
+  feat_ms          median     7.811   p99     7.955
+  infer_ms         median     4.745   p99     4.809
+  score_ms         median     1.229   p99     2.202
+  rollup_ms        median     0.102   p99     1.994
+  d2h_ms           median     0.394   p99     0.684
+  deliver_ms       median     0.159   p99     0.280
+  minute close + forecast: median 0.294 ms  max 0.429 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_rep1_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 38.49 ms | write median 4.99 ms p99 7.34 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 38.50 ms | write median 5.66 ms p99 7.08 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 39.58 ms | write median 4.96 ms p99 6.79 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 38.66 ms | write median 5.15 ms p99 7.08 ms
+
+################ N1000000_cpu_p1_x1_rep1  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=inproc
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   926.97  p95   940.11  p99   956.56  max  1220.40
+from 1st send   p50   888.75  p95   901.70  p99   907.71   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      99.2 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     9.783   p99    13.913
+  dds_lat_max_ms   median    11.273   p99    16.358
+  assemble_ms      median    56.976   p99    67.594
+  pack_ms          median     4.981   p99     7.295
+  queue_ms         median     0.148   p99     0.557
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median   866.238   p99   884.188
+  feat_ms          median   376.407   p99   389.698
+  infer_ms         median   468.978   p99   498.692
+  score_ms         median    19.747   p99    20.206
+  rollup_ms        median     2.814   p99     2.925
+  d2h_ms           median     3.382   p99     3.509
+  deliver_ms       median     0.229   p99     0.247
+  minute close + forecast: median 6.137 ms  max 6.179 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     1 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_cpu_p1_x1_rep1_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 39.02 ms | write median 5.05 ms p99 7.08 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 42.00 ms | write median 4.83 ms p99 7.08 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 40.90 ms | write median 5.29 ms p99 7.64 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 38.94 ms | write median 5.24 ms p99 7.05 ms
+
+==================== repeat 2 of 3 : step 3 (live models) ====================
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  models=models
+
+################ N1000000_gpu-pinned_p1_x1_rep2  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=inproc
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    71.94  p95    76.65  p99    82.23  max   128.93
+from 1st send   p50    33.98  p95    40.24  p99    45.31   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.529   p99    17.603
+  dds_lat_max_ms   median    11.448   p99    18.708
+  assemble_ms      median    56.269   p99    65.270
+  pack_ms          median     4.880   p99     7.842
+  queue_ms         median     0.223   p99     0.784
+  h2d_ms           median     1.235   p99     1.286
+  compute_ms       median    13.878   p99    15.000
+  feat_ms          median     7.810   p99     7.951
+  infer_ms         median     4.741   p99     4.805
+  score_ms         median     1.224   p99     2.123
+  rollup_ms        median     0.102   p99     2.047
+  d2h_ms           median     0.394   p99     0.676
+  deliver_ms       median     0.155   p99     0.282
+  minute close + forecast: median 0.297 ms  max 0.436 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_rep2_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 39.80 ms | write median 4.86 ms p99 6.84 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 39.03 ms | write median 5.24 ms p99 6.99 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 39.06 ms | write median 4.98 ms p99 6.93 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 38.79 ms | write median 5.69 ms p99 6.88 ms
+
+################ N1000000_cpu_p1_x1_rep2  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=inproc
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   932.19  p95   940.09  p99   944.81  max   949.74
+from 1st send   p50   893.88  p95   901.94  p99   907.21   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    11.201   p99    16.774
+  dds_lat_max_ms   median    11.643   p99    19.018
+  assemble_ms      median    56.872   p99    65.129
+  pack_ms          median     4.904   p99     7.676
+  queue_ms         median     0.264   p99     0.576
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median   871.495   p99   882.613
+  feat_ms          median   378.839   p99   390.771
+  infer_ms         median   471.327   p99   475.020
+  score_ms         median    19.784   p99    20.292
+  rollup_ms        median     2.836   p99     2.984
+  d2h_ms           median     3.384   p99     3.508
+  deliver_ms       median     0.227   p99     0.282
+  minute close + forecast: median 6.098 ms  max 6.368 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_cpu_p1_x1_rep2_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 39.61 ms | write median 5.24 ms p99 7.11 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 39.51 ms | write median 5.35 ms p99 7.26 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 39.49 ms | write median 5.54 ms p99 6.87 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 39.57 ms | write median 5.42 ms p99 6.88 ms
+
+==================== repeat 3 of 3 : step 3 (live models) ====================
+== node jrcai09  NVIDIA GeForce RTX 3090, 580.126.09  models=models
+
+################ N1000000_gpu-pinned_p1_x1_rep3  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=inproc
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50    71.96  p95    77.96  p99    82.25  max   114.85
+from 1st send   p50    34.05  p95    41.02  p99    44.13   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.918   p99    17.949
+  dds_lat_max_ms   median    11.600   p99    19.265
+  assemble_ms      median    56.248   p99    66.025
+  pack_ms          median     4.856   p99     7.706
+  queue_ms         median     0.310   p99     0.801
+  h2d_ms           median     1.272   p99     1.292
+  compute_ms       median    13.890   p99    15.029
+  feat_ms          median     7.814   p99     7.954
+  infer_ms         median     4.740   p99     4.798
+  score_ms         median     1.231   p99     2.149
+  rollup_ms        median     0.102   p99     2.156
+  d2h_ms           median     0.384   p99     0.674
+  deliver_ms       median     0.156   p99     0.281
+  minute close + forecast: median 0.291 ms  max 0.421 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_rep3_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 39.10 ms | write median 4.96 ms p99 6.84 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 38.90 ms | write median 5.60 ms p99 7.37 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 39.14 ms | write median 5.56 ms p99 7.01 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 39.20 ms | write median 5.22 ms p99 7.02 ms
+
+################ N1000000_cpu_p1_x1_rep3  (start 11:00 day 160, 480 s) ################
+========== SUMMARY ==========
+inference=inproc
+mode=cpu  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   926.76  p95   939.21  p99   943.96  max   981.39
+from 1st send   p50   888.79  p95   900.01  p99   904.94   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    10.984   p99    17.230
+  dds_lat_max_ms   median    11.511   p99    18.538
+  assemble_ms      median    56.854   p99    66.037
+  pack_ms          median     4.891   p99     7.394
+  queue_ms         median     0.260   p99     0.593
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median   866.556   p99   881.544
+  feat_ms          median   377.951   p99   391.446
+  infer_ms         median   469.445   p99   473.754
+  score_ms         median    19.817   p99    20.311
+  rollup_ms        median     2.842   p99     2.959
+  d2h_ms           median     3.394   p99     3.515
+  deliver_ms       median     0.226   p99     0.249
+  minute close + forecast: median 6.224 ms  max 6.316 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_cpu_p1_x1_rep3_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[pub 0/4] DONE ticks=480 late=0 sim median 39.96 ms | write median 5.43 ms p99 7.11 ms
+[pub 1/4] DONE ticks=480 late=0 sim median 39.32 ms | write median 5.23 ms p99 6.86 ms
+[pub 2/4] DONE ticks=480 late=0 sim median 39.67 ms | write median 5.14 ms p99 6.82 ms
+[pub 3/4] DONE ticks=480 late=0 sim median 39.65 ms | write median 5.62 ms p99 6.92 ms
+
+== done Wed Nov 25 16:18:11 +03 2026

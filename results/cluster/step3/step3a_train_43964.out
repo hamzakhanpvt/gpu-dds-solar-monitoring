@@ -1,0 +1,81 @@
+== training on CPU
+forecast samples: train 1,118,400  val 270,280  test 866,760
+  epoch   1/25  train loss 0.00370  val loss 0.00620
+  epoch   2/25  train loss 0.00232  val loss 0.00645
+  epoch   3/25  train loss 0.00193  val loss 0.00657
+  epoch   4/25  train loss 0.00173  val loss 0.00684
+  epoch   5/25  train loss 0.00161  val loss 0.00682
+  epoch   6/25  train loss 0.00152  val loss 0.00697
+  epoch   7/25  train loss 0.00145  val loss 0.00702
+  epoch   8/25  train loss 0.00141  val loss 0.00694
+  epoch   9/25  train loss 0.00136  val loss 0.00699
+  epoch  10/25  train loss 0.00132  val loss 0.00697
+  epoch  11/25  train loss 0.00129  val loss 0.00706
+  epoch  12/25  train loss 0.00127  val loss 0.00694
+  epoch  13/25  train loss 0.00124  val loss 0.00708
+  epoch  14/25  train loss 0.00122  val loss 0.00707
+  epoch  15/25  train loss 0.00120  val loss 0.00710
+  epoch  16/25  train loss 0.00119  val loss 0.00708
+  epoch  17/25  train loss 0.00117  val loss 0.00708
+  epoch  18/25  train loss 0.00116  val loss 0.00714
+  epoch  19/25  train loss 0.00115  val loss 0.00713
+  epoch  20/25  train loss 0.00114  val loss 0.00712
+  epoch  21/25  train loss 0.00113  val loss 0.00711
+  epoch  22/25  train loss 0.00112  val loss 0.00714
+  epoch  23/25  train loss 0.00112  val loss 0.00713
+  epoch  24/25  train loss 0.00111  val loss 0.00716
+  epoch  25/25  train loss 0.00111  val loss 0.00715
+  epoch   1/25  train loss 0.15025  val loss 0.08883
+  epoch   2/25  train loss 0.07919  val loss 0.08644
+  epoch   3/25  train loss 0.07787  val loss 0.08635
+  epoch   4/25  train loss 0.07680  val loss 0.08617
+  epoch   5/25  train loss 0.07636  val loss 0.08446
+  epoch   6/25  train loss 0.07557  val loss 0.08363
+  epoch   7/25  train loss 0.07504  val loss 0.08287
+  epoch   8/25  train loss 0.07485  val loss 0.08309
+  epoch   9/25  train loss 0.07442  val loss 0.08248
+  epoch  10/25  train loss 0.07409  val loss 0.08251
+  epoch  11/25  train loss 0.07372  val loss 0.08220
+  epoch  12/25  train loss 0.07349  val loss 0.08145
+  epoch  13/25  train loss 0.07319  val loss 0.08157
+  epoch  14/25  train loss 0.07308  val loss 0.08160
+  epoch  15/25  train loss 0.07284  val loss 0.08134
+  epoch  16/25  train loss 0.07270  val loss 0.08165
+  epoch  17/25  train loss 0.07253  val loss 0.08109
+  epoch  18/25  train loss 0.07234  val loss 0.08098
+  epoch  19/25  train loss 0.07226  val loss 0.08079
+  epoch  20/25  train loss 0.07211  val loss 0.08072
+  epoch  21/25  train loss 0.07200  val loss 0.08077
+  epoch  22/25  train loss 0.07193  val loss 0.08072
+  epoch  23/25  train loss 0.07184  val loss 0.08078
+  epoch  24/25  train loss 0.07179  val loss 0.08077
+  epoch  25/25  train loss 0.07177  val loss 0.08072
+
+========== FORECAST (test set, daylight targets) ==========
+ horizon |  MLP MAE    RMSE | persist MAE    RMSE | smart MAE    RMSE   (W per panel)
+    1min |     9.23   16.86 |       10.72   22.50 |     10.57   22.49
+   15min |    14.66   24.86 |       22.63   35.30 |     17.68   33.61
+   60min |    17.84   30.74 |       45.02   54.82 |     19.33   35.14
+
+========== ANOMALY (test set, daylight panels) ==========
+         class |  prec recall    F1 |  support | rule recall
+        normal | 0.994 0.986  0.990 |  281,315 |   -
+       shading | 0.996 0.994  0.995 |   18,960 | 0.999
+  open_circuit | 1.000 1.000  1.000 |    9,406 | 1.000
+  bypass_diode | 1.000 1.000  1.000 |    9,336 | 1.000
+       soiling | 0.749 0.852  0.797 |   14,047 | 0.457
+   degradation | 0.906 0.924  0.915 |   14,186 | 0.509
+  stuck_sensor | 1.000 1.000  1.000 |    9,327 | 0.048
+  noisy_sensor | 0.996 0.999  0.998 |    9,458 | 0.015
+       dropout | 0.997 0.997  0.997 |    7,465 | 0.000
+macro-F1 over fault classes: 0.963
+binary fault/no-fault  MLP: P 0.958 R 0.980 F1 0.969   rule: P 0.988 R 0.563 F1 0.717
+
+training time: forecaster 46.9 s, anomaly 40.2 s on CPU
+inference anomaly_100000_panels: 44.53 ms
+inference anomaly_1000000_panels: 480.39 ms
+saved: models/forecaster.npz anomaly.npz report.json
+training time: forecaster 47.2 s, anomaly 40.4 s on CPU
+inference anomaly_100000_panels: 44.73 ms
+inference anomaly_1000000_panels: 479.26 ms
+saved: models_cpu/forecaster.npz anomaly.npz report.json

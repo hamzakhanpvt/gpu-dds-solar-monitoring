@@ -1,0 +1,2 @@
+seq,groups,partial,dds_lat_med_ms,dds_lat_max_ms,assemble_ms,pack_ms,queue_ms,h2d_ms,compute_ms,d2h_ms,deliver_ms,e2e_ms,e2e_from_send_ms,backlog,n_flagged
+0,5,1,8.981,20.646,621.484,0.185,0.058,23.273,21.614,2.131,0.292,676.557,579.324,0,0

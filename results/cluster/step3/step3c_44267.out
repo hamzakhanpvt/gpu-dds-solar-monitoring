@@ -1,0 +1,37 @@
+== node jrcai01  NVIDIA GeForce RTX 3090, 535.309.01  ports http 18501 grpc 18502
+== 1. CuPy check in the triton environment
+   cupy 13.6.0 matmul+relu ok: 212992.0
+== 2. starting Triton server
+[triton] model loaded on GPU, warm-up 7.4 s
+   server did not become ready; last lines of its log:
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/tritonclient/http/_client.py", line 673, in load_model
+    response = self._post(
+               ^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/tritonclient/http/_client.py", line 306, in _post
+    response = self._client_stub.post(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/client.py", line 633, in post
+    return self.request(METHOD_POST, request_uri, body=body, headers=headers)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/client.py", line 549, in request
+    response = HTTPSocketPoolResponse(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/response.py", line 342, in __init__
+    super().__init__(sock, **kw)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/response.py", line 205, in __init__
+    self._read_headers(pre_buffered)
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/geventhttpclient/response.py", line 234, in _read_headers
+    data = sock.recv(self.block_size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SLURM/home/<user>/.conda/envs/triton/lib/python3.11/site-packages/gevent/_socketcommon.py", line 657, in recv
+    self._wait(self._read_event)
+  File "src/gevent/_hub_primitives.py", line 317, in gevent._gevent_c_hub_primitives.wait_on_socket
+  File "src/gevent/_hub_primitives.py", line 322, in gevent._gevent_c_hub_primitives.wait_on_socket
+  File "src/gevent/_hub_primitives.py", line 313, in gevent._gevent_c_hub_primitives._primitive_wait
+  File "src/gevent/_hub_primitives.py", line 314, in gevent._gevent_c_hub_primitives._primitive_wait
+  File "src/gevent/_hub_primitives.py", line 55, in gevent._gevent_c_hub_primitives.WaitOperationsGreenlet.wait
+  File "src/gevent/_waiter.py", line 154, in gevent._gevent_c_waiter.Waiter.get
+  File "src/gevent/_greenlet_primitives.py", line 65, in gevent._gevent_c_greenlet_primitives.SwitchOutGreenletWithLoop.switch
+  File "src/gevent/_gevent_c_greenlet_primitives.pxd", line 35, in gevent._gevent_c_greenlet_primitives._greenlet_switch
+TimeoutError: timed out
+/var/spool/slurm/d/job44267/slurm_script: line 38: kill: (1643381) - No such process

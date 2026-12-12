@@ -1,0 +1,20 @@
+[pub 0/4] participant QoS: Batch_Library::Participant
+[pub 0/4] N=1000000 groups=100/400 panels_here=250000 period=1.0s nsubs=1 domain=48
+[pub 0/4] tick 10/70 sim 53.42 ms write 6.20 ms late 0
+[pub 0/4] tick 20/70 sim 52.54 ms write 6.41 ms late 0
+[pub 0/4] tick 30/70 sim 49.49 ms write 6.40 ms late 0
+[pub 0/4] tick 40/70 sim 51.34 ms write 6.47 ms late 0
+[pub 0/4] tick 50/70 sim 50.45 ms write 6.64 ms late 0
+[pub 0/4] tick 60/70 sim 49.74 ms write 6.53 ms late 0
+[pub 0/4] tick 70/70 sim 50.61 ms write 6.93 ms late 0
+[pub 0/4] DONE ticks=70 late=0 sim median 50.70 ms | write median 6.51 ms p99 9.35 ms
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

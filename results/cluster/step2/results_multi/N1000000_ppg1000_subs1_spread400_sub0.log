@@ -1,0 +1,36 @@
+[sub] warm-up (kernel compile) 0.3 s
+[sub] participant QoS: Batch_Library::Participant
+[sub 0/1] mode=gpu-pinned N=1000000 groups=1000 topic=solarBatchTopic host=jrcai07 domain=48 waiting for data ...
+[sub] tick 9 e2e 467.5 ms (dds 2.12 | asm 457.9 | h2d 1.322 | comp 2.08) backlog 0
+
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=1000  ticks measured=7
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   467.52  p95   469.32  p99   469.49  max   469.53
+from 1st send   p50   417.95  p95   420.07  p99   420.12   (excludes simulator time)
+complete ticks  100.0 % (all 1000 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median     2.166   p99     2.258
+  dds_lat_max_ms   median     6.438   p99     6.899
+  assemble_ms      median   457.894   p99   459.916
+  pack_ms          median    21.102   p99    21.950
+  queue_ms         median     0.070   p99     0.083
+  h2d_ms           median     1.331   p99     1.360
+  compute_ms       median     2.077   p99     2.090
+  d2h_ms           median     0.290   p99     0.300
+  deliver_ms       median     3.139   p99     3.143
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s for this subscriber at 1 s period)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 2224 FP 0 FN 0)
+files: results_multi/N1000000_ppg1000_subs1_spread400_sub0_ticks.csv  results_multi/N1000000_ppg1000_subs1_spread400_sub0_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

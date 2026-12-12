@@ -1,0 +1,205 @@
+== node jrcai07  NVIDIA GeForce RTX 3090, 580.159.03
+
+################ N250000_cpu ################
+========== SUMMARY ==========
+mode=cpu  N=250000  groups/tick=1000  ticks measured=67
+partial ticks=70  dropped ticks=0  stale samples=22972
+end-to-end ms   p50   555.30  p95   584.05  p99   653.88  max   783.48
+within 1 s      100.0 % of ticks
+  dds_lat_med_ms   median     1.545   p99   276.814
+  dds_lat_max_ms   median     2.558   p99   282.345
+  assemble_ms      median   536.755   p99   635.600
+  pack_ms          median     4.566   p99     5.388
+  queue_ms         median     0.057   p99     0.955
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    16.677   p99    18.257
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     0.908   p99     1.500
+throughput      62,649 panel-samples/s (arrival target 250,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 6269 FP 0 FN 0)
+files: results/N250000_cpu_ticks.csv  results/N250000_cpu_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N250000_cpu_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 12.95 ms | write median 17.00 ms p99 21.76 ms
+results/N250000_cpu_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 15.19 ms | write median 18.67 ms p99 21.97 ms
+results/N250000_cpu_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 13.19 ms | write median 12.03 ms p99 22.24 ms
+results/N250000_cpu_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 17.38 ms | write median 15.18 ms p99 22.33 ms
+
+################ N250000_gpu-pinned ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=250000  groups/tick=1000  ticks measured=67
+partial ticks=70  dropped ticks=0  stale samples=15528
+end-to-end ms   p50   540.52  p95   563.80  p99   569.40  max   572.30
+within 1 s      100.0 % of ticks
+  dds_lat_med_ms   median     1.861   p99    20.988
+  dds_lat_max_ms   median     4.786   p99   161.780
+  assemble_ms      median   536.776   p99   565.670
+  pack_ms          median     6.701   p99     8.026
+  queue_ms         median     0.054   p99     0.616
+  h2d_ms           median     0.327   p99     0.961
+  compute_ms       median     1.538   p99     1.576
+  d2h_ms           median     0.140   p99     0.162
+  deliver_ms       median     0.930   p99     0.978
+throughput      123,985 panel-samples/s (arrival target 250,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 13470 FP 0 FN 3)
+files: results/N250000_gpu-pinned_ticks.csv  results/N250000_gpu-pinned_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N250000_gpu-pinned_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 13.42 ms | write median 17.91 ms p99 22.34 ms
+results/N250000_gpu-pinned_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 13.02 ms | write median 11.86 ms p99 23.59 ms
+results/N250000_gpu-pinned_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 18.69 ms | write median 21.14 ms p99 23.74 ms
+results/N250000_gpu-pinned_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 18.56 ms | write median 20.29 ms p99 22.29 ms
+
+################ N500000_cpu ################
+========== SUMMARY ==========
+mode=cpu  N=500000  groups/tick=2000  ticks measured=64
+partial ticks=67  dropped ticks=0  stale samples=10287
+end-to-end ms   p50  3797.93  p95  3993.05  p99  4070.04  max  4071.55
+within 1 s      0.0 % of ticks
+  dds_lat_med_ms   median  3439.178   p99  3729.346
+  dds_lat_max_ms   median  3706.634   p99  3931.522
+  assemble_ms      median  3764.204   p99  4021.427
+  pack_ms          median     2.777   p99     4.588
+  queue_ms         median     0.054   p99     1.008
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    31.227   p99    44.355
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     1.627   p99     2.474
+throughput      56,641 panel-samples/s (arrival target 500,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 5200 FP 0 FN 1)
+files: results/N500000_cpu_ticks.csv  results/N500000_cpu_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N500000_cpu_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 26.96 ms | write median 24.36 ms p99 36.63 ms
+results/N500000_cpu_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 26.65 ms | write median 25.88 ms p99 38.55 ms
+results/N500000_cpu_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 26.69 ms | write median 25.20 ms p99 36.80 ms
+results/N500000_cpu_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 26.77 ms | write median 24.32 ms p99 40.39 ms
+
+################ N500000_gpu-pinned ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=500000  groups/tick=2000  ticks measured=64
+partial ticks=67  dropped ticks=0  stale samples=9213
+end-to-end ms   p50  3820.56  p95  3960.65  p99  4122.46  max  4127.24
+within 1 s      0.0 % of ticks
+  dds_lat_med_ms   median  3488.535   p99  3760.102
+  dds_lat_max_ms   median  3716.367   p99  3945.824
+  assemble_ms      median  3815.201   p99  4117.030
+  pack_ms          median     2.803   p99     4.586
+  queue_ms         median     0.056   p99     1.100
+  h2d_ms           median     0.592   p99     1.213
+  compute_ms       median     1.512   p99     1.988
+  d2h_ms           median     0.201   p99     0.637
+  deliver_ms       median     1.618   p99     1.938
+throughput      57,684 panel-samples/s (arrival target 500,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 5244 FP 0 FN 0)
+files: results/N500000_gpu-pinned_ticks.csv  results/N500000_gpu-pinned_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N500000_gpu-pinned_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 27.45 ms | write median 25.31 ms p99 34.87 ms
+results/N500000_gpu-pinned_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 26.94 ms | write median 24.93 ms p99 40.22 ms
+results/N500000_gpu-pinned_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 27.35 ms | write median 24.36 ms p99 40.44 ms
+results/N500000_gpu-pinned_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 27.26 ms | write median 25.59 ms p99 36.19 ms
+
+################ N1000000_cpu ################
+========== SUMMARY ==========
+mode=cpu  N=1000000  groups/tick=4000  ticks measured=64
+partial ticks=67  dropped ticks=0  stale samples=8194
+end-to-end ms   p50  3876.51  p95  4083.72  p99  4104.77  max  4123.99
+within 1 s      0.0 % of ticks
+  dds_lat_med_ms   median  3520.656   p99  3783.263
+  dds_lat_max_ms   median  3716.041   p99  3995.130
+  assemble_ms      median  3812.111   p99  4060.170
+  pack_ms          median     3.068   p99     4.260
+  queue_ms         median     0.057   p99     1.093
+  h2d_ms           median     0.000   p99     0.000
+  compute_ms       median    56.974   p99    63.180
+  d2h_ms           median     0.000   p99     0.000
+  deliver_ms       median     1.897   p99     3.070
+throughput      58,328 panel-samples/s (arrival target 1,000,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 0.991  F1 0.995  (TP 5167 FP 0 FN 49)
+files: results/N1000000_cpu_ticks.csv  results/N1000000_cpu_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_cpu_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 35.36 ms | write median 31.42 ms p99 45.89 ms
+results/N1000000_cpu_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 35.12 ms | write median 30.83 ms p99 46.23 ms
+results/N1000000_cpu_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 36.12 ms | write median 29.41 ms p99 44.15 ms
+results/N1000000_cpu_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 35.04 ms | write median 29.75 ms p99 43.41 ms
+
+################ N1000000_gpu-pinned ################
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000000  groups/tick=4000  ticks measured=64
+partial ticks=67  dropped ticks=0  stale samples=8036
+end-to-end ms   p50  3860.14  p95  4048.61  p99  4138.42  max  4203.69
+within 1 s      0.0 % of ticks
+  dds_lat_med_ms   median  3536.515   p99  3819.164
+  dds_lat_max_ms   median  3756.079   p99  3968.975
+  assemble_ms      median  3849.997   p99  4130.164
+  pack_ms          median     2.875   p99     4.898
+  queue_ms         median     0.057   p99     1.150
+  h2d_ms           median     1.288   p99     1.322
+  compute_ms       median     2.322   p99     2.970
+  d2h_ms           median     0.298   p99     1.520
+  deliver_ms       median     3.046   p99     3.300
+throughput      59,094 panel-samples/s (arrival target 1,000,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 0.991  F1 0.996  (TP 5232 FP 0 FN 46)
+files: results/N1000000_gpu-pinned_ticks.csv  results/N1000000_gpu-pinned_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+results/N1000000_gpu-pinned_pub0.log:[pub 0/4] DONE ticks=70 late=0 sim median 37.24 ms | write median 31.10 ms p99 44.02 ms
+results/N1000000_gpu-pinned_pub1.log:[pub 1/4] DONE ticks=70 late=0 sim median 38.08 ms | write median 29.90 ms p99 50.03 ms
+results/N1000000_gpu-pinned_pub2.log:[pub 2/4] DONE ticks=70 late=0 sim median 37.80 ms | write median 37.90 ms p99 49.93 ms
+results/N1000000_gpu-pinned_pub3.log:[pub 3/4] DONE ticks=70 late=0 sim median 37.66 ms | write median 30.35 ms p99 43.41 ms

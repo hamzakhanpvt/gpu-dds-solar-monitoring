@@ -1,0 +1,24 @@
+== anomaly dataset
+  anomaly train: 5,991,500 rows class counts [5590227, 84348, 41828, 42811, 63736, 63627, 40427, 41913, 22583]
+  anomaly val: 1,497,500 rows class counts [1396614, 21033, 10561, 10551, 16046, 15991, 10242, 10876, 5586]
+  anomaly test: 1,499,000 rows class counts [1399283, 20757, 10405, 10671, 15823, 15700, 10093, 10669, 5599]
+== forecast dataset (180 days x 40 groups)
+  forecast history: day 10/180 (19 s)
+  forecast history: day 20/180 (39 s)
+  forecast history: day 30/180 (59 s)
+  forecast history: day 40/180 (78 s)
+  forecast history: day 50/180 (98 s)
+  forecast history: day 60/180 (117 s)
+  forecast history: day 70/180 (137 s)
+  forecast history: day 80/180 (156 s)
+  forecast history: day 90/180 (176 s)
+  forecast history: day 100/180 (195 s)
+  forecast history: day 110/180 (215 s)
+  forecast history: day 120/180 (234 s)
+  forecast history: day 130/180 (254 s)
+  forecast history: day 140/180 (274 s)
+  forecast history: day 150/180 (293 s)
+  forecast history: day 160/180 (313 s)
+  forecast history: day 170/180 (333 s)
+  forecast history: day 180/180 (352 s)
+done in 462 s -> data/

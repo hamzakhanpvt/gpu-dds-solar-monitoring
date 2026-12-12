@@ -1,0 +1,20 @@
+{"seq": 0, "sim_time_s": 43200.0, "farm_kw": 323.28, "n_flagged": 0, "flagged": []}
+{"seq": 1, "sim_time_s": 43201.0, "farm_kw": 323.33, "n_flagged": 0, "flagged": []}
+{"seq": 2, "sim_time_s": 43202.0, "farm_kw": 323.34, "n_flagged": 0, "flagged": []}
+{"seq": 3, "sim_time_s": 43203.0, "farm_kw": 323.41, "n_flagged": 0, "flagged": []}
+{"seq": 4, "sim_time_s": 43204.0, "farm_kw": 323.53, "n_flagged": 0, "flagged": []}
+{"seq": 5, "sim_time_s": 43205.0, "farm_kw": 323.64, "n_flagged": 0, "flagged": []}
+{"seq": 6, "sim_time_s": 43206.0, "farm_kw": 323.72, "n_flagged": 0, "flagged": []}
+{"seq": 7, "sim_time_s": 43207.0, "farm_kw": 323.75, "n_flagged": 0, "flagged": []}
+{"seq": 8, "sim_time_s": 43208.0, "farm_kw": 323.78, "n_flagged": 0, "flagged": []}
+{"seq": 9, "sim_time_s": 43209.0, "farm_kw": 323.91, "n_flagged": 0, "flagged": []}
+{"seq": 10, "sim_time_s": 43210.0, "farm_kw": 324.03, "n_flagged": 0, "flagged": []}
+{"seq": 11, "sim_time_s": 43211.0, "farm_kw": 323.99, "n_flagged": 0, "flagged": []}
+{"seq": 12, "sim_time_s": 43212.0, "farm_kw": 324.11, "n_flagged": 0, "flagged": []}
+{"seq": 13, "sim_time_s": 43213.0, "farm_kw": 324.18, "n_flagged": 0, "flagged": []}
+{"seq": 14, "sim_time_s": 43214.0, "farm_kw": 324.2, "n_flagged": 0, "flagged": []}
+{"seq": 15, "sim_time_s": 43215.0, "farm_kw": 324.29, "n_flagged": 0, "flagged": []}
+{"seq": 16, "sim_time_s": 43216.0, "farm_kw": 324.37, "n_flagged": 0, "flagged": []}
+{"seq": 17, "sim_time_s": 43217.0, "farm_kw": 324.5, "n_flagged": 0, "flagged": []}
+{"seq": 18, "sim_time_s": 43218.0, "farm_kw": 324.51, "n_flagged": 0, "flagged": []}
+{"seq": 19, "sim_time_s": 43219.0, "farm_kw": 324.55, "n_flagged": 1, "flagged": [[961, 4]]}

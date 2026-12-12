@@ -1,0 +1,104 @@
+[sub] warm-up (kernel compile) 2.0 s
+[sub] participant QoS: Batch_Library::Participant
+[sub 0/1] mode=gpu-pinned N=1000000 groups=400 topic=solarBatchTopic host=jrcai09 domain=49 waiting for data ...
+[sub] tick 9 e2e 415.1 ms (dds 17.45 | asm 60.3 | h2d 1.239 | comp 309.19) backlog 0
+[sub] tick 19 e2e 336.8 ms (dds 3.37 | asm 46.3 | h2d 1.271 | comp 288.33) backlog 0
+[sub] tick 29 e2e 370.6 ms (dds 12.86 | asm 58.0 | h2d 1.239 | comp 310.27) backlog 0
+[sub] tick 39 e2e 362.4 ms (dds 13.38 | asm 56.6 | h2d 1.270 | comp 303.51) backlog 0
+[sub] tick 49 e2e 375.9 ms (dds 16.81 | asm 59.8 | h2d 1.217 | comp 313.98) backlog 0
+[sub] tick 59 e2e 384.2 ms (dds 6.48 | asm 48.5 | h2d 1.259 | comp 333.22) backlog 0
+[sub] tick 69 e2e 367.9 ms (dds 11.02 | asm 56.8 | h2d 1.227 | comp 308.81) backlog 0
+[sub] tick 79 e2e 317.1 ms (dds 7.45 | asm 49.5 | h2d 1.251 | comp 265.51) backlog 0
+[sub] tick 89 e2e 381.2 ms (dds 9.59 | asm 56.0 | h2d 1.227 | comp 322.81) backlog 0
+[sub] tick 99 e2e 368.8 ms (dds 9.25 | asm 55.6 | h2d 1.262 | comp 310.56) backlog 0
+[sub] tick 109 e2e 318.4 ms (dds 15.12 | asm 56.6 | h2d 1.231 | comp 259.10) backlog 0
+[sub] tick 119 e2e 324.9 ms (dds 8.31 | asm 55.0 | h2d 1.269 | comp 267.52) backlog 0
+[sub] tick 129 e2e 363.0 ms (dds 12.59 | asm 55.8 | h2d 1.222 | comp 305.06) backlog 0
+[sub] tick 139 e2e 354.1 ms (dds 7.75 | asm 49.7 | h2d 1.210 | comp 302.26) backlog 0
+[sub] tick 149 e2e 367.1 ms (dds 7.58 | asm 46.7 | h2d 1.230 | comp 318.04) backlog 0
+[sub] tick 159 e2e 413.9 ms (dds 18.86 | asm 59.2 | h2d 1.263 | comp 351.89) backlog 0
+[sub] tick 169 e2e 373.4 ms (dds 6.62 | asm 56.9 | h2d 1.226 | comp 314.20) backlog 0
+[sub] tick 179 e2e 386.9 ms (dds 19.69 | asm 58.6 | h2d 1.255 | comp 325.52) backlog 0
+[sub] tick 189 e2e 355.6 ms (dds 20.14 | asm 59.8 | h2d 1.229 | comp 293.30) backlog 0
+[sub] tick 199 e2e 327.3 ms (dds 18.35 | asm 58.2 | h2d 1.265 | comp 266.39) backlog 0
+[sub] tick 209 e2e 340.2 ms (dds 19.02 | asm 59.0 | h2d 1.242 | comp 278.73) backlog 0
+[sub] tick 219 e2e 324.5 ms (dds 20.12 | asm 60.0 | h2d 1.248 | comp 262.05) backlog 0
+[sub] tick 229 e2e 339.7 ms (dds 12.20 | asm 58.5 | h2d 1.239 | comp 278.87) backlog 0
+[sub] tick 239 e2e 383.3 ms (dds 10.08 | asm 51.9 | h2d 1.255 | comp 329.34) backlog 0
+[sub] tick 249 e2e 361.3 ms (dds 20.33 | asm 59.8 | h2d 1.226 | comp 299.07) backlog 0
+[sub] tick 259 e2e 369.4 ms (dds 11.56 | asm 49.8 | h2d 1.258 | comp 317.38) backlog 0
+[sub] tick 269 e2e 350.7 ms (dds 9.29 | asm 50.1 | h2d 1.242 | comp 298.57) backlog 0
+[sub] tick 279 e2e 341.6 ms (dds 18.65 | asm 59.7 | h2d 1.251 | comp 279.82) backlog 0
+[sub] tick 289 e2e 356.6 ms (dds 11.92 | asm 56.1 | h2d 1.228 | comp 298.34) backlog 0
+[sub] tick 299 e2e 381.5 ms (dds 15.34 | asm 59.9 | h2d 1.257 | comp 319.43) backlog 0
+[sub] tick 309 e2e 356.8 ms (dds 14.77 | asm 59.1 | h2d 1.233 | comp 295.44) backlog 0
+[sub] tick 319 e2e 430.4 ms (dds 11.45 | asm 49.9 | h2d 1.255 | comp 378.27) backlog 0
+[sub] tick 329 e2e 374.2 ms (dds 15.73 | asm 60.3 | h2d 1.221 | comp 311.78) backlog 0
+[sub] tick 339 e2e 360.7 ms (dds 19.04 | asm 59.7 | h2d 1.260 | comp 298.43) backlog 0
+[sub] tick 349 e2e 374.1 ms (dds 19.02 | asm 58.4 | h2d 1.242 | comp 313.22) backlog 0
+[sub] tick 359 e2e 366.1 ms (dds 12.21 | asm 59.8 | h2d 1.256 | comp 303.81) backlog 0
+[sub] tick 369 e2e 363.4 ms (dds 11.50 | asm 49.7 | h2d 1.241 | comp 311.44) backlog 0
+[sub] tick 379 e2e 392.2 ms (dds 11.42 | asm 48.8 | h2d 1.264 | comp 341.00) backlog 0
+[sub] tick 389 e2e 337.8 ms (dds 18.81 | asm 58.5 | h2d 1.237 | comp 276.76) backlog 0
+[sub] tick 399 e2e 374.9 ms (dds 10.97 | asm 50.4 | h2d 1.265 | comp 322.47) backlog 0
+[sub] tick 409 e2e 366.3 ms (dds 17.79 | asm 57.6 | h2d 1.245 | comp 305.87) backlog 0
+[sub] tick 419 e2e 368.2 ms (dds 18.42 | asm 58.2 | h2d 1.258 | comp 307.44) backlog 0
+[sub] tick 429 e2e 371.7 ms (dds 18.00 | asm 61.1 | h2d 1.231 | comp 308.56) backlog 0
+[sub] tick 439 e2e 346.9 ms (dds 12.10 | asm 51.1 | h2d 1.253 | comp 293.49) backlog 0
+[sub] tick 449 e2e 341.0 ms (dds 11.52 | asm 49.9 | h2d 1.229 | comp 288.88) backlog 0
+[sub] tick 459 e2e 365.8 ms (dds 18.75 | asm 58.3 | h2d 1.268 | comp 304.94) backlog 0
+[sub] tick 469 e2e 393.4 ms (dds 5.84 | asm 58.6 | h2d 1.240 | comp 332.83) backlog 0
+[sub] tick 479 e2e 387.9 ms (dds 6.73 | asm 62.9 | h2d 1.270 | comp 323.02) backlog 0
+
+========== SUMMARY ==========
+inference=triton-grpc
+mode=gpu-pinned  N=1000000  subscriber 1 of 1 (1,000,000 panels)  groups/tick=400  ticks measured=477
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50   365.44  p95   397.47  p99   410.95  max   451.88
+from 1st send   p50   334.06  p95   366.25  p99   378.27   (excludes simulator time)
+complete ticks  100.0 % (all 400 groups arrived)
+within 1 s      100.0 % of ticks (complete AND <= 1000 ms)
+  dds_lat_med_ms   median    12.460   p99    20.258
+  dds_lat_max_ms   median    16.712   p99    23.083
+  assemble_ms      median    57.549   p99    63.274
+  pack_ms          median     7.474   p99     8.398
+  queue_ms         median     0.410   p99     0.942
+  h2d_ms           median     1.244   p99     1.275
+  compute_ms       median   306.744   p99   351.233
+  feat_ms          median     7.926   p99     7.991
+  infer_ms         median   297.446   p99   342.128
+  score_ms         median     1.340   p99     1.788
+  rollup_ms        median     0.108   p99     2.170
+  d2h_ms           median     0.409   p99     0.607
+  deliver_ms       median     0.197   p99     0.229
+  minute close + forecast: median 0.331 ms  max 3.337 ms (7 minutes)
+throughput      1,000,000 panel-samples/s (arrival target 1,000,000/s)
+max backlog     0 ticks
+DDS status      samples lost 0  rejected 0
+
+---- live anomaly detection (300 ticks, daylight panels) ----
+         normal  P 0.997  R 0.998  F1 0.998  support 292,056,242
+        shading  P 0.989  R 0.988  F1 0.988  support 1,311,834
+   open_circuit  P 1.000  R 1.000  F1 1.000  support 763,851
+   bypass_diode  P 1.000  R 1.000  F1 1.000  support 1,069,988
+        soiling  P 0.715  R 0.631  F1 0.670  support 1,664,637
+    degradation  P 0.864  R 0.849  F1 0.857  support 1,635,050
+   stuck_sensor  P 0.993  R 0.999  F1 0.996  support 489,905
+   noisy_sensor  P 0.980  R 0.989  F1 0.984  support 971,253
+        dropout  P 0.981  R 1.000  F1 0.990  support 37,240
+  macro-F1 (faults present) 0.936   (raw model 0.913)
+  fault/no-fault F1: model+persistence 0.917  raw model 0.858  rule 0.626
+  healthy panels falsely flagged: 0.19% (raw model 0.70%)
+---- live forecasting (7 minutes rolled up, 0 days closed) ----
+  no forecast reached its target minute (needs >60 simulated minutes of data)
+files: results/N1000000_gpu-pinned_p1_x1_ngc-grpc_rep3_ticks.csv  _results.jsonl  _rollups.jsonl  _analytics.json
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

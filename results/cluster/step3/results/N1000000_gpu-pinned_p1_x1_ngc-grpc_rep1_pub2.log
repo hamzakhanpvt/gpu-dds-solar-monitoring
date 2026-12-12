@@ -1,0 +1,61 @@
+[pub 2/4] participant QoS: Batch_Library::Participant
+[pub 2/4] N=1000000 groups=100/400 panels_here=250000 period=1.0s nsubs=1 domain=49
+[pub 2/4] tick 10/480 sim 36.27 ms write 5.01 ms late 0
+[pub 2/4] tick 20/480 sim 34.98 ms write 4.19 ms late 0
+[pub 2/4] tick 30/480 sim 34.62 ms write 5.83 ms late 0
+[pub 2/4] tick 40/480 sim 35.49 ms write 4.12 ms late 0
+[pub 2/4] tick 50/480 sim 33.87 ms write 4.11 ms late 0
+[pub 2/4] tick 60/480 sim 33.83 ms write 4.13 ms late 0
+[pub 2/4] tick 70/480 sim 33.68 ms write 4.17 ms late 0
+[pub 2/4] tick 80/480 sim 35.72 ms write 5.42 ms late 0
+[pub 2/4] tick 90/480 sim 35.40 ms write 5.38 ms late 0
+[pub 2/4] tick 100/480 sim 35.55 ms write 5.30 ms late 0
+[pub 2/4] tick 110/480 sim 34.67 ms write 4.52 ms late 0
+[pub 2/4] tick 120/480 sim 33.09 ms write 5.35 ms late 0
+[pub 2/4] tick 130/480 sim 33.57 ms write 5.12 ms late 0
+[pub 2/4] tick 140/480 sim 32.48 ms write 4.52 ms late 0
+[pub 2/4] tick 150/480 sim 33.58 ms write 4.72 ms late 0
+[pub 2/4] tick 160/480 sim 33.04 ms write 4.16 ms late 0
+[pub 2/4] tick 170/480 sim 33.51 ms write 4.11 ms late 0
+[pub 2/4] tick 180/480 sim 32.85 ms write 4.15 ms late 0
+[pub 2/4] tick 190/480 sim 32.95 ms write 4.24 ms late 0
+[pub 2/4] tick 200/480 sim 33.07 ms write 4.21 ms late 0
+[pub 2/4] tick 210/480 sim 32.94 ms write 4.12 ms late 0
+[pub 2/4] tick 220/480 sim 32.59 ms write 4.14 ms late 0
+[pub 2/4] tick 230/480 sim 33.06 ms write 4.04 ms late 0
+[pub 2/4] tick 240/480 sim 32.47 ms write 4.43 ms late 0
+[pub 2/4] tick 250/480 sim 32.40 ms write 4.45 ms late 0
+[pub 2/4] tick 260/480 sim 31.96 ms write 4.16 ms late 0
+[pub 2/4] tick 270/480 sim 32.73 ms write 4.14 ms late 0
+[pub 2/4] tick 280/480 sim 33.66 ms write 4.06 ms late 0
+[pub 2/4] tick 290/480 sim 32.09 ms write 4.12 ms late 0
+[pub 2/4] tick 300/480 sim 32.43 ms write 4.06 ms late 0
+[pub 2/4] tick 310/480 sim 32.47 ms write 4.05 ms late 0
+[pub 2/4] tick 320/480 sim 32.82 ms write 4.10 ms late 0
+[pub 2/4] tick 330/480 sim 32.16 ms write 4.20 ms late 0
+[pub 2/4] tick 340/480 sim 32.87 ms write 4.38 ms late 0
+[pub 2/4] tick 350/480 sim 33.68 ms write 4.10 ms late 0
+[pub 2/4] tick 360/480 sim 32.26 ms write 4.18 ms late 0
+[pub 2/4] tick 370/480 sim 32.68 ms write 4.58 ms late 0
+[pub 2/4] tick 380/480 sim 32.15 ms write 4.61 ms late 0
+[pub 2/4] tick 390/480 sim 33.41 ms write 4.21 ms late 0
+[pub 2/4] tick 400/480 sim 32.37 ms write 4.33 ms late 0
+[pub 2/4] tick 410/480 sim 32.71 ms write 4.22 ms late 0
+[pub 2/4] tick 420/480 sim 33.07 ms write 4.66 ms late 0
+[pub 2/4] tick 430/480 sim 33.27 ms write 4.12 ms late 0
+[pub 2/4] tick 440/480 sim 32.79 ms write 4.16 ms late 0
+[pub 2/4] tick 450/480 sim 32.64 ms write 4.07 ms late 0
+[pub 2/4] tick 460/480 sim 32.76 ms write 4.12 ms late 0
+[pub 2/4] tick 470/480 sim 33.62 ms write 4.12 ms late 0
+[pub 2/4] tick 480/480 sim 32.67 ms write 4.13 ms late 0
+[pub 2/4] DONE ticks=480 late=0 sim median 33.18 ms | write median 4.21 ms p99 6.55 ms
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+

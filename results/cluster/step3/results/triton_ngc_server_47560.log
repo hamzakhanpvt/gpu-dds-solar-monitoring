@@ -1,0 +1,119 @@
+I1127 15:22:33.931114 2734846 pinned_memory_manager.cc:277] "Pinned memory pool is created at '0x785846000000' with size 268435456"
+I1127 15:22:33.933991 2734846 cuda_memory_manager.cc:107] "CUDA memory pool is created on device 0 with size 67108864"
+I1127 15:22:34.007489 2734846 model_lifecycle.cc:472] "loading: solar_anomaly:1"
+I1127 15:22:35.206180 2734846 onnxruntime.cc:2875] "TRITONBACKEND_Initialize: onnxruntime"
+I1127 15:22:35.207228 2734846 onnxruntime.cc:2885] "Triton TRITONBACKEND API version: 1.19"
+I1127 15:22:35.207240 2734846 onnxruntime.cc:2891] "'onnxruntime' TRITONBACKEND API version: 1.19"
+I1127 15:22:35.207251 2734846 onnxruntime.cc:2921] "backend configuration:\n{\"cmdline\":{\"auto-complete-config\":\"true\",\"backend-directory\":\"/opt/tritonserver/backends\",\"min-compute-capability\":\"6.000000\",\"default-max-batch-size\":\"4\"}}"
+I1127 15:22:35.677928 2734846 onnxruntime.cc:2986] "TRITONBACKEND_ModelInitialize: solar_anomaly (version 1)"
+I1127 15:22:35.686062 2734846 onnxruntime.cc:984] "skipping model configuration auto-complete for 'solar_anomaly': inputs and outputs already specified"
+I1127 15:22:35.687547 2734846 onnxruntime.cc:3051] "TRITONBACKEND_ModelInstanceInitialize: solar_anomaly_0_0 (GPU device 0)"
+[1;31m2026-11-27 18:22:41.176655686 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735095, index: 0, mask: {32, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176660976 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735096, index: 1, mask: {1, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176717963 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735098, index: 3, mask: {2, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176741357 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735099, index: 4, mask: {34, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176819965 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735100, index: 5, mask: {3, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176881251 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735101, index: 6, mask: {35, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176914293 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735102, index: 7, mask: {4, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176956453 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735103, index: 8, mask: {36, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.178730294 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735128, index: 33, mask: {17, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.176677116 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735097, index: 2, mask: {33, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.179720649 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735108, index: 13, mask: {7, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.179740276 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735129, index: 34, mask: {49, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.180711336 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735104, index: 9, mask: {5, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.182713106 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735107, index: 12, mask: {38, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.182735839 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735144, index: 49, mask: {25, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.182776075 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735130, index: 35, mask: {18, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.183700356 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735105, index: 10, mask: {37, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.185741631 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735131, index: 36, mask: {50, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.185843283 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735145, index: 50, mask: {57, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.188719170 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735141, index: 46, mask: {55, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.188730341 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735109, index: 14, mask: {39, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.188807607 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735140, index: 45, mask: {23, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.191699965 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735146, index: 51, mask: {26, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.198694601 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735148, index: 53, mask: {27, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.203689670 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735149, index: 54, mask: {59, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.215690556 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735150, index: 55, mask: {28, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.218690768 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735123, index: 28, mask: {46, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.221694005 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735151, index: 56, mask: {60, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.224690520 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735126, index: 31, mask: {16, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.227689950 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735152, index: 57, mask: {29, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.230693838 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735153, index: 58, mask: {61, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.233694872 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735154, index: 59, mask: {30, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.234692851 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735106, index: 11, mask: {6, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.246690441 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735133, index: 38, mask: {51, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.249693017 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735122, index: 27, mask: {14, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.252691686 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735134, index: 39, mask: {20, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.255690325 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735124, index: 29, mask: {15, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.258694714 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735135, index: 40, mask: {52, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.261655391 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735125, index: 30, mask: {47, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.264689186 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735136, index: 41, mask: {21, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.267704155 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735142, index: 47, mask: {24, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.269701949 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735137, index: 42, mask: {53, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.272693033 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735156, index: 61, mask: {31, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.273694018 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735138, index: 43, mask: {22, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.276703197 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735157, index: 62, mask: {63, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.276725499 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735132, index: 37, mask: {19, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.276732071 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735147, index: 52, mask: {58, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.276741970 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735127, index: 32, mask: {48, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.279681217 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735139, index: 44, mask: {54, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.279686817 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735155, index: 60, mask: {62, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[1;31m2026-11-27 18:22:41.282684945 [E:onnxruntime:log, env.cc:234 ThreadMain] pthread_setaffinity_np failed for thread: 2735143, index: 48, mask: {56, }, error code: 22 error msg: Invalid argument. Specify the number of threads explicitly so the affinity is not set.[m
+[0;93m2026-11-27 18:22:41.512055353 [W:onnxruntime:, transformer_memcpy.cc:74 ApplyImpl] 2 Memcpy nodes are added to the graph solar_anomaly for CUDAExecutionProvider. It might have negative impact on performance (including unable to run CUDA graph). Set session_options.log_severity_level=1 to see the detail logs before this message.[m
+[0;93m2026-11-27 18:22:41.513207634 [W:onnxruntime:, session_state.cc:1166 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-11-27 18:22:41.513213435 [W:onnxruntime:, session_state.cc:1168 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+I1127 15:22:41.999245 2734846 model_lifecycle.cc:839] "successfully loaded 'solar_anomaly'"
+I1127 15:22:41.999326 2734846 server.cc:604] 
++------------------+------+
+| Repository Agent | Path |
++------------------+------+
++------------------+------+
+
+I1127 15:22:41.999366 2734846 server.cc:631] 
++-------------+-----------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Backend     | Path                                                            | Config                                                                                                                                                        |
++-------------+-----------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| onnxruntime | /opt/tritonserver/backends/onnxruntime/libtriton_onnxruntime.so | {"cmdline":{"auto-complete-config":"true","backend-directory":"/opt/tritonserver/backends","min-compute-capability":"6.000000","default-max-batch-size":"4"}} |
++-------------+-----------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+I1127 15:22:41.999418 2734846 server.cc:674] 
++---------------+---------+--------+
+| Model         | Version | Status |
++---------------+---------+--------+
+| solar_anomaly | 1       | READY  |
++---------------+---------+--------+
+
+I1127 15:22:42.230409 2734846 metrics.cc:877] "Collecting metrics for GPU 0: NVIDIA GeForce RTX 3090"
+I1127 15:22:42.232886 2734846 metrics.cc:770] "Collecting CPU metrics"
+I1127 15:22:42.235072 2734846 tritonserver.cc:2598] 
++----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Option                           | Value                                                                                                                                                                                                           |
++----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| server_id                        | triton                                                                                                                                                                                                          |
+| server_version                   | 2.49.0                                                                                                                                                                                                          |
+| server_extensions                | classification sequence model_repository model_repository(unload_dependents) schedule_policy model_configuration system_shared_memory cuda_shared_memory binary_tensor_data parameters statistics trace logging |
+| model_repository_path[0]         | /models                                                                                                                                                                                                         |
+| model_control_mode               | MODE_NONE                                                                                                                                                                                                       |
+| strict_model_config              | 0                                                                                                                                                                                                               |
+| model_config_name                |                                                                                                                                                                                                                 |
+| rate_limit                       | OFF                                                                                                                                                                                                             |
+| pinned_memory_pool_byte_size     | 268435456                                                                                                                                                                                                       |
+| cuda_memory_pool_byte_size{0}    | 67108864                                                                                                                                                                                                        |
+| min_supported_compute_capability | 6.0                                                                                                                                                                                                             |
+| strict_readiness                 | 1                                                                                                                                                                                                               |
+| exit_timeout                     | 30                                                                                                                                                                                                              |
+| cache_enabled                    | 0                                                                                                                                                                                                               |
++----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+I1127 15:22:42.415491 2734846 grpc_server.cc:2463] "Started GRPCInferenceService at 0.0.0.0:18481"
+I1127 15:22:42.415685 2734846 http_server.cc:4694] "Started HTTPService at 0.0.0.0:18480"
+I1127 15:22:42.458413 2734846 http_server.cc:362] "Started Metrics Service at 0.0.0.0:18482"
+Signal (15) received.
+I1127 16:17:04.657694 2734846 server.cc:305] "Waiting for in-flight requests to complete."
+I1127 16:17:04.657721 2734846 server.cc:321] "Timeout 30: Found 0 model versions that have in-flight inferences"
+I1127 16:17:04.657852 2734846 server.cc:336] "All models are stopped, unloading models"
+I1127 16:17:04.657865 2734846 server.cc:345] "Timeout 30: Found 1 live models and 0 in-flight non-inference requests"
+I1127 16:17:04.658025 2734846 onnxruntime.cc:3103] "TRITONBACKEND_ModelInstanceFinalize: delete instance state"
+I1127 16:17:04.705185 2734846 onnxruntime.cc:3027] "TRITONBACKEND_ModelFinalize: delete model state"
+I1127 16:17:04.705225 2734846 model_lifecycle.cc:624] "successfully unloaded 'solar_anomaly' version 1"
+I1127 16:17:05.657968 2734846 server.cc:345] "Timeout 29: Found 0 live models and 0 in-flight non-inference requests"

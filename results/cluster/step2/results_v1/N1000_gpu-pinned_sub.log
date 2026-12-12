@@ -1,0 +1,38 @@
+[sub] warm-up (kernel compile) 0.2 s
+[sub] mode=gpu-pinned N=1000 groups=4 domain=47 waiting for data ...
+[sub] tick 9 e2e 3.0 ms (dds 0.52 | asm 1.1 | h2d 0.050 | comp 1.51) backlog 0
+[sub] tick 19 e2e 2.6 ms (dds 0.37 | asm 1.0 | h2d 0.040 | comp 1.31) backlog 0
+[sub] tick 29 e2e 2.6 ms (dds 0.38 | asm 1.0 | h2d 0.046 | comp 1.33) backlog 0
+[sub] tick 39 e2e 2.7 ms (dds 0.51 | asm 1.0 | h2d 0.041 | comp 1.36) backlog 0
+[sub] tick 49 e2e 2.6 ms (dds 0.41 | asm 1.0 | h2d 0.042 | comp 1.32) backlog 0
+[sub] tick 59 e2e 2.7 ms (dds 0.40 | asm 1.0 | h2d 0.044 | comp 1.43) backlog 0
+[sub] tick 69 e2e 2.7 ms (dds 0.45 | asm 1.1 | h2d 0.043 | comp 1.32) backlog 0
+
+========== SUMMARY ==========
+mode=gpu-pinned  N=1000  groups/tick=4  ticks measured=67
+partial ticks=0  dropped ticks=0  stale samples=0
+end-to-end ms   p50     2.61  p95     2.78  p99     2.91  max     2.99
+within 1 s      100.0 % of ticks
+  dds_lat_med_ms   median     0.368   p99     0.515
+  dds_lat_max_ms   median     0.379   p99     0.562
+  assemble_ms      median     0.952   p99     1.107
+  pack_ms          median     0.068   p99     0.094
+  queue_ms         median     0.049   p99     0.072
+  h2d_ms           median     0.042   p99     0.130
+  compute_ms       median     1.300   p99     1.503
+  d2h_ms           median     0.072   p99     0.094
+  deliver_ms       median     0.086   p99     0.100
+throughput      1,000 panel-samples/s (arrival target 1,000/s at 1 s period)
+max backlog     0 ticks
+detection       precision 1.000  recall 1.000  F1 1.000  (TP 163 FP 0 FN 0)
+files: results/N1000_gpu-pinned_ticks.csv  results/N1000_gpu-pinned_results.jsonl
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
+[RTI LICENSE] | RTI Connext Evaluation License issued to KFUPM g202529470@kfupm.edu.sa For non-production use only.
+Your Connext license limits your system to:
+    Discovering a maximum of:  6 DomainParticipants, 12 DataReaders, 12 DataWriters.
+Please contact evaluations@rti.com for a license that removes these restrictions.
+
