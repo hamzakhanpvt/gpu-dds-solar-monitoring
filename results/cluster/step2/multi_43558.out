@@ -1,5 +1,5 @@
 == publishers on jrcai06 | subscriber 0 on jrcai07 | subscriber 1 on jrcai09
-== discovery peers: shmem://,udpv4://127.0.0.1,udpv4://10.22.188.17,udpv4://10.22.154.19
+== discovery peers: shmem://,udpv4://127.0.0.1,udpv4://<node-ip>,udpv4://10.22.154.19
 -- jrcai06: rmem_max=212992 wmem_max=212992; clock: chronyc not available
 -- jrcai07: rmem_max=212992 wmem_max=212992; clock: chronyc not available
 -- jrcai09: rmem_max=212992 wmem_max=212992; clock: chronyc not available

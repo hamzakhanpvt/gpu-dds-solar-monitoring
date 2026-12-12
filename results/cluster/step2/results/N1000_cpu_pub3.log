@@ -16,18 +16,18 @@ Your Connext license limits your system to:
 Please contact evaluations@rti.com for a license that removes these restrictions.
 
 [RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
-  Participant name: "", address: "udpv4://10.22.188.17:19176", GUID: 0x010193FE,0xF532909E,0x41516818:0x000001C1
+  Participant name: "", address: "udpv4://<node-ip>:19176", GUID: 0x010193FE,0xF532909E,0x41516818:0x000001C1
   Reason: Exceeds the license limit of 6 DomainParticipants.
   Please contact evaluations@rti.com for a license that removes these restrictions.
 [RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
-  Participant name: "", address: "udpv4://10.22.188.17:19178", GUID: 0x01017982,0x62221810,0xAE1C3F61:0x000001C1
+  Participant name: "", address: "udpv4://<node-ip>:19178", GUID: 0x01017982,0x62221810,0xAE1C3F61:0x000001C1
   Reason: Exceeds the license limit of 6 DomainParticipants.
   Please contact evaluations@rti.com for a license that removes these restrictions.
 [RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
-  Participant name: "", address: "udpv4://10.22.188.17:19160", GUID: 0x01015786,0x58F4BED0,0xEA9177BA:0x000001C1
+  Participant name: "", address: "udpv4://<node-ip>:19160", GUID: 0x01015786,0x58F4BED0,0xEA9177BA:0x000001C1
   Reason: Exceeds the license limit of 6 DomainParticipants.
   Please contact evaluations@rti.com for a license that removes these restrictions.
 [RTI LICENSE] | RTI Connext: Rejected DomainParticipant:
-  Participant name: "", address: "udpv4://10.22.188.17:19162", GUID: 0x0101F6E6,0xB5F6FF09,0xBDF384BF:0x000001C1
+  Participant name: "", address: "udpv4://<node-ip>:19162", GUID: 0x0101F6E6,0xB5F6FF09,0xBDF384BF:0x000001C1
   Reason: Exceeds the license limit of 6 DomainParticipants.
   Please contact evaluations@rti.com for a license that removes these restrictions.

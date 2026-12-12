@@ -1,5 +1,5 @@
-== publishers on jrcai06 (10.22.154.16) | sub 0 on jrcai07 (10.22.188.17) | sub 1 on jrcai09 (10.22.154.19)
-== discovery peers: shmem://,udpv4://10.22.154.16,udpv4://10.22.188.17,udpv4://10.22.154.19
+== publishers on jrcai06 (10.22.154.16) | sub 0 on jrcai07 (<node-ip>) | sub 1 on jrcai09 (10.22.154.19)
+== discovery peers: shmem://,udpv4://10.22.154.16,udpv4://<node-ip>,udpv4://10.22.154.19
 -- jrcai06: iface=lo speed=Mb/s mtu=65536 rmem_max=212992 wmem_max=212992 ntp=yes
 -- jrcai07: iface=enp37s0f1 speed=1000Mb/s mtu=1500 rmem_max=212992 wmem_max=212992 ntp=yes
 -- jrcai09: iface=enp37s0f0 speed=1000Mb/s mtu=1500 rmem_max=212992 wmem_max=212992 ntp=yes
